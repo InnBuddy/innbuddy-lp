@@ -1186,7 +1186,7 @@ export default function Home() {
 
       {/* ==================== Footer ==================== */}
       <footer className="bg-black text-white">
-        <div className="max-w-4xl mx-auto px-6 py-10 md:py-12">
+        <div className="max-w-5xl mx-auto px-6 py-10 md:py-12">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <Link
               href="/"
@@ -1195,7 +1195,7 @@ export default function Home() {
               InnBuddy
             </Link>
 
-            <nav className="flex flex-wrap items-center justify-center gap-6 md:gap-8 text-xs tracking-widest">
+            <nav className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 md:gap-8 text-xs tracking-widest">
               <Link
                 href="/team"
                 className="text-white/70 hover:text-white transition-colors"
@@ -1208,6 +1208,27 @@ export default function Home() {
                 className="text-white/70 hover:text-white transition-colors"
               >
                 Library
+              </Link>
+
+              <Link
+                href="/ota"
+                className="text-white/70 hover:text-white transition-colors"
+              >
+                OTA収益UP
+              </Link>
+
+              <Link
+                href="/halal"
+                className="text-white/70 hover:text-white transition-colors"
+              >
+                ハラル対応マニュアル
+              </Link>
+
+              <Link
+                href="/inbound"
+                className="text-white/70 hover:text-white transition-colors"
+              >
+                インバウンド集客・戦略
               </Link>
 
               {/* ★ フッターのみ「OTA無料診断」に変更 */}
