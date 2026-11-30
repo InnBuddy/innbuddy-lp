@@ -553,7 +553,7 @@ body::after,
 }
 
 /* SECTIONS GENERAL */
-.konmaike-root .section {
+.konmaike-root section {
   padding: 76px 0;
   background-color: var(--bg) !important;
   border-bottom: 1px solid var(--border);
@@ -640,130 +640,9 @@ body::after,
   flex-shrink: 0;
 }
 
-/* SECTION 1: INTERACTIVE JAPAN MAP */
+/* SECTION 1: 47 PREFECTURES DIRECTORY & INSPECTOR */
 .konmaike-root .map-workbench {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 28px;
-  align-items: start;
-}
-
-.konmaike-root .map-canvas-card {
-  position: relative;
-  background: var(--surface);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-lg);
-  padding: 20px;
-  box-shadow: var(--shadow-md);
-}
-
-.konmaike-root .map-canvas-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 12px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--border);
-}
-
-.konmaike-root .map-hint {
-  font-size: 0.82rem;
-  color: var(--ink-muted);
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.konmaike-root .map-svg-wrap {
-  position: relative;
-  background: radial-gradient(circle at 60% 40%, #EFF5FA 0%, #E7F0F7 100%);
-  border: 1px solid #D7E3ED;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  padding: 10px;
-}
-
-.konmaike-root .japan-svg-map {
-  width: 100%;
-  height: auto;
-  max-height: 580px;
   display: block;
-}
-
-.konmaike-root .japan-svg-map .prefecture {
-  stroke: #FAF8F4;
-  stroke-width: 1.4;
-  stroke-linejoin: round;
-  fill-rule: nonzero;
-  cursor: pointer;
-  pointer-events: all;
-  transition: fill 0.16s ease, opacity 0.18s ease, stroke-width 0.16s ease;
-}
-
-.konmaike-root .japan-svg-map .prefecture[data-region="Hokkaido/Tohoku"] { fill: #7FA4BF; }
-.konmaike-root .japan-svg-map .prefecture[data-region="Kanto"] { fill: #6986B2; }
-.konmaike-root .japan-svg-map .prefecture[data-region="Chubu/Hokuriku"] { fill: #75A394; }
-.konmaike-root .japan-svg-map .prefecture[data-region="Kansai"] { fill: #C07A7A; }
-.konmaike-root .japan-svg-map .prefecture[data-region="Chugoku"] { fill: #6CA5A2; }
-.konmaike-root .japan-svg-map .prefecture[data-region="Shikoku"] { fill: #CFA059; }
-.konmaike-root .japan-svg-map .prefecture[data-region="Kyushu/Okinawa"] { fill: #D2836E; }
-
-.konmaike-root .japan-svg-map .prefecture.dimmed {
-  opacity: 0.24;
-}
-
-.konmaike-root .japan-svg-map .prefecture:hover,
-.konmaike-root .japan-svg-map .prefecture:focus-visible {
-  fill: #E06B5A !important;
-  stroke: #FFFFFF;
-  stroke-width: 2.2;
-  outline: none;
-}
-
-.konmaike-root .japan-svg-map .prefecture.selected {
-  fill: var(--vermilion) !important;
-  stroke: #FFFFFF;
-  stroke-width: 2.6;
-}
-
-.konmaike-root .map-inset-label {
-  font-family: var(--mono);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  fill: #5B738B;
-}
-
-.konmaike-root .map-tooltip {
-  position: absolute;
-  pointer-events: none;
-  background: rgba(18, 40, 62, 0.95);
-  color: #fff;
-  padding: 8px 12px;
-  border-radius: 10px;
-  font-size: 0.8rem;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
-  z-index: 20;
-  opacity: 0;
-  transform: translate(-50%, -115%);
-  transition: opacity 0.12s ease;
-  white-space: nowrap;
-}
-
-.konmaike-root .map-tooltip.visible {
-  opacity: 1;
-}
-
-.konmaike-root .map-tooltip strong {
-  display: block;
-  font-size: 0.88rem;
-}
-
-.konmaike-root .map-tooltip span {
-  color: #CBD8E6;
-  font-size: 0.74rem;
 }
 
 .konmaike-root .inspector-card {
@@ -772,8 +651,7 @@ body::after,
   border-radius: var(--radius-lg);
   padding: 26px;
   box-shadow: var(--shadow-md);
-  position: sticky;
-  top: calc(var(--header-h) + 18px);
+  position: static;
 }
 
 .konmaike-root .inspector-top {
@@ -923,7 +801,7 @@ body::after,
 }
 
 .konmaike-root .directory-box {
-  margin-top: 28px;
+  margin-top: 0;
   background: var(--surface);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-lg);
@@ -1144,10 +1022,25 @@ body::after,
   font-weight: 700;
 }
 
-.konmaike-root .season-spring { background: #FCEBF0; color: #A6335A; }
-.konmaike-root .season-summer { background: #E7F3FA; color: #195E8B; }
-.konmaike-root .season-autumn { background: #FBEFE2; color: #A84A18; }
-.konmaike-root .season-winter { background: #EDF1F7; color: #2F496E; }
+.konmaike-root .season-spring {
+  background: #FCEBF0;
+  color: #A6335A;
+}
+
+.konmaike-root .season-summer {
+  background: #E7F3FA;
+  color: #195E8B;
+}
+
+.konmaike-root .season-autumn {
+  background: #FBEFE2;
+  color: #A84A18;
+}
+
+.konmaike-root .season-winter {
+  background: #EDF1F7;
+  color: #2F496E;
+}
 
 .konmaike-root .section-disclaimer {
   font-size: 0.81rem;
@@ -1682,12 +1575,41 @@ body::after,
   border: 1px solid transparent;
 }
 
-.konmaike-root .adv-warn { background: #FDECEB; color: #9A2B1F; border-color: #F3C4BE; }
-.konmaike-root .adv-caution { background: #FEF5E6; color: #8A540E; border-color: #EDDA93; }
-.konmaike-root .adv-allergen { background: #F0F5FA; color: #234568; border-color: #CEDAE8; }
-.konmaike-root .adv-age20 { background: #F3ECF8; color: #5D2C7A; border-color: #DAC5E8; }
-.konmaike-root .adv-customs { background: #EBF5F2; color: #1F5B4E; border-color: #BDE0D7; }
-.konmaike-root .adv-meta { background: var(--surface-soft); color: var(--ink-muted); border-color: var(--border); }
+.konmaike-root .adv-warn {
+  background: #FDECEB;
+  color: #9A2B1F;
+  border-color: #F3C4BE;
+}
+
+.konmaike-root .adv-caution {
+  background: #FEF5E6;
+  color: #8A540E;
+  border-color: #EDDA93;
+}
+
+.konmaike-root .adv-allergen {
+  background: #F0F5FA;
+  color: #234568;
+  border-color: #CEDAE8;
+}
+
+.konmaike-root .adv-age20 {
+  background: #F3ECF8;
+  color: #5D2C7A;
+  border-color: #DAC5E8;
+}
+
+.konmaike-root .adv-customs {
+  background: #EBF5F2;
+  color: #1F5B4E;
+  border-color: #BDE0D7;
+}
+
+.konmaike-root .adv-meta {
+  background: var(--surface-soft);
+  color: var(--ink-muted);
+  border-color: var(--border);
+}
 
 .konmaike-root .advisory-strip {
   background: var(--surface-soft);
@@ -2030,9 +1952,7 @@ body::after,
 .konmaike-root button,
 .konmaike-root a,
 .konmaike-root input,
-.konmaike-root summary,
-.konmaike-root .japan-svg-map,
-.konmaike-root .japan-svg-map .prefecture {
+.konmaike-root summary {
   pointer-events: auto !important;
 }
 
@@ -2136,35 +2056,82 @@ html[dir="rtl"] .konmaike-root .advisory-strip {
   .konmaike-root .main-nav {
     display: none;
   }
+
   .konmaike-root .mobile-menu-btn {
     display: inline-flex;
   }
 }
 
 @media (max-width: 1080px) {
-  .konmaike-root .hero-grid { grid-template-columns: 1fr; }
-  .konmaike-root .map-workbench { grid-template-columns: 1fr; }
-  .konmaike-root .inspector-card { position: static; }
+  .konmaike-root .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .konmaike-root .map-workbench {
+    grid-template-columns: 1fr;
+  }
+
+  .konmaike-root .inspector-card {
+    position: static;
+  }
+
   .konmaike-root .cards-grid,
-  .konmaike-root .cafe-grid { grid-template-columns: repeat(2, 1fr); }
-  .konmaike-root .manners-grid { grid-template-columns: repeat(2, 1fr); }
-  .konmaike-root .phrases-grid { grid-template-columns: repeat(2, 1fr); }
-  .konmaike-root .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  .konmaike-root .cafe-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .konmaike-root .manners-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .konmaike-root .phrases-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .konmaike-root .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (max-width: 860px) {
-  .konmaike-root .pref-index-grid { grid-template-columns: 1fr; }
-  .konmaike-root .scenic-triptych-grid { grid-template-columns: 1fr; }
-  .konmaike-root .scenic-pair-grid { grid-template-columns: 1fr; }
-  .konmaike-root .scenic-panorama-slot { aspect-ratio: 16 / 9; }
-  .konmaike-root .help-grid { grid-template-columns: 1fr; }
-  .konmaike-root .sos-numbers { grid-template-columns: 1fr; }
+  .konmaike-root .pref-index-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .konmaike-root .scenic-triptych-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .konmaike-root .scenic-pair-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .konmaike-root .scenic-panorama-slot {
+    aspect-ratio: 16 / 9;
+  }
+
+  .konmaike-root .help-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .konmaike-root .sos-numbers {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 640px) {
-  .konmaike-root .container { padding: 0 16px; }
-  .konmaike-root .hero { padding: 36px 0 44px; }
-  .konmaike-root .hero-stats { grid-template-columns: repeat(2, 1fr); }
+  .konmaike-root .container {
+    padding: 0 16px;
+  }
+
+  .konmaike-root .hero {
+    padding: 36px 0 44px;
+  }
+
+  .konmaike-root .hero-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .konmaike-root .cards-grid,
   .konmaike-root .cafe-grid,
   .konmaike-root .manners-grid,
@@ -2173,8 +2140,20 @@ html[dir="rtl"] .konmaike-root .advisory-strip {
   .konmaike-root .footer-grid {
     grid-template-columns: 1fr;
   }
-  .konmaike-root .directory-grid { grid-template-columns: repeat(2, 1fr); }
-  .konmaike-root .section { padding: 52px 0; }
-  .konmaike-root .btn-pill span.hide-sm { display: none; }
-  .konmaike-root .show-sm-only { display: inline; }
+
+  .konmaike-root .directory-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .konmaike-root .section {
+    padding: 52px 0;
+  }
+
+  .konmaike-root .btn-pill span.hide-sm {
+    display: none;
+  }
+
+  .konmaike-root .show-sm-only {
+    display: inline;
+  }
 }

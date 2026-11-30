@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js","/_next/static/chunks/3xyt402c62511.js"],""]
+8:I[97367,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+:HL["/images/stories/04-japan-onsen-manners.jpg","image"]
+:HL["/_next/static/chunks/09hux5dj7lyvo.css","style"]
+3:T1ad7,
+      <p>日本への旅行を計画している皆さん、こんにちは！日本の旅行で絶対に体験したいアクティビティといえば、やっぱり「温泉」ですよね。</p>
+      <p>先日、日本が大好きな台湾の友人と「次に日本に来るならどこに行きたい？」という話題で大盛り上がりしました。彼女はすでに日本へ3回も遊びに来ているリピーターですが、実はまだ温泉未体験！「日本にいると時間が経つのがあっという間で、台湾からはアクセスも良いからついつい油断して、まだ温泉に行けていないの！」とのこと。</p>
+      <p>そこで、「次こそは絶対に温泉！」と即答した彼女と一緒に、ネットを見ながら「次に行きたい温泉ベスト5」をランキングにしてみました！日本の温泉選びに迷っている皆さん、ぜひ彼女のリアルなウィッシュリストを参考にしてみてくださいね。</p>
+      <h2>1. 5位＆4位: 湯もみショーに絶品カニ！一度は行きたい憧れの地</h2>
+      <p><strong>第5位：草津温泉（群馬県）</strong><br />「テレビやネットでよく見るあの風景！絶対に一度は行ってみたい！」と彼女が選んだのが、草津温泉です。特に有名なのが、木の板でお湯をかき混ぜる伝統的な「湯もみ」。独特の文化を間近で見てみたいと大興奮でした。温泉街の中心にある「湯畑」の景色は、皆さんのカメラにも素敵な思い出として残るはずですよ！</p>
+      <p><strong>第4位：あわら温泉（福井県）</strong><br />続いてランクインしたのは、福井県のあわら温泉。「越前蟹が有名って聞いたの！温泉に入って美味しいカニを食べるなんてやばい！」と、グルメな彼女ならではのチョイスです。特に冬の時期に訪れて、温かいお湯と贅沢な海の幸を同時に楽しむのが彼女の目標。美味しい食事も温泉旅行の醍醐味ですよね。</p>
+      <h2>2. 3位＆2位: レトロな街並みと大好きなアニメの世界へ！</h2>
+      <p><strong>第3位：熱海温泉（静岡県）</strong><br />「温泉といえば熱海！」というイメージを彼女も持っていたようで、第3位にランクイン。熱海は海沿いにあるので、美しいビーチの景色とレトロな街並みを両方楽しめるのが高ポイントとのこと。「温泉に入るだけじゃなくて、街歩きや観光もたっぷり楽しみたい！」というアクティブな旅行者にはぴったりの目的地です。</p>
+      <p><strong>第2位：道後温泉（愛媛県）</strong><br />第2位は、なんと大ヒット映画『千と千尋の神隠し』のモデルの一つとも言われる道後温泉！「ジブリの大ファンだから、ロケ地巡りとして絶対に行きたい！」と目を輝かせていました。「もちろん行ったら温泉にも入るけど、大好きな作品の世界観を味わえるのが一番の理由（笑）」とのこと。アニメや映画が好きな方にとって、道後温泉のノスタルジックな建物はたまらない魅力がありますよね。</p>
+      <h2>3. 1位: やっぱりここは外せない！大迫力の「別府温泉」</h2>
+      <p><strong>第1位：別府温泉（大分県）</strong><br />堂々の第1位は、大分県の別府温泉！実は彼女、前回の福岡旅行の際にも「別府まで足を伸ばしたい」と考えていたそうです。</p>
+      <p>「日本の温泉の話になると、大体みんな別府って言うから、一度は絶対に入っておきたい！源泉の数も日本一だから、迫力もすごそう！」と、圧倒的な1位に輝きました。街のあちこちから湯けむりが立ち上る別府の風景は、まさに「日本の温泉郷」そのもの。初めての温泉体験にはこれ以上ない最高のロケーションですね！</p>
+      <h2>4. 温泉デビューの前に知っておきたい入浴の注意点とマナー</h2>
+      <p>温泉に行ってみたくなりましたか？最後に、皆さんが日本で最高の温泉体験ができるよう、入浴時のマナーと注意点をいくつかシェアしますね。</p>
+      <ul>
+        <li><strong>裸で入るのが基本です</strong>：最初は少し抵抗があるかもしれませんが、日本の温泉は水着を着ず、裸で入るのがルールです。浴槽に向かうまでは小さなタオルで体を隠す人が多いですが、浴槽のお湯の中にタオルを入れるのはマナー違反なので気をつけましょう。</li>
+        <li><strong>入浴前は必ず体を洗う</strong>：お湯を清潔に保つため、湯船に入る前はシャワーでしっかり体を洗うのがGOOD！最低でも「掛け湯（桶でお湯を体に数杯かけること）」をして、体の汚れを落としてから入浴してくださいね。</li>
+        <li><strong>スマホやカメラの使用はNG</strong>：脱衣所も含めて温泉内でのスマホ使用や撮影は原則禁止です。周りの方に嫌な印象を与えてしまうので、写真は我慢して、自分の最高の思い出になるようその瞬間を心から楽しんでください。</li>
+        <li><strong>大声で騒がない</strong>：どんなに楽しくて興奮しても、温泉はリラックスするための場所です。大きな声で騒ぐのは我慢しましょう。</li>
+        <li><strong>最後は綺麗に片付ける</strong>：日本には「来た時よりも美しく」という文化があります。使った椅子や桶は元の場所に戻して整頓し、脱衣所へ戻る前にはタオルでしっかり体の水気を拭き取りましょう。また、湯船から出たらシャワーでしっかり汚れを落としてから上がるようにしてください。</li>
+        <li><strong>タトゥーについて</strong>：タトゥー（刺青）がある方は、施設によって入浴ができない場合があります。事前に「タトゥーOK」の温泉かどうか、しっかり確認しておくことをおすすめします！</li>
+      </ul>
+      <p>ルールを守って、ぜひ日本で最高の温泉デビューを飾ってくださいね！</p>
+      <div class="cta-box">
+        <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
+        <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
+      </div>
+    0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"min-h-screen bg-[#fdfbf7] text-[#222222] px-4 sm:px-6 py-12 md:py-20","children":["$","div",null,{"className":"max-w-3xl mx-auto","children":[["$","div",null,{"className":"mb-8","children":["$","$L2",null,{"href":"/story","className":"inline-flex items-center gap-1.5 text-sm text-[#666666] hover:text-[#1a1a1a] transition-colors","children":[["$","span",null,{"children":"←"}],["$","span",null,{"children":"ストーリー一覧に戻る"}]]}]}],["$","header",null,{"className":"mb-10 text-center","children":[["$","div",null,{"className":"flex items-center justify-center gap-3 mb-4","children":[["$","span",null,{"className":"inline-block text-xs font-medium tracking-wider text-[#b85a3a] bg-[#b85a3a]/10 border border-[#b85a3a]/25 px-3 py-1 rounded-full","children":"温泉・文化"}],["$","time",null,{"className":"text-xs tracking-wider text-[#777777]","children":"2026-11-26"}]]}],["$","h1",null,{"className":"font-serif font-medium text-2xl sm:text-3xl md:text-4xl leading-[1.45] text-[#1a1a1a] tracking-tight","children":"【夢の温泉デビュー！】台湾の友人が本気で狙う！次に行きたい日本の名湯5選と入浴マナー"}]]}],["$","div",null,{"className":"mb-12 overflow-hidden rounded-2xl shadow-sm border border-[#ebe5dc] bg-[#f4efe6]","children":["$","img",null,{"src":"/images/stories/04-japan-onsen-manners.jpg","alt":"【夢の温泉デビュー！】台湾の友人が本気で狙う！次に行きたい日本の名湯5選と入浴マナー","className":"w-full aspect-[16/9] object-cover"}]}],["$","div",null,{"className":"story-article-body","dangerouslySetInnerHTML":{"__html":"$3"}}],"$L4"]}]}],["$L5","$L6"],"$L7"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"P7ujfvYzx4fGtZIa201gh"}
+4:["$","footer",null,{"className":"mt-16 pt-8 border-t border-[#e8e1d5] text-center","children":["$","$L2",null,{"href":"/story","className":"inline-flex items-center justify-center px-8 py-3 rounded-full border border-[#1a1a1a] text-sm font-medium text-[#1a1a1a] hover:bg-[#1a1a1a] hover:text-white transition-colors","children":"← ストーリー一覧へ戻る"}]}]
+5:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/09hux5dj7lyvo.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3xyt402c62511.js","async":true}]
+7:["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]
+a:null

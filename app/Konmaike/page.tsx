@@ -2,13 +2,11 @@
 
 import { useEffect } from "react";
 import LanguageSwitcher from "./LanguageSwitcher";
-import JapanMapSvg from "./JapanMapSvg";
 
 export default function KonmaikePage() {
   useEffect(() => {
     const old = document.querySelector('script[data-nippon47-legacy="true"]');
     if (old) old.remove();
-
     const script = document.createElement("script");
     script.src = `/legacy.js?v=${Date.now()}`;
     script.setAttribute("data-nippon47-legacy", "true");
@@ -59,7 +57,7 @@ export default function KonmaikePage() {
 
           <nav className="main-nav" aria-label="Primary Navigation">
             <a href="#map-section" className="nav-link active">
-              Explore Map
+              Explore Prefectures
             </a>
             <a href="#sightseeing-section" className="nav-link">
               Sightseeing
@@ -123,7 +121,7 @@ export default function KonmaikePage() {
         aria-label="Mobile Navigation"
       >
         <a href="#map-section" className="nav-link">
-          Explore Map (日本地図から探す)
+          Explore Prefectures (都道府県から探す)
         </a>
         <a href="#sightseeing-section" className="nav-link">
           Recommended Sightseeing
@@ -161,7 +159,6 @@ export default function KonmaikePage() {
               alt="Scenic Japanese landscape hero background"
             />
           </div>
-
           <div className="container hero-grid">
             <div>
               <div className="hero-eyebrow">
@@ -176,7 +173,6 @@ export default function KonmaikePage() {
                 powder snow peaks in Hokkaido and ancient temples in Kyoto to
                 bustling food stalls in Fukuoka and tropical reefs in Okinawa.
               </p>
-
               <div className="hero-search-wrap">
                 <div className="hero-search-box">
                   <svg
@@ -214,16 +210,14 @@ export default function KonmaikePage() {
                   aria-label="Search results"
                 ></div>
               </div>
-
               <div className="hero-cta-row">
                 <a href="#map-section" className="btn-primary">
-                  Open Interactive Japan Map
+                  Explore 47 Prefectures
                 </a>
                 <a href="#manners-section" className="btn-secondary">
                   First-Timer Etiquette Guide
                 </a>
               </div>
-
               <div className="hero-quick-chips">
                 <span>Popular jumps: </span>
                 <button type="button" className="quick-chip" data-open-pref="JP-13">
@@ -264,7 +258,6 @@ export default function KonmaikePage() {
                   data-photo-caption="photo-02"
                 ></figcaption>
               </figure>
-
               <div className="hero-stats">
                 <div className="stat-box">
                   <div className="stat-num">47</div>
@@ -291,19 +284,19 @@ export default function KonmaikePage() {
           </div>
         </section>
 
-        {/* SECTION 1: INTERACTIVE JAPAN MAP */}
+        {/* SECTION 1: 47 PREFECTURES DIRECTORY & INSPECTOR */}
         <section className="section" id="map-section">
           <div className="container">
             <div className="section-head">
               <div>
                 <div className="section-eyebrow">
-                  01 • INTERACTIVE ATLAS (日本地図から探す)
+                  01. INTERACTIVE ATLAS (47都道府県から探す)
                 </div>
-                <h2 className="section-title">Explore Japan from the Map</h2>
+                <h2 className="section-title">Explore Japan by Prefecture</h2>
                 <p className="section-subtitle">
-                  Hover or click any of Japan&apos;s 47 prefectures on the
-                  map—or filter by region below—to preview key cities,
-                  landmarks, soul food, and open its complete travel guide.
+                  Filter by region and select any of Japan&apos;s 47
+                  prefectures below to preview key cities, landmarks, soul food,
+                  and open its complete travel guide.
                 </p>
               </div>
             </div>
@@ -312,7 +305,7 @@ export default function KonmaikePage() {
               className="filter-bar"
               id="map-region-filters"
               role="tablist"
-              aria-label="Filter map by Japanese region"
+              aria-label="Filter prefectures by Japanese region"
             >
               <button type="button" className="filter-btn active" data-region="ALL">
                 All 47 Prefectures
@@ -347,46 +340,7 @@ export default function KonmaikePage() {
               </button>
             </div>
 
-            <div className="map-workbench">
-              <div className="map-canvas-card">
-                <div className="map-canvas-toolbar">
-                  <span className="map-hint">
-                    <svg
-                      width="16"
-                      height="16"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="var(--vermilion)"
-                      strokeWidth="2"
-                    >
-                      <path d="M12 21s-6-5.33-6-10a6 6 0 1112 0c0 4.67-6 10-6 10z" />
-                      <circle cx="12" cy="11" r="2" />
-                    </svg>
-                    Click any prefecture on the map to inspect details
-                  </span>
-                  <button type="button" className="quick-chip" id="reset-map-btn">
-                    Reset to All Japan
-                  </button>
-                </div>
-
-                <div className="map-svg-wrap" id="map-svg-container">
-                  <JapanMapSvg />
-                  <div
-                    className="map-tooltip"
-                    id="map-tooltip"
-                    role="status"
-                    aria-live="polite"
-                  ></div>
-                </div>
-              </div>
-
-              <aside
-                className="inspector-card"
-                id="pref-inspector"
-                aria-live="polite"
-              ></aside>
-            </div>
-
+            {/* 1. 先に「All 47 Prefectures Directory（ピル一覧）」を表示 */}
             <div className="directory-box">
               <div className="directory-head">
                 <strong
@@ -410,10 +364,22 @@ export default function KonmaikePage() {
                   </span>
                 </strong>
                 <span style={{ fontSize: "0.8rem", color: "var(--ink-muted)" }}>
-                  Click any pill to highlight on map &amp; inspect
+                  Click any pill to inspect details
                 </span>
               </div>
               <div className="directory-grid" id="pref-directory-grid"></div>
+            </div>
+
+            {/* 2. その下に「選択中の都道府県詳細カード」を表示 */}
+            <div
+              className="map-workbench"
+              style={{ display: "block", marginTop: "20px" }}
+            >
+              <aside
+                className="inspector-card"
+                id="pref-inspector"
+                aria-live="polite"
+              ></aside>
             </div>
           </div>
         </section>
@@ -443,7 +409,6 @@ export default function KonmaikePage() {
                   data-photo-caption="photo-03"
                 ></figcaption>
               </figure>
-
               <figure
                 className="photo-slot scenic-triptych-slot has-photo"
                 data-photo-wrap="photo-04"
@@ -461,7 +426,6 @@ export default function KonmaikePage() {
                   data-photo-caption="photo-04"
                 ></figcaption>
               </figure>
-
               <figure
                 className="photo-slot scenic-triptych-slot has-photo"
                 data-photo-wrap="photo-05"
@@ -489,7 +453,7 @@ export default function KonmaikePage() {
             <div className="section-head">
               <div>
                 <div className="section-eyebrow">
-                  02 • RECOMMENDED DESTINATIONS (お勧め観光地)
+                  02. RECOMMENDED DESTINATIONS (お勧め観光地)
                 </div>
                 <h2 className="section-title">Recommended Sightseeing Spots</h2>
                 <p className="section-subtitle">
@@ -498,7 +462,6 @@ export default function KonmaikePage() {
                 </p>
               </div>
             </div>
-
             <div className="filter-bar" id="sight-type-filters">
               <button type="button" className="filter-btn active" data-sight-mode="all">
                 All Featured
@@ -513,7 +476,6 @@ export default function KonmaikePage() {
                 Sunrise / Sunset / Night Views
               </button>
             </div>
-
             <div className="filter-bar" id="sight-region-filters">
               <button type="button" className="filter-btn active" data-sight-region="ALL">
                 All Regions
@@ -540,14 +502,12 @@ export default function KonmaikePage() {
                 Kyushu/Okinawa
               </button>
             </div>
-
             <div className="cards-grid" id="sightseeing-grid"></div>
             <div className="load-more-wrap" id="sightseeing-more-wrap">
               <button type="button" className="btn-secondary" id="sightseeing-toggle-all">
                 Show All 47 Prefectures
               </button>
             </div>
-
             <figure
               className="photo-slot scenic-panorama-slot has-photo"
               data-photo-wrap="photo-06"
@@ -574,7 +534,7 @@ export default function KonmaikePage() {
             <div className="section-head">
               <div>
                 <div className="section-eyebrow">
-                  03 • REGIONAL SOUL CUISINE (お勧めフード)
+                  03. REGIONAL SOUL CUISINE (お勧めフード)
                 </div>
                 <h2 className="section-title">
                   Recommended Local Food, Cafes &amp; Tea Houses
@@ -587,7 +547,6 @@ export default function KonmaikePage() {
                 </p>
               </div>
             </div>
-
             <div className="filter-bar" id="food-cat-filters">
               <button type="button" className="filter-btn active" data-food-cat="all">
                 All Local Food
@@ -616,7 +575,6 @@ export default function KonmaikePage() {
                 Cafes, Kissaten &amp; Tea Houses (206)
               </button>
             </div>
-
             <div className="advisory-strip" id="food-safety-banner">
               <strong>Dietary &amp; Ingredient Note:</strong> Tags highlight
               prominent dish ingredients for quick browsing—they are{" "}
@@ -632,9 +590,7 @@ export default function KonmaikePage() {
               <em>Campylobacter</em> risk; legal drinking age is{" "}
               <strong>20+</strong>.
             </div>
-
             <div className="cards-grid" id="food-grid"></div>
-
             <div id="cafe-panel-wrap" style={{ display: "none" }}>
               <div className="cafe-note-banner">
                 <strong>
@@ -648,13 +604,11 @@ export default function KonmaikePage() {
               </div>
               <div className="cafe-grid" id="cafe-grid"></div>
             </div>
-
             <div className="load-more-wrap" id="food-more-wrap">
               <button type="button" className="btn-secondary" id="food-toggle-all">
                 Show All 47 Prefectures
               </button>
             </div>
-
             <div className="scenic-pair-grid">
               <figure
                 className="photo-slot scenic-pair-slot has-photo"
@@ -673,7 +627,6 @@ export default function KonmaikePage() {
                   data-photo-caption="photo-07"
                 ></figcaption>
               </figure>
-
               <figure
                 className="photo-slot scenic-pair-slot has-photo"
                 data-photo-wrap="photo-08"
@@ -711,12 +664,11 @@ export default function KonmaikePage() {
               loading="lazy"
             />
           </div>
-
           <div className="container">
             <div className="section-head">
               <div>
                 <div className="section-eyebrow">
-                  04 • SEASONAL MATSURI CALENDAR (おすすめイベント)
+                  04. SEASONAL MATSURI CALENDAR (おすすめイベント)
                 </div>
                 <h2 className="section-title">
                   Recommended Festivals &amp; Events
@@ -728,31 +680,28 @@ export default function KonmaikePage() {
                 </p>
               </div>
             </div>
-
             <div className="section-disclaimer">
               <strong>Seasonal Timing:</strong> Many matsuri follow weekends,
               lunar dates, or local trial schedules; always confirm exact
               yearly dates with municipal or shrine organizers before travel.
             </div>
-
             <div className="filter-bar" id="event-season-filters">
               <button type="button" className="filter-btn active" data-season="all">
                 All Seasons
               </button>
               <button type="button" className="filter-btn" data-season="spring">
-                Spring (Mar–May)
+                Spring (Mar-May)
               </button>
               <button type="button" className="filter-btn" data-season="summer">
-                Summer (Jun–Aug)
+                Summer (Jun-Aug)
               </button>
               <button type="button" className="filter-btn" data-season="autumn">
-                Autumn (Sep–Nov)
+                Autumn (Sep-Nov)
               </button>
               <button type="button" className="filter-btn" data-season="winter">
-                Winter (Dec–Feb)
+                Winter (Dec-Feb)
               </button>
             </div>
-
             <div className="cards-grid" id="events-grid"></div>
             <div className="load-more-wrap" id="events-more-wrap">
               <button type="button" className="btn-secondary" id="events-toggle-all">
@@ -768,7 +717,7 @@ export default function KonmaikePage() {
             <div className="section-head">
               <div>
                 <div className="section-eyebrow">
-                  05 • TRAVEL WITH RESPECT (日本のマナー紹介)
+                  05. TRAVEL WITH RESPECT (日本のマナー紹介)
                 </div>
                 <h2 className="section-title">
                   Japanese Manners &amp; Etiquette Guide
@@ -780,7 +729,6 @@ export default function KonmaikePage() {
                 </p>
               </div>
             </div>
-
             <div className="manners-grid manners-grid-9">
               <article className="manner-card">
                 <div className="manner-icon-wrap">
@@ -1005,13 +953,13 @@ export default function KonmaikePage() {
                 <div className="manner-tips">
                   <div className="tip-do">
                     <strong>Do:</strong> Confirm severe allergies directly with
-                    kitchen staff; pack knives &amp; &gt;100ml liquids in
+                    kitchen staff; pack knives &amp; &gt; 100ml liquids in
                     checked bags; check MAFF export certificates &amp;
                     home-country rules before taking meat products abroad.
                   </div>
                   <div className="tip-avoid">
                     <strong>Avoid:</strong> Assuming unbadged dishes are
-                    allergen-free, eating raw poultry (<em>torisashi</em> — MHLW
+                    allergen-free, eating raw poultry (<em>torisashi</em>—MHLW
                     advises avoiding raw chicken due to <em>Campylobacter</em>),
                     or packing blades in cabin luggage.
                   </div>
@@ -1074,7 +1022,7 @@ export default function KonmaikePage() {
             <div className="section-head">
               <div>
                 <div className="section-eyebrow">
-                  06 • HELP &amp; EMERGENCY CONTACTS (困った時の連絡先)
+                  06. HELP &amp; EMERGENCY CONTACTS (困った時の連絡先)
                 </div>
                 <h2 className="section-title">
                   Emergency Contacts &amp; Key Travel Rules
@@ -1085,7 +1033,6 @@ export default function KonmaikePage() {
                 </p>
               </div>
             </div>
-
             <div className="help-grid">
               <article className="help-card help-card-emergency">
                 <div className="help-card-header">
@@ -1214,7 +1161,7 @@ export default function KonmaikePage() {
             <div className="section-head">
               <div>
                 <div className="section-eyebrow">
-                  07 • COMPLETE REGIONAL DIRECTORY (47都道府県一覧)
+                  07. COMPLETE REGIONAL DIRECTORY (47都道府県一覧)
                 </div>
                 <h2 className="section-title">
                   All 47 Prefectures Quick Reference
@@ -1499,7 +1446,6 @@ export default function KonmaikePage() {
             loading="lazy"
           />
         </div>
-
         <div className="container">
           <div className="footer-grid">
             <div>
@@ -1513,11 +1459,10 @@ export default function KonmaikePage() {
                 Japan Prefecture Travel &amp; Culture Guide
               </span>
             </div>
-
             <div>
               <h4 className="footer-heading">Explore Sections</h4>
               <ul className="footer-links">
-                <li><a href="#map-section">Explore from Japan Map</a></li>
+                <li><a href="#map-section">Explore 47 Prefectures</a></li>
                 <li><a href="#sightseeing-section">Recommended Sightseeing</a></li>
                 <li><a href="#food-section">Recommended Food &amp; Cafes</a></li>
                 <li><a href="#events-section">Recommended Events</a></li>
@@ -1525,8 +1470,15 @@ export default function KonmaikePage() {
                 <li><a href="#help-section">Help &amp; Emergency Contacts</a></li>
                 <li><a href="#prefecture-index">All 47 Prefectures Index</a></li>
               </ul>
-            </div>
 
+              <h4 className="footer-heading" style={{ marginTop: "20px" }}>
+                InnBuddy
+              </h4>
+              <ul className="footer-links">
+                <li><a href="/">InnBuddy Home</a></li>
+                <li><a href="/shirangake/">Shirangake - Funny Japanese dialects media</a></li>
+              </ul>
+            </div>
             <div>
               <h4 className="footer-heading">Browse by Region</h4>
               <ul className="footer-links">
@@ -1539,7 +1491,6 @@ export default function KonmaikePage() {
                 <li><button type="button" data-footer-region="Kyushu/Okinawa">Kyushu / Okinawa (8)</button></li>
               </ul>
             </div>
-
             <div>
               <h4 className="footer-heading">Need Help in Japan?</h4>
               <ul className="essentials-list">
@@ -1569,11 +1520,6 @@ export default function KonmaikePage() {
             <span>
               2026 Konmaike — Japan 47 Prefectures Travel Atlas (Major
               Advisories &amp; Highlighted Claims Verified Nov 2026)
-            </span>
-            <span>
-              Map Attribution: Adapted from Geolonia&apos;s Japanese Prefectures
-              SVG (based on Wikipedia 日本地図.svg), licensed under GFDL •
-              Source: github.com/geolonia/japanese-prefectures
             </span>
           </div>
         </div>
@@ -1617,11 +1563,10 @@ export default function KonmaikePage() {
                 id="modal-close-btn"
                 aria-label="Close prefecture guide"
               >
-                ×
+                ✕
               </button>
             </div>
           </div>
-
           <div className="modal-tabs" role="tablist" id="modal-tabs">
             <button type="button" className="modal-tab active" data-mtab="overview">
               Overview &amp; Spots
@@ -1636,9 +1581,7 @@ export default function KonmaikePage() {
               Festivals &amp; Views
             </button>
           </div>
-
           <div className="modal-body" id="modal-body"></div>
-
           <div className="modal-footer">
             <button type="button" className="nav-pref-btn" id="modal-prev-btn">
               ← Previous
@@ -1688,7 +1631,7 @@ export default function KonmaikePage() {
               id="saved-close-btn"
               aria-label="Close saved trip modal"
             >
-              ×
+              ✕
             </button>
           </div>
           <div className="modal-body" id="saved-modal-body"></div>

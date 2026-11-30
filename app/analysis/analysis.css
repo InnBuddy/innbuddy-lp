@@ -1,0 +1,1489 @@
+/* app/analysis/analysis.css */
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/library/analysis/fonts/InstrumentSerif-400.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/library/analysis/fonts/InstrumentSerif-400-italic.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Shippori Mincho B1';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/library/analysis/fonts/ShipporiMinchoB1-700.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Zen Kaku Gothic New';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/library/analysis/fonts/ZenKakuGothicNew-400.woff2) format('woff2');
+}
+
+#innbuddy-scope {
+  --paper: #FFFFFF;
+  --paper-2: #FAFAF8;
+  --ink: #1A1712;
+  --ink-2: #6B6455;
+  --line: #E4E0D6;
+  --green: #1F3A2C;
+  --green-2: #16281F;
+  --terra: #E25B22;
+  --terra-dark: #C24916;
+  --gold: #A9852F;
+  --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --mincho: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: "Zen Kaku Gothic New", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Helvetica Neue", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP",
+    "Yu Gothic UI", Meiryo, sans-serif;
+  --max: 1280px;
+  --gutter: clamp(20px, 4vw, 56px);
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--sans);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 2.05;
+  letter-spacing: 0.04em;
+  font-feature-settings: "palt";
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+#innbuddy-scope *,
+#innbuddy-scope *::before,
+#innbuddy-scope *::after {
+  box-sizing: border-box;
+}
+
+#innbuddy-scope img {
+  display: block;
+  max-width: 100%;
+}
+
+#innbuddy-scope a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#innbuddy-scope button {
+  font-family: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+#innbuddy-scope .wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+#innbuddy-scope .label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+#innbuddy-scope h1,
+#innbuddy-scope h2,
+#innbuddy-scope h3 {
+  text-wrap: balance;
+}
+
+#innbuddy-scope #progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background: var(--terra);
+  z-index: 60;
+}
+
+/* Announcement */
+#innbuddy-scope #announce {
+  background: var(--green);
+  color: var(--paper);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+
+#innbuddy-scope #announce .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 38px;
+  text-align: center;
+}
+
+#innbuddy-scope #announce a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(255, 255, 255, 0.5);
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+#innbuddy-scope #ann-close {
+  opacity: 0.75;
+  font-size: 14px;
+  line-height: 1;
+  padding: 4px;
+}
+
+/* Header */
+#innbuddy-scope #header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#innbuddy-scope #header.scrolled {
+  border-bottom-color: var(--line);
+  box-shadow: 0 6px 24px rgba(26, 23, 18, 0.05);
+}
+
+#innbuddy-scope #header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  height: 74px;
+}
+
+#innbuddy-scope .brand {
+  display: inline-flex;
+  align-items: baseline;
+  font-size: 23px;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+#innbuddy-scope .brand .b-serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  margin-right: 1px;
+}
+
+#innbuddy-scope .brand .b-sans {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+#innbuddy-scope .brand .b-dot {
+  color: var(--terra);
+  font-weight: 800;
+}
+
+#innbuddy-scope .brand small {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--ink-2);
+  margin-left: 12px;
+  font-weight: 700;
+}
+
+#innbuddy-scope .gnav {
+  display: flex;
+  gap: 26px;
+}
+
+#innbuddy-scope .gnav a {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  position: relative;
+  padding: 6px 0;
+  white-space: nowrap;
+}
+
+#innbuddy-scope .gnav a i {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 11px;
+  color: var(--terra);
+  margin-right: 6px;
+}
+
+#innbuddy-scope .gnav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background: var(--ink);
+  transition: width 0.3s;
+}
+
+#innbuddy-scope .gnav a:hover::after {
+  width: 100%;
+}
+
+#innbuddy-scope .h-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+#innbuddy-scope .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 11px 20px;
+  border-radius: 8px;
+  transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+  white-space: nowrap;
+}
+
+#innbuddy-scope .btn:hover {
+  background: var(--green);
+  transform: translateY(-1px);
+}
+
+#innbuddy-scope .btn.terra {
+  background: var(--terra);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(226, 91, 34, 0.24);
+}
+
+#innbuddy-scope .btn.terra:hover {
+  background: var(--terra-dark);
+  box-shadow: 0 8px 22px rgba(226, 91, 34, 0.32);
+}
+
+#innbuddy-scope .btn.unlocked {
+  background: var(--green);
+  color: #fff;
+}
+
+#innbuddy-scope .btn.ghost {
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+}
+
+#innbuddy-scope .btn.ghost:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+#innbuddy-scope .btn-lg {
+  padding: 15px 28px;
+  font-size: 14px;
+}
+
+#innbuddy-scope #mbtn {
+  display: none;
+  width: 40px;
+  height: 40px;
+  position: relative;
+  z-index: 80;
+}
+
+#innbuddy-scope #mbtn span {
+  position: absolute;
+  left: 9px;
+  right: 9px;
+  height: 1.6px;
+  background: var(--ink);
+  transition: 0.3s;
+}
+
+#innbuddy-scope #mbtn span:nth-child(1) {
+  top: 15px;
+}
+
+#innbuddy-scope #mbtn span:nth-child(2) {
+  top: 24px;
+}
+
+#innbuddy-scope #mbtn.active span:nth-child(1) {
+  top: 19.5px;
+  transform: rotate(20deg);
+}
+
+#innbuddy-scope #mbtn.active span:nth-child(2) {
+  top: 19.5px;
+  transform: rotate(-20deg);
+}
+
+#innbuddy-scope #mnav {
+  position: fixed;
+  inset: 0;
+  background: var(--paper);
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 10vw;
+  gap: 2px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s;
+}
+
+#innbuddy-scope #mnav.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#innbuddy-scope #mnav a {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#innbuddy-scope #mnav a i {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 15px;
+  color: var(--terra);
+}
+
+#innbuddy-scope #mnav .mnav-cta {
+  margin-top: 24px;
+}
+
+#innbuddy-scope #mnav .mnav-foot {
+  margin-top: 22px;
+  font-size: 12px;
+  color: var(--ink-2);
+  letter-spacing: 0.1em;
+}
+
+/* Hero */
+#innbuddy-scope #top {
+  position: relative;
+  min-height: calc(100svh - 74px);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  overflow: hidden;
+  background: var(--green-2);
+}
+
+#innbuddy-scope .hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+#innbuddy-scope .hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(to bottom, rgba(10, 8, 5, 0.72), rgba(10, 8, 5, 0.28) 32%, rgba(10, 8, 5, 0.22) 66%, rgba(10, 8, 5, 0.56)),
+    linear-gradient(90deg, rgba(10, 8, 5, 0.45), rgba(10, 8, 5, 0.12) 55%, rgba(10, 8, 5, 0.08));
+}
+
+#innbuddy-scope .focus-copy {
+  position: absolute;
+  right: max(var(--gutter), calc((100vw - var(--max)) / 2));
+  top: 56%;
+  transform: translateY(-50%);
+  text-align: right;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: clamp(16px, 1.8vw, 24px);
+  line-height: 2.2;
+  color: #fff;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.55);
+  z-index: 2;
+}
+
+#innbuddy-scope .focus-copy .fl {
+  display: block;
+  opacity: 0;
+  filter: blur(14px);
+  transform: translateY(12px);
+  letter-spacing: 0.35em;
+  transition:
+    opacity 1.25s ease,
+    filter 1.25s ease,
+    transform 1.25s ease,
+    letter-spacing 1.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#innbuddy-scope .focus-copy .fl:nth-child(2) {
+  transition-delay: 0.3s;
+}
+
+#innbuddy-scope .focus-copy.run .fl {
+  opacity: 1;
+  filter: blur(0);
+  transform: none;
+  letter-spacing: 0.14em;
+}
+
+#innbuddy-scope .scroll-hint {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 58px;
+  z-index: 2;
+}
+
+#innbuddy-scope .scroll-hint i {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.35);
+  display: block;
+}
+
+#innbuddy-scope .scroll-hint b {
+  position: absolute;
+  left: 0;
+  top: -40%;
+  width: 1px;
+  height: 40%;
+  background: #fff;
+  animation: hint 2.2s ease-in-out infinite;
+  display: block;
+}
+
+@keyframes hint {
+  to {
+    top: 110%;
+  }
+}
+
+/* NEWコンテンツ（ストーリー風丸バッジ＋コンパクト四角カード） */
+#innbuddy-scope .new-contents-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 4;
+  padding-top: 12px;
+}
+
+#innbuddy-scope .new-contents-inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 12px var(--gutter);
+  overflow-x: auto;
+}
+
+/* インスタストーリー風の丸型バッジ（NEW / コンテンツ） */
+#innbuddy-scope .nc-story-badge {
+  flex: 0 0 auto;
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  padding: 2.5px;
+  background: conic-gradient(var(--terra), #E8B98A, #3C7A57, var(--terra));
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32);
+}
+
+#innbuddy-scope .nc-story-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: rgba(18, 22, 19, 0.88);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4px;
+}
+
+#innbuddy-scope .nc-story-top {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #E8B98A;
+  line-height: 1.15;
+}
+
+#innbuddy-scope .nc-story-sub {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #fff;
+  line-height: 1.2;
+  margin-top: 2px;
+}
+
+#innbuddy-scope .nc-grid {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* 半分サイズのコンパクトな四角カード */
+#innbuddy-scope .nc-card {
+  flex: 0 0 auto;
+  width: 176px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #fff;
+  transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+}
+
+#innbuddy-scope .nc-card:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.22);
+  border-color: #E8B98A;
+}
+
+#innbuddy-scope .nc-thumb {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: 5px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+#innbuddy-scope .nc-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#innbuddy-scope .nc-badge {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  background: var(--terra);
+  color: #fff;
+  padding: 1px 3.5px;
+  border-radius: 3px;
+  line-height: 1.2;
+}
+
+#innbuddy-scope .nc-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+#innbuddy-scope .nc-cat {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #E8B98A;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#innbuddy-scope .nc-title {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.35;
+  margin-top: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Sections */
+#innbuddy-scope section.block {
+  padding: clamp(76px, 10vw, 128px) 0;
+}
+
+#innbuddy-scope .sec-head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 18px 40px;
+  align-items: end;
+  margin-bottom: clamp(40px, 6vw, 72px);
+}
+
+#innbuddy-scope .sec-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+#innbuddy-scope .sec-eyebrow .no {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 13px;
+  color: var(--terra);
+}
+
+#innbuddy-scope .sec-eyebrow .lb {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+#innbuddy-scope .sec-eyebrow .ln {
+  flex: 0 1 clamp(60px, 8vw, 140px);
+  height: 1px;
+  background: var(--line);
+}
+
+#innbuddy-scope .sec-head h2 {
+  font-size: clamp(24px, 3.2vw, 38px);
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  font-family: var(--mincho);
+}
+
+#innbuddy-scope .sec-lead {
+  color: var(--ink-2);
+  font-size: 14px;
+  line-height: 2.1;
+  max-width: 600px;
+  margin-top: 14px;
+}
+
+#innbuddy-scope .unlocked-pill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--green);
+  background: rgba(31, 58, 44, 0.08);
+  border: 1px solid rgba(31, 58, 44, 0.25);
+  padding: 7px 14px;
+  border-radius: 99px;
+}
+
+/* Standalone Guides Grid */
+#innbuddy-scope .mrow {
+  display: grid;
+  gap: clamp(24px, 3.2vw, 44px);
+  align-items: start;
+}
+
+#innbuddy-scope .r2-guides {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(32px, 5vw, 64px);
+  max-width: 980px;
+}
+
+#innbuddy-scope .r2-guides .card:nth-child(2) {
+  margin-top: 56px;
+}
+
+#innbuddy-scope .card {
+  position: relative;
+  display: block;
+}
+
+#innbuddy-scope .card .frame {
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--paper-2);
+  position: relative;
+}
+
+#innbuddy-scope .card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#innbuddy-scope .card:hover img {
+  transform: scale(1.04);
+}
+
+#innbuddy-scope .f-11 {
+  aspect-ratio: 1 / 1;
+}
+
+#innbuddy-scope .card .cap {
+  padding-top: 18px;
+}
+
+#innbuddy-scope .cap-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+#innbuddy-scope .cap-no {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 13px;
+  color: var(--terra);
+}
+
+#innbuddy-scope .cap-cat {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--ink-2);
+}
+
+#innbuddy-scope .pill {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  padding: 4px 10px;
+  border-radius: 99px;
+}
+
+#innbuddy-scope .pill.free {
+  border: 1px solid var(--line);
+  color: var(--ink-2);
+}
+
+#innbuddy-scope .card h3 {
+  font-size: clamp(18px, 1.9vw, 23px);
+  line-height: 1.65;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  font-family: var(--mincho);
+}
+
+#innbuddy-scope .card .desc {
+  font-size: 13.5px;
+  line-height: 2;
+  color: var(--ink-2);
+  margin-top: 8px;
+}
+
+#innbuddy-scope .card-cta-wrap {
+  margin-top: 18px;
+}
+
+#innbuddy-scope .card-dl-btn {
+  width: 100%;
+  padding: 14px 22px;
+  font-size: 13.5px;
+}
+
+/* Editorial band */
+#innbuddy-scope .band {
+  position: relative;
+  height: min(56vh, 520px);
+  min-height: 360px;
+  overflow: hidden;
+  background: var(--green-2);
+}
+
+#innbuddy-scope .band img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#innbuddy-scope .band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(18, 15, 9, 0.38), rgba(18, 15, 9, 0.65));
+}
+
+#innbuddy-scope .band-copy {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  text-align: center;
+  color: #fff;
+  padding: var(--gutter);
+}
+
+#innbuddy-scope .band-en {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(32px, 5.4vw, 60px);
+  letter-spacing: 0.02em;
+}
+
+#innbuddy-scope .band-jp {
+  margin-top: 16px;
+  font-family: var(--mincho);
+  font-weight: 700;
+  font-size: clamp(14px, 1.9vw, 19px);
+  letter-spacing: 0.14em;
+}
+
+#innbuddy-scope .band-note {
+  margin-top: 22px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* Hanging Bookshelf */
+#innbuddy-scope .coming-badge {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 14px;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  padding: 4px 12px;
+  border-radius: 99px;
+  border: 1px solid var(--terra);
+  color: var(--terra);
+}
+
+#innbuddy-scope .hanging-stage {
+  position: relative;
+  background: linear-gradient(180deg, #F5F2EA 0%, #FAF8F3 100%);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 48px;
+}
+
+#innbuddy-scope .hanging-stage--soon {
+  background: linear-gradient(180deg, #F2EFE7 0%, #F8F6F0 100%);
+}
+
+#innbuddy-scope .ceiling-rail {
+  height: 10px;
+  width: 100%;
+  background: linear-gradient(90deg, #2B261E 0%, #66513A 50%, #2B261E 100%);
+  box-shadow: 0 6px 18px rgba(26, 23, 18, 0.22);
+}
+
+#innbuddy-scope .hanging-viewport {
+  width: 100%;
+  overflow-x: auto;
+  padding: 0 var(--gutter) 12px;
+}
+
+#innbuddy-scope .hanging-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(14px, 2vw, 24px);
+  min-width: max-content;
+  margin: 0 auto;
+}
+
+#innbuddy-scope .hanging-unit {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+#innbuddy-scope .hanging-unit--static {
+  cursor: default;
+}
+
+#innbuddy-scope .cord {
+  width: 1.5px;
+  height: 48px;
+  background: linear-gradient(to bottom, #7A6A53, #C9B99E);
+  display: block;
+}
+
+#innbuddy-scope .hanging-book {
+  position: relative;
+  width: var(--bw);
+  height: var(--bh);
+  background: var(--bc);
+  border-radius: 4px 4px 8px 8px;
+  overflow: hidden;
+  transform-origin: top center;
+  animation: bookSwing 4.8s ease-in-out var(--swing-delay, 0s) infinite;
+  box-shadow:
+    inset -5px 0 8px rgba(0, 0, 0, 0.35),
+    inset 2px 0 3px rgba(255, 255, 255, 0.2),
+    0 18px 30px -10px rgba(26, 23, 18, 0.35);
+  transition:
+    width 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    border-radius 0.35s ease;
+}
+
+/* ホバーまたはタップ時：エリア別本棚だけ正面（表紙）を向く */
+#innbuddy-scope .hanging-unit:not(.hanging-unit--static):hover .hanging-book,
+#innbuddy-scope .hanging-unit:not(.hanging-unit--static).is-open .hanging-book {
+  width: 280px;
+  animation: none;
+  transform: rotate(0deg);
+  border-radius: 8px;
+  box-shadow:
+    0 24px 48px -12px rgba(26, 23, 18, 0.48),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+
+@keyframes bookSwing {
+  0%, 100% {
+    transform: rotate(-2.4deg);
+  }
+  50% {
+    transform: rotate(2.4deg);
+  }
+}
+
+/* 背表紙レイヤー */
+#innbuddy-scope .book-spine-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 8px;
+  opacity: 1;
+  transition: opacity 0.22s ease;
+}
+
+#innbuddy-scope .hanging-unit:not(.hanging-unit--static):hover .book-spine-face,
+#innbuddy-scope .hanging-unit:not(.hanging-unit--static).is-open .book-spine-face {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#innbuddy-scope .spin-ring {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px dashed rgba(244, 241, 232, 0.72);
+  display: grid;
+  place-items: center;
+  animation: materialSpin var(--spin-dur, 12s) linear infinite;
+  flex-shrink: 0;
+}
+
+#innbuddy-scope .hanging-unit.light .spin-ring {
+  border-color: rgba(38, 34, 27, 0.55);
+}
+
+#innbuddy-scope .spin-glyph {
+  font-size: 13px;
+  line-height: 1;
+  color: #F4F1E8;
+  display: inline-block;
+  animation: materialSpinReverse var(--spin-dur, 12s) linear infinite;
+}
+
+#innbuddy-scope .hanging-unit.light .spin-glyph {
+  color: #26221B;
+}
+
+@keyframes materialSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes materialSpinReverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+#innbuddy-scope .b-spine {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+/* 縦書きで中黒「・」が左詰めにならないよう palt を解除して中央軸に揃える */
+#innbuddy-scope .b-title {
+  font-family: var(--mincho);
+  font-weight: 700;
+  color: #F4F1E8;
+  font-size: 13.5px;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  font-feature-settings: normal;
+  text-orientation: upright;
+  text-align: center;
+}
+
+#innbuddy-scope .b-year {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 700;
+  color: rgba(244, 241, 232, 0.78);
+  letter-spacing: 0.08em;
+  font-feature-settings: normal;
+}
+
+/* ESG本棚の「準備中」拡大＆丸囲みバッジ */
+#innbuddy-scope .soon-circle {
+  writing-mode: horizontal-tb;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(244, 241, 232, 0.85);
+  background: rgba(255, 255, 255, 0.12);
+  color: #F4F1E8;
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+#innbuddy-scope .hanging-unit.light .soon-circle {
+  border-color: rgba(38, 34, 27, 0.72);
+  background: rgba(38, 34, 27, 0.08);
+  color: #26221B;
+}
+
+#innbuddy-scope .hanging-unit.light .b-title {
+  color: #26221B;
+}
+
+#innbuddy-scope .hanging-unit.light .b-year {
+  color: rgba(38, 34, 27, 0.65);
+}
+
+/* 表面（表紙）レイヤー：エリア別本棚のホバー/選択時にフェードイン */
+#innbuddy-scope .book-front-face {
+  position: absolute;
+  inset: 0;
+  width: 280px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #F4F1E8;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease 0.12s;
+  cursor: default;
+}
+
+#innbuddy-scope .hanging-unit.light .book-front-face {
+  color: #26221B;
+}
+
+#innbuddy-scope .hanging-unit:not(.hanging-unit--static):hover .book-front-face,
+#innbuddy-scope .hanging-unit:not(.hanging-unit--static).is-open .book-front-face {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#innbuddy-scope .bf-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  padding-bottom: 10px;
+}
+
+#innbuddy-scope .hanging-unit.light .bf-top {
+  border-bottom-color: rgba(38, 34, 27, 0.18);
+}
+
+#innbuddy-scope .bf-sub {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  opacity: 0.85;
+}
+
+#innbuddy-scope .bf-mini-ring {
+  font-size: 12px;
+  animation: materialSpin 8s linear infinite;
+}
+
+#innbuddy-scope .bf-title {
+  font-family: var(--mincho);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-top: 10px;
+}
+
+#innbuddy-scope .bf-summary {
+  font-size: 12.5px;
+  line-height: 1.75;
+  opacity: 0.92;
+  margin: 10px 0 auto;
+}
+
+#innbuddy-scope .bf-btn {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 12.5px;
+  margin-top: 14px;
+}
+
+#innbuddy-scope .shelf-note {
+  margin-top: 22px;
+  font-size: 11.5px;
+  color: var(--ink-2);
+  letter-spacing: 0.05em;
+}
+
+/* 04: 資料無料ダウンロードバナー */
+#innbuddy-scope .dl-banner {
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: clamp(36px, 5vw, 64px);
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+#innbuddy-scope .dl-banner-copy .label {
+  color: var(--terra);
+  display: block;
+  margin-bottom: 10px;
+}
+
+#innbuddy-scope .dl-banner-copy h2 {
+  font-family: var(--mincho);
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+#innbuddy-scope .dl-banner-copy p {
+  font-size: 14px;
+  line-height: 2;
+  color: var(--ink-2);
+  margin-top: 12px;
+}
+
+#innbuddy-scope .dl-banner-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 05: 特設ページ・運営メディア・問い合わせ導線 */
+#innbuddy-scope .eco-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+#innbuddy-scope .eco-card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 28px 26px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+#innbuddy-scope .eco-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--ink);
+  box-shadow: 0 14px 30px rgba(26, 23, 18, 0.06);
+}
+
+#innbuddy-scope .eco-tag {
+  align-self: flex-start;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  color: var(--terra);
+}
+
+#innbuddy-scope .eco-card h3 {
+  font-family: var(--mincho);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+#innbuddy-scope .eco-card p {
+  font-size: 13px;
+  line-height: 1.95;
+  color: var(--ink-2);
+  flex: 1;
+}
+
+#innbuddy-scope .eco-btn {
+  width: 100%;
+  margin-top: 6px;
+}
+
+#innbuddy-scope .contact-cta-box {
+  margin-top: 40px;
+  background: var(--green);
+  color: #fff;
+  border-radius: 16px;
+  padding: clamp(32px, 4.5vw, 52px);
+  display: grid;
+  grid-template-columns: 1.3fr auto;
+  gap: 28px;
+  align-items: center;
+}
+
+#innbuddy-scope .contact-eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: #E8B98A;
+  margin-bottom: 10px;
+}
+
+#innbuddy-scope .contact-cta-box h3 {
+  font-family: var(--mincho);
+  font-size: clamp(20px, 2.5vw, 28px);
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+#innbuddy-scope .contact-cta-box p {
+  font-size: 13.5px;
+  line-height: 1.95;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 10px;
+}
+
+/* Footer */
+#innbuddy-scope footer {
+  background: var(--ink);
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: clamp(76px, 10vw, 128px);
+}
+
+#innbuddy-scope footer .top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding: clamp(56px, 7vw, 84px) 0 60px;
+}
+
+#innbuddy-scope footer .brand {
+  color: #fff;
+}
+
+#innbuddy-scope footer .f-desc {
+  font-size: 13px;
+  line-height: 2.15;
+  margin-top: 18px;
+  max-width: 34em;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+#innbuddy-scope footer h4 {
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+#innbuddy-scope footer ul {
+  padding: 0;
+  margin: 0;
+}
+
+#innbuddy-scope footer li {
+  list-style: none;
+  margin-bottom: 12px;
+}
+
+#innbuddy-scope footer li a {
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  transition: color 0.2s;
+}
+
+#innbuddy-scope footer li a:hover {
+  color: #fff;
+}
+
+#innbuddy-scope footer .bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 26px 0 34px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 30px;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* Toast */
+#innbuddy-scope #toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translate(-50%, 16px);
+  background: var(--ink);
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 14px 24px;
+  border-radius: 10px;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.35s;
+  z-index: 130;
+  max-width: 90vw;
+  text-align: center;
+}
+
+#innbuddy-scope #toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* Scroll reveal */
+#innbuddy-scope .rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--d, 0s);
+}
+
+#innbuddy-scope .rv.in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Responsive */
+@media (max-width: 1080px) {
+  #innbuddy-scope .gnav {
+    display: none;
+  }
+  #innbuddy-scope #mbtn {
+    display: block;
+  }
+  #innbuddy-scope .dl-banner,
+  #innbuddy-scope .contact-cta-box {
+    grid-template-columns: 1fr;
+  }
+  #innbuddy-scope .eco-grid {
+    grid-template-columns: 1fr;
+  }
+  #innbuddy-scope footer .top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  #innbuddy-scope .h-actions .btn.ghost {
+    display: none;
+  }
+  #innbuddy-scope .r2-guides {
+    grid-template-columns: 1fr;
+  }
+  #innbuddy-scope .r2-guides .card:nth-child(2) {
+    margin-top: 0;
+  }
+  #innbuddy-scope .sec-head {
+    grid-template-columns: 1fr;
+  }
+  #innbuddy-scope footer .top {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  #innbuddy-scope .focus-copy {
+    top: auto;
+    bottom: 10vh;
+    transform: none;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #innbuddy-scope .hanging-book,
+  #innbuddy-scope .spin-ring,
+  #innbuddy-scope .spin-glyph,
+  #innbuddy-scope .bf-mini-ring {
+    animation: none;
+  }
+  #innbuddy-scope .rv {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  #innbuddy-scope .focus-copy .fl {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+}
