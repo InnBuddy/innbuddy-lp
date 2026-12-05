@@ -252,7 +252,7 @@ const frameworkCategories = [
 ]
 
 const otas = ['楽天トラベル', 'じゃらんnet', '一休.com', 'Yahoo!トラベル / るるぶ等']
-const overseas = ['Booking.com', 'Agoda', 'Expedia', 'Trip.com / その他']
+const overseas = ['Booking.com （ブッキングドットコム）', 'Agoda （アゴダ）', 'Expedia （エクスペディア）', 'Trip.com（トリップドットコム）/ Traveloka(トラベロカ)等']
 
 const faqs = [
   ['まだ契約するか決めていませんが、相談だけでもいいですか?', 'もちろんです。「自社の運用に問題があるか見てほしい」「どこまで任せられるのか知りたい」というご相談からでも構いません。'],
@@ -1095,7 +1095,7 @@ export default function Page() {
         <div className="wrap">
           <p className="section-kicker">CASE STUDIES</p>
           <h2>
-            これまでの<span>主な支援紹介</span>
+            InnBuddyの<span>直近の支援・取り組み紹介</span>
           </h2>
           <p className="intro">
             宿ごとに異なる魅力に、宿ごとの答えを。<br />
@@ -1318,7 +1318,7 @@ export default function Page() {
               rel="noopener noreferrer"
               className="offer-campaign-btn"
             >
-              特別キャンペーン希望の方はこちらからご連絡ください <Arrow />
+              特別キャンペーン希望の方は<br />こちらからご連絡ください <Arrow />
             </a>
           </div>
         </div>

@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 
 export const metadata: Metadata = {
-  title: 'HOTEL × SDGs 2030 — FROM EARTH TO HOTEL',
+  title: '宿とサステナブル — 地域と未来をつなぐSDGsホテル経営',
   description: '地球から始まって、最後に自分の宿へ戻ってくるデジタル・エディトリアル。',
 }
 
