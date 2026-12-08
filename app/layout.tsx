@@ -1,14 +1,19 @@
+import type { Metadata } from "next";
 import "./globals.css";
 import { Suspense } from "react";
 import HubSpotTracker from "@/components/HubSpotTracker";
 
-export const metadata = {
+export const metadata: Metadata = {
+  metadataBase: new URL("https://innbuddy-japan.com"),
   title: "宿泊施設の心強い「みかた」｜OTA運用代行 インバウンド集客支援",
   description:
     "楽天トラベル・じゃらん・Booking.com・Agoda・Trip.com・Travelokaなど、国内・海外OTAをまとめて運用。販売戦略・価格調整・サイトコントローラーまで。1ヶ月無料トライアル実施中。",
   icons: {
     icon: "/icon.png",
     apple: "/icon.png",
+  },
+  alternates: {
+    canonical: "/",
   },
 };
 

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getArticleBySlug, getArticles, getImage, formatDate } from "@/lib/journal/articles";
@@ -36,7 +37,11 @@ export function generateStaticParams() {
   return articles.map((a: any) => ({ slug: a.slug }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
   const { slug } = await params;
   const a = getArticleBySlug(slug);
   if (!a) return {};
@@ -48,6 +53,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${titleText} | InnBuddy JOURNAL`,
     description: excerptText,
+    alternates: {
+      canonical: `/journal/articles/${slug}/`,
+    },
   };
 }
 
@@ -160,12 +168,12 @@ export default async function ArticlePage({ params }: any) {
       `}} />
 
       <header className="article-headbar container">
-        <Link className="logo serif" href="/journal">
+        <Link className="logo serif" href="/journal/">
           InnBuddy <span className="logo-pill">JOURNAL</span>
         </Link>
         <div className="head-right">
-          <Link className="back" href="/journal">
-            - JOURNAL
+          <Link className="back" href="/journal/">
+- JOURNAL
           </Link>
           <div className="lang">
             <a href="?lang=ja"><button type="button" className="lang-ja" style={{ pointerEvents: 'none' }}>日本語</button></a>
@@ -222,7 +230,7 @@ export default async function ArticlePage({ params }: any) {
               {related.map((r: any) => {
                 const rDate = r.meta?.date || r.date;
                 return (
-                  <Link href={`/journal/articles/${r.slug}`} key={r.slug}>
+                  <Link href={`/journal/articles/${r.slug}/`} key={r.slug}>
                     <img src={resolveJournalImage(r)} alt={getVal(r.title, 'ja')} />
                     <div className="t">
                       <div className="d">
@@ -242,14 +250,14 @@ export default async function ArticlePage({ params }: any) {
           
           <div className="pager">
             {prev ? (
-              <Link href={`/journal/articles/${prev.slug}`}>
-                - <span className="ja-only">{getVal(prev.title, 'ja')}</span>
+              <Link href={`/journal/articles/${prev.slug}/`}>
+- <span className="ja-only">{getVal(prev.title, 'ja')}</span>
                   <span className="en-only">{getVal(prev.title, 'en')}</span>
                   <span className="zh-only">{getVal(prev.title, 'zh')}</span>
               </Link>
             ) : <span />}
             {next ? (
-              <Link href={`/journal/articles/${next.slug}`}>
+              <Link href={`/journal/articles/${next.slug}/`}>
                   <span className="ja-only">{getVal(next.title, 'ja')}</span>
                   <span className="en-only">{getVal(next.title, 'en')}</span>
                   <span className="zh-only">{getVal(next.title, 'zh')}</span> -

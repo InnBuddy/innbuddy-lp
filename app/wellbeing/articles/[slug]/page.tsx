@@ -1,6 +1,7 @@
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import parse, { HTMLReactParserOptions, domToReact, Element, Text } from 'html-react-parser';
+import parse, { HTMLReactParserOptions, domToReact, Element, Text, DOMNode } from 'html-react-parser';
 import articlesData from '@/data/wellbeingarticles.json';
 
 interface Article {
@@ -37,6 +38,38 @@ export async function generateStaticParams() {
   return articles.map((article) => ({
     slug: article.base_id,
   }));
+}
+
+// 各記事のcanonical・title・descriptionを静的生成
+export async function generateMetadata(props: {
+  params: Promise<{ slug: string }> | { slug: string };
+}): Promise<Metadata> {
+  const params = await Promise.resolve(props.params);
+  const slug = params.slug;
+  const articles = articlesData as Article[];
+  const article = articles.find((a) => a.base_id === slug);
+
+  if (!article) {
+    return {
+      title: '記事が見つかりません｜InnBuddy Well-being',
+    };
+  }
+
+  // HTMLタグを除去して冒頭120文字をdescription用に抽出
+  const plainText = article.html
+    .replace(/<[^>]*>/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const description =
+    plainText.length > 120 ? `${plainText.slice(0, 120)}...` : plainText;
+
+  return {
+    title: `${article.title}｜InnBuddy Well-being`,
+    description,
+    alternates: {
+      canonical: `/wellbeing/articles/${slug}/`,
+    },
+  };
 }
 
 export default async function ArticleDetailPage(props: {
@@ -103,7 +136,7 @@ export default async function ArticleDetailPage(props: {
               if (linkedArticle) {
                 return (
                   <Link
-                    href={`/wellbeing/articles/${linkedArticle.base_id}`}
+                    href={`/wellbeing/articles/${linkedArticle.base_id}/`}
                     className="flex items-center gap-3 px-4 py-3.5 my-2.5 bg-white hover:bg-[#fbfaf6] rounded-xl border border-gray-200 hover:border-[#3a5a40]/40 text-[#1a231c] text-sm font-bold transition-all shadow-sm w-full max-w-md group"
                   >
                     <span className="bg-[#f4f1de] px-2 py-0.5 rounded text-[11px] text-[#3a5a40] font-mono group-hover:bg-[#3a5a40] group-hover:text-white transition-colors">
@@ -131,11 +164,10 @@ export default async function ArticleDetailPage(props: {
             const cleanSlug = href.replace(/\.md$/, '').replace(/^\.\//, '');
             return (
               <Link
-                href={`/wellbeing/articles/${cleanSlug}`}
+                href={`/wellbeing/articles/${cleanSlug}/`}
                 className="text-[#3a5a40] hover:underline font-bold break-words"
               >
-                {/* @ts-ignore */}
-                {domToReact(domNode.children, options)}
+                {domToReact(domNode.children as DOMNode[], options)}
               </Link>
             );
           }
@@ -149,16 +181,14 @@ export default async function ArticleDetailPage(props: {
                 rel="noopener noreferrer"
                 className="text-[#3a5a40] underline underline-offset-2 hover:opacity-80 font-medium break-all"
               >
-                {/* @ts-ignore */}
-                {domToReact(domNode.children, options)}
+                {domToReact(domNode.children as DOMNode[], options)}
               </a>
             );
           }
 
           return (
             <Link href={href} className="text-[#3a5a40] hover:underline font-bold break-words">
-              {/* @ts-ignore */}
-              {domToReact(domNode.children, options)}
+              {domToReact(domNode.children as DOMNode[], options)}
             </Link>
           );
         }
@@ -171,75 +201,67 @@ export default async function ArticleDetailPage(props: {
 
         // ▼ 記事タイトル（H1）: 背景 #e8eedd、文字色 #3a5a40 に変更
         if (className.includes('art-h1') || domNode.name === 'h1') {
-          // @ts-ignore
           return (
             <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#3a5a40] bg-[#e8eedd] p-5 sm:p-7 md:p-8 rounded-2xl sm:rounded-3xl leading-snug sm:leading-tight mb-8 tracking-tight break-words shadow-sm">
-              {domToReact(domNode.children, options)}
+              {domToReact(domNode.children as DOMNode[], options)}
             </h1>
           );
         }
 
         if (className.includes('art-h2') || domNode.name === 'h2') {
-          // @ts-ignore
           return (
             <h2 className="text-xl md:text-2xl font-bold text-[#3a5a40] leading-snug mt-12 mb-6 tracking-tight flex items-center gap-3 break-words">
               <span className="w-1.5 h-6 bg-[#D3E173] rounded-full inline-block shrink-0"></span>
-              {domToReact(domNode.children, options)}
+              {domToReact(domNode.children as DOMNode[], options)}
             </h2>
           );
         }
 
         if (className.includes('art-h3') || domNode.name === 'h3') {
-          // @ts-ignore
           return (
             <h3 className="text-lg md:text-xl font-bold text-[#1a231c] mt-10 mb-4 break-words">
-              {domToReact(domNode.children, options)}
+              {domToReact(domNode.children as DOMNode[], options)}
             </h3>
           );
         }
 
         if (className.includes('art-p') || domNode.name === 'p') {
-          // @ts-ignore
           return (
             <p className="text-[15px] md:text-base text-gray-700 leading-[1.9] mb-6 tracking-wide break-words">
-              {domToReact(domNode.children, options)}
+              {domToReact(domNode.children as DOMNode[], options)}
             </p>
           );
         }
 
         if (className.includes('quote-box') || domNode.name === 'blockquote') {
-          // @ts-ignore
           return (
             <blockquote className="bg-[#f8f9fa] border-l-4 border-[#3a5a40] p-4 sm:p-6 md:p-8 rounded-r-xl my-8 text-gray-700 italic shadow-sm break-words">
-              {domToReact(domNode.children, options)}
+              {domToReact(domNode.children as DOMNode[], options)}
             </blockquote>
           );
         }
 
         // 出典などの番号付きリスト
         if (domNode.name === 'ol') {
-          // @ts-ignore
           return (
             <ol className="list-decimal pl-6 mb-8 text-[14px] md:text-[15px] text-gray-600 leading-[1.8] space-y-3 marker:text-[#3a5a40] marker:font-bold break-words">
-              {domToReact(domNode.children, options)}
+              {domToReact(domNode.children as DOMNode[], options)}
             </ol>
           );
         }
 
         if (className.includes('art-ul') || domNode.name === 'ul') {
-          // @ts-ignore
           return (
             <ul className="list-disc pl-6 mb-8 text-[15px] md:text-base text-gray-700 leading-[1.8] space-y-2 marker:text-[#3a5a40] break-words">
-              {domToReact(domNode.children, options)}
+              {domToReact(domNode.children as DOMNode[], options)}
             </ul>
           );
         }
 
         if (domNode.name === 'li') {
-          // @ts-ignore
           return (
             <li className="pl-1 leading-relaxed break-words">
-              {domToReact(domNode.children, options)}
+              {domToReact(domNode.children as DOMNode[], options)}
             </li>
           );
         }
@@ -284,7 +306,7 @@ export default async function ArticleDetailPage(props: {
       <header className="w-full bg-[#C7DC68] sticky top-0 z-50 shadow-sm border-b border-[#3a5a40]/15 py-3.5 px-4 sm:px-6">
         <div className="max-w-[1200px] mx-auto flex items-center justify-between">
           <Link
-            href="/wellbeing/articles"
+            href="/wellbeing/articles/"
             className="text-xs md:text-sm font-bold text-[#1a231c] hover:text-[#3a5a40] flex items-center gap-1.5 transition-colors bg-white/70 hover:bg-white px-3.5 py-1.5 rounded-full shadow-sm shrink-0"
           >
             <span>←</span> 記事一覧へ戻る
@@ -357,7 +379,7 @@ export default async function ArticleDetailPage(props: {
                         return (
                           <li key={a.id}>
                             <Link
-                              href={`/wellbeing/articles/${a.base_id}`}
+                              href={`/wellbeing/articles/${a.base_id}/`}
                               className={`block text-[11px] py-1 transition-colors truncate ${
                                 isCurrentArticle
                                   ? 'text-[#3a5a40] font-bold underline'
@@ -402,7 +424,7 @@ export default async function ArticleDetailPage(props: {
         <div className="max-w-[1400px] mx-auto relative z-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <div className="lg:col-span-5 flex flex-col justify-between">
             <div>
-              <Link href="/wellbeing#top" className="text-2xl font-bold text-[#f4f1de] flex items-center gap-2 mb-4">
+              <Link href="/wellbeing/#top" className="text-2xl font-bold text-[#f4f1de] flex items-center gap-2 mb-4">
                 <span>InnBuddy <span className="font-light opacity-80">Well-being</span></span>
               </Link>
               <p className="text-xs sm:text-sm text-gray-200 max-w-sm mb-6 font-medium leading-relaxed">
@@ -418,20 +440,20 @@ export default async function ArticleDetailPage(props: {
               <h4 className="font-bold text-[#f4f1de] mb-4 uppercase tracking-wider border-b border-[#f4f1de]/30 pb-2 inline-block">MENU</h4>
               <ul className="space-y-3 font-medium text-gray-200">
                 <li><a href="https://innbuddy-japan.com/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">InnBuddyとは</a></li>
-                <li><a href="https://innbuddy-japan.com/team" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">運営チーム</a></li>
-                <li><a href="https://innbuddy-japan.com/library" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">他のメディアも見る</a></li>
+                <li><a href="https://innbuddy-japan.com/team/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">運営チーム</a></li>
+                <li><a href="https://innbuddy-japan.com/library/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">他のメディアも見る</a></li>
               </ul>
             </div>
             <div>
               <h4 className="font-bold text-[#f4f1de] mb-4 uppercase tracking-wider border-b border-[#f4f1de]/30 pb-2 inline-block">SUPPORT</h4>
               <ul className="space-y-3 font-medium text-gray-200">
-                <li><a href="https://innbuddy-japan.com/contact" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">お問い合わせ</a></li>
+                <li><a href="https://innbuddy-japan.com/contact/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">お問い合わせ</a></li>
               </ul>
             </div>
             <div className="flex flex-col justify-start items-start">
               <h4 className="font-bold text-[#f4f1de] mb-4 uppercase tracking-wider border-b border-[#f4f1de]/30 pb-2 inline-block">AUDIT</h4>
               <Link
-                href="/wellbeing#top"
+                href="/wellbeing/#top"
                 className="inline-block bg-[#f4f1de] text-[#3a5a40] border-2 border-[#f4f1de] hover:bg-[#3a5a40] hover:text-[#f4f1de] px-6 py-2.5 rounded-full font-bold transition-all text-xs shadow-md"
               >
                 無料診断を受ける

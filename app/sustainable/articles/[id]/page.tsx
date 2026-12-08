@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import articlesData from "@/data/sustainablearticles.json";
 import "../articles.css";
@@ -12,6 +13,40 @@ export async function generateStaticParams() {
   return articles.map((art) => ({
     id: String(art.id),
   }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const articles = articlesData as unknown as ArticleItem[];
+  const article = Array.isArray(articles)
+    ? articles.find((a) => String(a.id) === String(id))
+    : undefined;
+
+  if (!article) {
+    return {
+      title: "記事が見つかりません｜InnBuddy Sustainable",
+    };
+  }
+
+  // lead（リード文）があれば優先し、なければarticleHtmlの冒頭からdescriptionを生成
+  const rawText = (article.lead || article.articleHtml || "")
+    .replace(/<[^>]*>/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  const description =
+    rawText.length > 120 ? `${rawText.slice(0, 120)}...` : rawText;
+
+  return {
+    title: `${article.title}｜InnBuddy Sustainable`,
+    description,
+    alternates: {
+      canonical: `/sustainable/articles/${id}/`,
+    },
+  };
 }
 
 export default async function SustainableArticlePage({

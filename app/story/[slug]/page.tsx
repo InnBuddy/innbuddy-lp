@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { LOCAL_STORIES } from '@/data/localStories';
@@ -9,13 +10,33 @@ export async function generateStaticParams() {
   return LOCAL_STORIES.map((article) => ({ slug: article.id }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
   const { slug } = await params;
   const article = LOCAL_STORIES.find((item) => item.id === slug);
   if (!article) return {};
 
+  const rawText = (
+    (article as { description?: string; excerpt?: string }).description ||
+    (article as { description?: string; excerpt?: string }).excerpt ||
+    article.content ||
+    ''
+  )
+    .replace(/<[^>]*>/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const description =
+    rawText.length > 120 ? `${rawText.slice(0, 120)}...` : rawText;
+
   return {
     title: `${article.title} | WAAI STORY - InnBuddy`,
+    description,
+    alternates: {
+      canonical: `/story/${slug}/`,
+    },
   };
 }
 
@@ -29,7 +50,7 @@ export default async function StoryDetailPage({ params }: { params: Promise<{ sl
       <div className="max-w-3xl mx-auto">
         <div className="mb-8">
           <Link
-            href="/story"
+            href="/story/"
             className="inline-flex items-center gap-1.5 text-sm text-[#666666] hover:text-[#1a1a1a] transition-colors"
           >
             <span>←</span>
@@ -69,7 +90,7 @@ export default async function StoryDetailPage({ params }: { params: Promise<{ sl
 
         <footer className="mt-16 pt-8 border-t border-[#e8e1d5] text-center">
           <Link
-            href="/story"
+            href="/story/"
             className="inline-flex items-center justify-center px-8 py-3 rounded-full border border-[#1a1a1a] text-sm font-medium text-[#1a1a1a] hover:bg-[#1a1a1a] hover:text-white transition-colors"
           >
             ← ストーリー一覧へ戻る
