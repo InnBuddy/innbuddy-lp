@@ -123,7 +123,7 @@ const STANDALONE_GUIDES: StandaloneGuide[] = [
     category: 'インバウンド / 集客計画',
     badgeText: '無料PDF',
     title: 'インバウンド年間繁忙期カレンダー',
-    desc: '訪日インバウンド上位20国の訪問する月を分析し、いつから準備するといいか目安をまとめたカレンダーです。',
+    desc: '訪日インバウンド上位20カ国の訪問ピーク月と予約リードタイムを分析。「どの国向けに・いつから仕込むべきか」の逆算目安をまとめた集客年間計画カレンダーです。',
     meta: 'PDF形式 ・ 無料ダウンロード',
     image: `${ASSET_BASE}/images/calendar.jpg`,
     pdfUrl: `${ASSET_BASE}/downloads/InnBuddy_インバウンド年間繁忙期カレンダー.pdf`,
