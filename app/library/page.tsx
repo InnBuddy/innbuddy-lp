@@ -8,13 +8,13 @@ const projects = [
   { num: '02', title: 'Brand Vision Report', image: '/images/library/report.png', museumImage: '/images/library/museum_02.png', description: 'サステナブル思考のデジタルフォトブランドブック', status: 'coming_soon', aspect: '3/4' },
   { num: '03', title: 'Journal', image: '/images/library/journal.png', museumImage: '/images/library/museum_03.png', description: 'ホテル運営・ブランディング・マーケティング専門メディア', status: 'active', aspect: '1/1', href: '/journal' },
   { num: '04', title: 'ハラルBOX', image: '/images/library/halal.png', museumImage: '/images/library/museum_04.png', description: '役立つハラルガイドとチェックシートが利用可能', status: 'active', aspect: '4/3', width: '42%', href: '/halal' },
-  { num: '05', title: 'インバウンドBOX', image: '/images/library/inbound.png', museumImage: '/images/library/museum_05.png', description: '18言語対応の口コミ翻訳や接客指差しシートなど4点セット', status: 'active', aspect: '3/4', width: '35%', href: '/inbound' },
+  { num: '05', title: 'インバウンドBOX', image: '/images/library/inbound.png', museumImage: '/images/library/museum_05.png', description: '18言語対応のロコミ翻訳や接客指差しシートなど4点セット', status: 'active', aspect: '3/4', width: '35%', href: '/inbound' },
   { num: '06', title: 'SDGs', image: '/images/library/sdgs.png', museumImage: '/images/library/museum_06.png', description: '宿で実践できる世界のサステナブルな取り組み事例', status: 'active', aspect: '1/1', width: '25vw', href: '/sustainable' },
   { num: '07', title: '組織ウェルビーイング', image: '/images/library/wellbeing.png', museumImage: '/images/library/museum_07.png', description: '採用・組織づくり。スタッフが定着する環境づくりのヒント', status: 'active', aspect: '16/9', width: '36vw', href: '/wellbeing' },
   { num: '08', title: '宿とAI', image: '/images/library/ai.png', museumImage: '/images/library/museum_08.png', description: '日常業務で使えるAIサポートの基本', status: 'active', aspect: '3/4', width: '26vw', href: '/ai' },
   { num: '09', title: '宿とAI Pro', image: '/images/library/aipro.png', museumImage: '/images/library/museum_09.png', description: 'プロ向けAI活用術。より高度な運用と業務効率化を実現', status: 'coming_soon', aspect: '4/3', width: '32vw' },
   { num: '10', title: 'STORY', image: '/images/library/story.png', museumImage: '/images/library/museum_10.png', description: '世界の旅行者から届くリアルなインタビューメディア', status: 'active', href: '/story' },
-  { num: '11', title: 'Analysis', image: '/images/library/analysis.png', museumImage: '/images/library/museum_11.png', description: '専門的な分析データやマーケットレポートなど', status: 'coming_soon' },
+  { num: '11', title: 'Analysis', image: '/images/library/analysis.png', museumImage: '/images/library/museum_11.png', description: '専門的な分析データやマーケットレポートなど', status: 'active', href: '/analysis' },
   { num: '12', title: 'KONMAIKE', image: '/images/library/comics.png', museumImage: '/images/library/museum_12.png', description: '47都道府県旅行ガイド。653以上の観光地、362以上のローカルフード、206の喫茶店や祭り・マナーまで網羅', status: 'active', aspect: '3/4', href: '/Konmaike' },
   { num: '13', title: 'FOOD VISUAL', image: '/images/library/food.png', museumImage: '/images/library/museum_13.png', description: '忙しい料理人の考える時間を減らす、素材別料理アイデア', status: 'coming_soon', aspect: '1/1' },
   { num: '14', title: 'INTERIOR', image: '/images/library/interior.png', museumImage: '/images/library/museum_14.png', description: 'NO改装でおしゃれ宿に、サステナブルなインテリアアイデア', status: 'coming_soon', aspect: '16/9' },
@@ -54,12 +54,10 @@ export default function Page() {
   const [sakuraParticles, setSakuraParticles] = useState<Particle[]>([])
   const [rainParticles, setRainParticles] = useState<Particle[]>([])
   const [leafParticles, setLeafParticles] = useState<Particle[]>([])
-
   // スマホ用 2タップ遷移の状態管理
   const [mobileHoveredId, setMobileHoveredId] = useState<string | null>(null)
   // 手動操作された時間を記録 (自動再生との干渉を防ぐため)
   const lastInteractionRef = useRef<number>(Date.now())
-
   const mainRef = useRef<HTMLDivElement>(null)
   const leavesRef = useRef<HTMLDivElement>(null)
   const sakuraRef = useRef<HTMLDivElement>(null)
@@ -96,7 +94,6 @@ export default function Page() {
   useEffect(() => {
     if (!isClient) return
     let interval: NodeJS.Timeout | null = null
-
     const startAutoPlay = () => {
       if (window.innerWidth <= 840) {
         if (!interval) {
@@ -114,7 +111,6 @@ export default function Page() {
         }
       }
     }
-
     startAutoPlay()
     window.addEventListener('resize', startAutoPlay)
     return () => {
@@ -137,10 +133,8 @@ export default function Page() {
         const gsapModule = (await import('gsap')).default
         const { ScrollTrigger } = await import('gsap/ScrollTrigger')
         if (!isMounted) return
-
         gsapInstance = gsapModule
         gsapInstance.registerPlugin(ScrollTrigger)
-
         lenis = new Lenis({
           duration: 1.2,
           easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -150,14 +144,11 @@ export default function Page() {
         updateLenis = (time: number) => lenis?.raf(time * 1000)
         gsapInstance.ticker.add(updateLenis)
         gsapInstance.ticker.lagSmoothing(0)
-
         if (!isMounted) return
-
         animationContext = gsapInstance.context(() => {
           if (carousel3dRef.current) {
             gsapInstance.to(carousel3dRef.current, { rotationY: 360, duration: 18, repeat: -1, ease: 'none' })
           }
-
           const leafElements = leavesRef.current?.querySelectorAll('.leaf-particle')
           if (leafElements && leafElements.length > 0) {
             leafElements.forEach((leaf, idx) => {
@@ -174,7 +165,6 @@ export default function Page() {
               })
             })
           }
-
           const sakuraElements = sakuraRef.current?.querySelectorAll('.sakura-particle')
           if (sakuraElements && sakuraElements.length > 0) {
             sakuraElements.forEach((petal, idx) => {
@@ -191,7 +181,6 @@ export default function Page() {
               })
             })
           }
-
           const rainElements = rainRef.current?.querySelectorAll('.rain-particle')
           if (rainElements && rainElements.length > 0) {
             rainElements.forEach((drop) => {
@@ -204,7 +193,6 @@ export default function Page() {
               })
             })
           }
-
           const reveals = gsapInstance.utils.toArray('.reveal-item')
           reveals.forEach((el: any) => {
             gsapInstance.fromTo(
@@ -230,7 +218,6 @@ export default function Page() {
     }
 
     if (sakuraParticles.length > 0) initAnimations()
-
     let animationFrameId: number
     const renderLoop = () => {
       if (!isDragging.current) targetRotY.current -= 0.12
@@ -241,7 +228,6 @@ export default function Page() {
       animationFrameId = requestAnimationFrame(renderLoop)
     }
     renderLoop()
-
     return () => {
       isMounted = false
       if (animationContext) animationContext.revert()
@@ -357,7 +343,7 @@ export default function Page() {
       <div style={{
         position: 'fixed', top: 0, right: menuOpen ? 0 : '-100%',
         width: 'min(400px, 100vw)', height: '100svh',
-        backgroundColor: '#111', color: '#f2f0e9',
+        backgroundColor: '#231111', color: '#f2f0e9',
         zIndex: 999, padding: '80px 40px', overflowY: 'auto',
         transition: 'right 0.6s cubic-bezier(0.16, 1, 0.3, 1)'
       }}>
@@ -375,7 +361,7 @@ export default function Page() {
                   </Link>
                 ) : (
                   <span style={{ fontSize: '18px', color: '#666' }}>
-                    {p.num}. {p.title} <span style={{ fontSize: '11px', color: '#888' }}> [Soon]</span>
+                    {p.num}. {p.title} <span style={{ fontSize: '11px', color: '#888' }}>[Soon]</span>
                   </span>
                 )}
               </li>
@@ -383,7 +369,6 @@ export default function Page() {
           })}
         </ul>
       </div>
-
       <div onClick={() => setMenuOpen(false)} style={{ position: 'fixed', inset: 0, backgroundColor: 'rgba(0,0,0,0.5)', zIndex: 998, opacity: menuOpen ? 1 : 0, pointerEvents: menuOpen ? 'auto' : 'none', transition: 'opacity 0.6s ease' }} />
 
       {/* トップヒーロー (65:35) */}
@@ -404,7 +389,6 @@ export default function Page() {
             <Image src="/images/library/hero-forest.png" alt="Hero Background" fill style={{ objectFit: 'cover' }} priority />
             <div style={{ position: 'absolute', inset: 0, backgroundColor: 'rgba(0,0,0,0.15)' }} />
           </div>
-
           <div style={{ position: 'relative', zIndex: 2, width: 'min(400px, 100%)', backgroundColor: '#ffffff', borderRadius: '0', padding: '32px 28px', boxShadow: '0 30px 60px rgba(0,0,0,0.35)', display: 'flex', flexDirection: 'column', gap: '16px' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid #eee', paddingBottom: '10px' }}>
               <span style={{ fontSize: '10px', letterSpacing: '0.15em', color: '#888', textTransform: 'uppercase' }}>InnBuddy Library</span>
@@ -426,7 +410,7 @@ export default function Page() {
               )}
             </div>
 
-            {/* スマホ専用 ヒーローメイン画像(上に捲れるスライド構造) */}
+            {/* スマホ専用 ヒーローメイン画像 (上に捲れるスライド構造) */}
             <div className="sp-hero-image" style={{ position: 'relative', width: '100%', aspectRatio: '1/1', overflow: 'hidden', backgroundColor: '#f5f5f5' }}>
               <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}>
                 {projects.map((proj, idx) => {
@@ -619,7 +603,7 @@ export default function Page() {
                         <span style={{ fontSize: '9px', color: isComingSoon ? '#888' : '#aaa', textTransform: 'uppercase', letterSpacing: '0.1em', fontWeight: isComingSoon ? 600 : 400 }}>{isComingSoon ? '[ Coming Soon ]' : 'Media'}</span>
                       )}
                     </div>
-                    <h3 style={{ fontSize: '18px', fontWeight: 500, margin: '0 0 4px 0', letterSpacing: '-0.02em', color: '#111' }}>{project.title}</h3>
+                    <h3 style={{ fontSize: '18px', fontWeight: 500, margin: '0 0 4px 0', letterSpacing: '-0.02em', color: '#231111' }}>{project.title}</h3>
                     <p style={{ fontSize: '11px', color: '#666', margin: 0, lineHeight: 1.4, display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{project.description}</p>
                   </div>
                 </div>
@@ -689,10 +673,12 @@ export default function Page() {
           <div>
             <div style={{ display: 'flex', alignItems: 'baseline', gap: '16px' }}>
               <span style={{ fontFamily: 'Georgia, serif', fontSize: '48px', color: '#555', display: 'block', lineHeight: 1 }}>{item11.num}</span>
-              <span style={{ fontSize: '11px', color: '#888', fontWeight: 600, letterSpacing: '0.08em' }}>[ Coming Soon ]</span>
             </div>
             <h2 style={{ fontSize: 'clamp(28px, 3vw, 42px)', fontWeight: 400, margin: '5px 0 10px 0', color: '#ffffff' }}>{item11.title}</h2>
             <p style={{ fontSize: '13px', color: '#aaa' }}>{item11.description}</p>
+            {item11.href && (
+              <Link href={item11.href} onClick={(e) => handleTwoClickUX(e, item11.num)} style={{ fontSize: '11px', fontWeight: 600, color: '#ffffff', textDecoration: 'underline', letterSpacing: '0.1em' }}>View story <ArrowUpRight /></Link>
+            )}
           </div>
           <div className="sp-grid-1col" style={{ display: 'grid', gridTemplateColumns: '7fr 3fr', gap: '20px', alignItems: 'stretch' }}>
             {item11.href ? (
@@ -751,7 +737,6 @@ export default function Page() {
                 <p style={{ fontSize: '12px', lineHeight: 1.7, color: '#666' }}>{item12.description}</p>
               </article>
             </div>
-
             <div>
               <article id={item13.title} className="reveal-item">
                 {item13.href ? (
@@ -771,7 +756,6 @@ export default function Page() {
                 <p style={{ fontSize: '12px', lineHeight: 1.7, color: '#666' }}>{item13.description}</p>
               </article>
             </div>
-
             <div style={{ display: 'flex', flexDirection: 'column', gap: '50px' }}>
               <article id={item14.title} className="reveal-item">
                 {item14.href ? (
@@ -790,7 +774,6 @@ export default function Page() {
                 <h3 style={{ fontSize: '20px', fontWeight: 400, margin: '8px 0 6px 0' }}>{item14.title}</h3>
                 <p style={{ fontSize: '12px', lineHeight: 1.7, color: '#666' }}>{item14.description}</p>
               </article>
-
               <article id={item15.title} className="reveal-item">
                 {item15.href ? (
                   <Link href={item15.href} onClick={(e) => handleTwoClickUX(e, item15.num)} style={{ display: 'block', position: 'relative', width: '100%', aspectRatio: item15.aspect || '16/9', borderRadius: '2px', overflow: 'hidden', boxShadow: '0 15px 30px rgba(0,0,0,0.06)', marginBottom: '18px' }}>
