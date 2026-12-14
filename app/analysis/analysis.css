@@ -6,6 +6,7 @@
   font-display: swap;
   src: url(/library/analysis/fonts/InstrumentSerif-400.woff2) format('woff2');
 }
+
 @font-face {
   font-family: 'Instrument Serif';
   font-style: italic;
@@ -13,6 +14,7 @@
   font-display: swap;
   src: url(/library/analysis/fonts/InstrumentSerif-400-italic.woff2) format('woff2');
 }
+
 @font-face {
   font-family: 'Shippori Mincho B1';
   font-style: normal;
@@ -20,6 +22,7 @@
   font-display: swap;
   src: url(/library/analysis/fonts/ShipporiMinchoB1-700.woff2) format('woff2');
 }
+
 @font-face {
   font-family: 'Zen Kaku Gothic New';
   font-style: normal;
@@ -416,8 +419,19 @@
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(to bottom, rgba(10, 8, 5, 0.72), rgba(10, 8, 5, 0.28) 32%, rgba(10, 8, 5, 0.22) 66%, rgba(10, 8, 5, 0.56)),
-    linear-gradient(90deg, rgba(10, 8, 5, 0.45), rgba(10, 8, 5, 0.12) 55%, rgba(10, 8, 5, 0.08));
+    linear-gradient(
+      to bottom,
+      rgba(10, 8, 5, 0.72),
+      rgba(10, 8, 5, 0.28) 32%,
+      rgba(10, 8, 5, 0.22) 66%,
+      rgba(10, 8, 5, 0.56)
+    ),
+    linear-gradient(
+      90deg,
+      rgba(10, 8, 5, 0.45),
+      rgba(10, 8, 5, 0.12) 55%,
+      rgba(10, 8, 5, 0.08)
+    );
 }
 
 #innbuddy-scope .focus-copy {
@@ -493,7 +507,7 @@
   }
 }
 
-/* NEWコンテンツ（ストーリー風丸バッジ＋コンパクト四角カード） */
+/* NEWコンテンツ（ストーリー風丸バッジ+コンパクト四角カード） */
 #innbuddy-scope .new-contents-overlay {
   position: absolute;
   top: 0;
@@ -709,7 +723,7 @@
   border-radius: 99px;
 }
 
-/* Standalone Guides Grid */
+/* Standalone Guides Grid（3冊横並び対応） */
 #innbuddy-scope .mrow {
   display: grid;
   gap: clamp(24px, 3.2vw, 44px);
@@ -724,6 +738,28 @@
 
 #innbuddy-scope .r2-guides .card:nth-child(2) {
   margin-top: 56px;
+}
+
+#innbuddy-scope .r3-guides {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 36px);
+  align-items: stretch;
+}
+
+#innbuddy-scope .r3-guides .card {
+  display: flex;
+  flex-direction: column;
+}
+
+#innbuddy-scope .r3-guides .card .cap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+#innbuddy-scope .r3-guides .card-cta-wrap {
+  margin-top: auto;
+  padding-top: 18px;
 }
 
 #innbuddy-scope .card {
@@ -793,7 +829,7 @@
 }
 
 #innbuddy-scope .card h3 {
-  font-size: clamp(18px, 1.9vw, 23px);
+  font-size: clamp(18px, 1.9vw, 22px);
   line-height: 1.65;
   font-weight: 700;
   letter-spacing: 0.03em;
@@ -877,7 +913,9 @@
   color: rgba(255, 255, 255, 0.65);
 }
 
-/* Hanging Bookshelf */
+/* =========================================================
+   Bookshelf Common & Original Style（ESG本棚＝元のデザイン）
+   ========================================================= */
 #innbuddy-scope .coming-badge {
   display: inline-block;
   vertical-align: middle;
@@ -932,6 +970,7 @@
   flex-direction: column;
   align-items: center;
   cursor: pointer;
+  background: transparent !important;
 }
 
 #innbuddy-scope .hanging-unit--static {
@@ -960,24 +999,16 @@
     0 18px 30px -10px rgba(26, 23, 18, 0.35);
   transition:
     width 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.35s ease,
+    border-color 0.35s ease,
     box-shadow 0.35s ease,
-    border-radius 0.35s ease;
-}
-
-/* ホバーまたはタップ時：エリア別本棚だけ正面（表紙）を向く */
-#innbuddy-scope .hanging-unit:not(.hanging-unit--static):hover .hanging-book,
-#innbuddy-scope .hanging-unit:not(.hanging-unit--static).is-open .hanging-book {
-  width: 280px;
-  animation: none;
-  transform: rotate(0deg);
-  border-radius: 8px;
-  box-shadow:
-    0 24px 48px -12px rgba(26, 23, 18, 0.48),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+    border-radius 0.35s ease,
+    opacity 0.32s ease;
 }
 
 @keyframes bookSwing {
-  0%, 100% {
+  0%,
+  100% {
     transform: rotate(-2.4deg);
   }
   50% {
@@ -985,10 +1016,11 @@
   }
 }
 
-/* 背表紙レイヤー */
+/* 背表紙レイヤー（デフォルト＝元のデザイン） */
 #innbuddy-scope .book-spine-face {
   position: absolute;
   inset: 0;
+  z-index: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1015,7 +1047,7 @@
   flex-shrink: 0;
 }
 
-#innbuddy-scope .hanging-unit.light .spin-ring {
+#innbuddy-scope .hanging-unit.is-light .spin-ring {
   border-color: rgba(38, 34, 27, 0.55);
 }
 
@@ -1027,7 +1059,7 @@
   animation: materialSpinReverse var(--spin-dur, 12s) linear infinite;
 }
 
-#innbuddy-scope .hanging-unit.light .spin-glyph {
+#innbuddy-scope .hanging-unit.is-light .spin-glyph {
   color: #26221B;
 }
 
@@ -1075,7 +1107,7 @@
   font-feature-settings: normal;
 }
 
-/* ESG本棚の「準備中」拡大＆丸囲みバッジ */
+/* ESG本棚の「準備中」拡大&丸囲みバッジ */
 #innbuddy-scope .soon-circle {
   writing-mode: horizontal-tb;
   width: 50px;
@@ -1095,24 +1127,173 @@
   flex-shrink: 0;
 }
 
-#innbuddy-scope .hanging-unit.light .soon-circle {
+#innbuddy-scope .hanging-unit.is-light .soon-circle {
   border-color: rgba(38, 34, 27, 0.72);
   background: rgba(38, 34, 27, 0.08);
   color: #26221B;
 }
 
-#innbuddy-scope .hanging-unit.light .b-title {
+#innbuddy-scope .hanging-unit.is-light .b-title {
   color: #26221B;
 }
 
-#innbuddy-scope .hanging-unit.light .b-year {
+#innbuddy-scope .hanging-unit.is-light .b-year {
   color: rgba(38, 34, 27, 0.65);
 }
 
-/* 表面（表紙）レイヤー：エリア別本棚のホバー/選択時にフェードイン */
+/* =========================================================
+   02専用: Glass Bookshelf & Neon Border on Hover
+   ========================================================= */
+#innbuddy-scope .hanging-stage--glass {
+  overflow: hidden;
+  background:
+    radial-gradient(65% 85% at 18% 18%, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0) 65%),
+    radial-gradient(55% 75% at 84% 78%, rgba(196, 214, 210, 0.34) 0%, rgba(255, 255, 255, 0) 68%),
+    linear-gradient(180deg, #E8EDEC 0%, #F5F8F7 50%, #E3EAE8 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid rgba(182, 196, 192, 0.55);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -10px 24px rgba(24, 38, 34, 0.04);
+  padding-bottom: 28px;
+}
+
+/* 上部のフロストガラス製レール */
+#innbuddy-scope .hanging-stage--glass .ceiling-rail {
+  position: relative;
+  z-index: 2;
+  height: 14px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(218, 229, 226, 0.68) 52%,
+    rgba(176, 194, 190, 0.78) 100%
+  );
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow:
+    0 8px 20px rgba(20, 34, 30, 0.09),
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    inset 0 -1px 2px rgba(110, 132, 128, 0.35);
+}
+
+/* 下部のフロストガラス棚板 */
+#innbuddy-scope .hanging-stage--glass .glass-shelf {
+  position: relative;
+  z-index: 2;
+  max-width: min(1040px, calc(100% - var(--gutter) * 2));
+  height: 14px;
+  margin: 0 auto;
+  border-radius: 3px 3px 6px 6px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(210, 226, 222, 0.56) 55%,
+    rgba(164, 188, 182, 0.68) 100%
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-bottom-color: rgba(140, 166, 160, 0.6);
+  box-shadow:
+    0 14px 26px -6px rgba(20, 36, 32, 0.14),
+    0 2px 5px rgba(20, 36, 32, 0.06),
+    inset 0 1.5px 1px rgba(255, 255, 255, 1);
+}
+
+/* ネオン発光が見切れないよう下パディングを確保 */
+#innbuddy-scope .hanging-stage--glass .hanging-viewport {
+  position: relative;
+  z-index: 1;
+  padding: 0 var(--gutter) 28px;
+}
+
+/* ガラス・シルバー調の吊りワイヤー */
+#innbuddy-scope .hanging-stage--glass .cord {
+  background: linear-gradient(
+    to bottom,
+    rgba(128, 146, 142, 0.62),
+    rgba(255, 255, 255, 0.95) 55%,
+    rgba(128, 146, 142, 0.55)
+  );
+  box-shadow: 1px 0 2px rgba(255, 255, 255, 0.6);
+}
+
+/* 通常時の本：透明感のあるフロストガラス */
+#innbuddy-scope .hanging-stage--glass .hanging-book {
+  background-color: rgba(255, 255, 255, 0.34);
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.66) 0%,
+    rgba(255, 255, 255, 0.22) 48%,
+    rgba(255, 255, 255, 0.12) 72%,
+    rgba(255, 255, 255, 0.44) 100%
+  );
+  backdrop-filter: blur(10px) saturate(125%);
+  -webkit-backdrop-filter: blur(10px) saturate(125%);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-right-color: rgba(175, 194, 190, 0.55);
+  border-bottom-color: rgba(175, 194, 190, 0.6);
+  border-radius: 5px 5px 9px 9px;
+  box-shadow:
+    inset 3px 0 6px rgba(255, 255, 255, 0.88),
+    inset -3px 0 6px rgba(24, 42, 38, 0.07),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.96),
+    0 18px 32px -12px rgba(20, 36, 32, 0.15),
+    0 2px 6px rgba(20, 36, 32, 0.05);
+}
+
+/* 通常時の背表紙テキスト（ガラス上のダークインク） */
+#innbuddy-scope .hanging-stage--glass .spin-ring {
+  border: 1px dashed rgba(26, 23, 18, 0.34);
+  background: rgba(255, 255, 255, 0.28);
+}
+
+#innbuddy-scope .hanging-stage--glass .spin-glyph {
+  color: rgba(26, 23, 18, 0.76);
+}
+
+#innbuddy-scope .hanging-stage--glass .b-title {
+  color: #1A1712;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+#innbuddy-scope .hanging-stage--glass .b-year {
+  color: rgba(26, 23, 18, 0.62);
+}
+
+/* ホバー中、選択されていない他のガラス本を少し淡くして主役を際立たせる */
+#innbuddy-scope .hanging-stage--glass .hanging-row:hover .hanging-unit:not(:hover):not(.is-open) .hanging-book {
+  opacity: 0.58;
+}
+
+/* ホバー／タップ選択時：光沢を完全に無くし、ソリッドカラー＋ネオン外枠に切り替え */
+#innbuddy-scope .hanging-stage--glass .hanging-unit:hover .hanging-book,
+#innbuddy-scope .hanging-stage--glass .hanging-unit.is-open .hanging-book {
+  width: 280px;
+  animation: none;
+  transform: rotate(0deg);
+  border-radius: 9px;
+  background-color: var(--bc);
+  background-image: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 2px solid color-mix(in srgb, var(--neon, #38BDF8) 45%, #ffffff);
+  box-shadow:
+    0 0 4px #ffffff,
+    0 0 10px var(--neon, #38BDF8),
+    0 0 22px var(--neon, #38BDF8),
+    0 0 38px color-mix(in srgb, var(--neon, #38BDF8) 72%, transparent),
+    inset 0 0 6px color-mix(in srgb, var(--neon, #38BDF8) 60%, transparent),
+    0 20px 36px -14px rgba(15, 20, 18, 0.38);
+}
+
+/* 表面（表紙）レイヤー: エリア別本棚のホバー/選択時にフェードイン */
 #innbuddy-scope .book-front-face {
   position: absolute;
   inset: 0;
+  z-index: 3;
   width: 280px;
   padding: 22px 20px;
   display: flex;
@@ -1125,7 +1306,7 @@
   cursor: default;
 }
 
-#innbuddy-scope .hanging-unit.light .book-front-face {
+#innbuddy-scope .hanging-unit.is-light .book-front-face {
   color: #26221B;
 }
 
@@ -1140,11 +1321,11 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.24);
   padding-bottom: 10px;
 }
 
-#innbuddy-scope .hanging-unit.light .bf-top {
+#innbuddy-scope .hanging-unit.is-light .bf-top {
   border-bottom-color: rgba(38, 34, 27, 0.18);
 }
 
@@ -1152,7 +1333,7 @@
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
-  opacity: 0.85;
+  opacity: 0.92;
 }
 
 #innbuddy-scope .bf-mini-ring {
@@ -1171,7 +1352,7 @@
 #innbuddy-scope .bf-summary {
   font-size: 12.5px;
   line-height: 1.75;
-  opacity: 0.92;
+  opacity: 0.96;
   margin: 10px 0 auto;
 }
 
@@ -1250,6 +1431,79 @@
   transform: translateY(-3px);
   border-color: var(--ink);
   box-shadow: 0 14px 30px rgba(26, 23, 18, 0.06);
+}
+
+/* 3枠の透過背景画像 & 文字の太字・視認性強化 */
+#innbuddy-scope .eco-card.has-bg {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+#innbuddy-scope .eco-card-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0;
+  z-index: 0;
+  pointer-events: none;
+  transition:
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.45s ease;
+}
+
+#innbuddy-scope .eco-card-bg.is-loaded {
+  opacity: 0.15;
+}
+
+#innbuddy-scope .eco-card.has-bg:hover .eco-card-bg.is-loaded {
+  transform: scale(1.04);
+  opacity: 0.22;
+}
+
+#innbuddy-scope .eco-card.has-bg > :not(.eco-card-bg) {
+  position: relative;
+  z-index: 1;
+}
+
+#innbuddy-scope .eco-card.has-bg h3 {
+  color: #0F0D0A;
+  font-size: 20px;
+  font-weight: 700;
+  -webkit-text-stroke: 0.35px currentColor;
+  text-shadow:
+    0 1px 10px rgba(255, 255, 255, 0.96),
+    0 0 3px rgba(255, 255, 255, 0.96);
+}
+
+#innbuddy-scope .eco-card.has-bg p {
+  color: var(--ink);
+  font-weight: 700;
+  text-shadow:
+    0 1px 8px rgba(255, 255, 255, 0.96),
+    0 0 3px rgba(255, 255, 255, 0.96);
+}
+
+#innbuddy-scope .eco-card.has-bg .eco-tag {
+  font-weight: 800;
+  background: rgba(255, 255, 255, 0.94);
+  border-color: rgba(26, 23, 18, 0.18);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+#innbuddy-scope .eco-card.has-bg .btn.ghost.eco-btn {
+  font-weight: 800;
+  border-width: 1.5px;
+}
+
+#innbuddy-scope .eco-card.has-bg .btn.ghost.eco-btn:not(:hover) {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
 }
 
 #innbuddy-scope .eco-tag {
@@ -1429,16 +1683,24 @@
   #innbuddy-scope .gnav {
     display: none;
   }
+
   #innbuddy-scope #mbtn {
     display: block;
   }
+
+  #innbuddy-scope .r3-guides {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   #innbuddy-scope .dl-banner,
   #innbuddy-scope .contact-cta-box {
     grid-template-columns: 1fr;
   }
+
   #innbuddy-scope .eco-grid {
     grid-template-columns: 1fr;
   }
+
   #innbuddy-scope footer .top {
     grid-template-columns: 1fr 1fr;
   }
@@ -1448,19 +1710,25 @@
   #innbuddy-scope .h-actions .btn.ghost {
     display: none;
   }
-  #innbuddy-scope .r2-guides {
+
+  #innbuddy-scope .r2-guides,
+  #innbuddy-scope .r3-guides {
     grid-template-columns: 1fr;
   }
+
   #innbuddy-scope .r2-guides .card:nth-child(2) {
     margin-top: 0;
   }
+
   #innbuddy-scope .sec-head {
     grid-template-columns: 1fr;
   }
+
   #innbuddy-scope footer .top {
     grid-template-columns: 1fr;
     gap: 34px;
   }
+
   #innbuddy-scope .focus-copy {
     top: auto;
     bottom: 10vh;
@@ -1476,11 +1744,13 @@
   #innbuddy-scope .bf-mini-ring {
     animation: none;
   }
+
   #innbuddy-scope .rv {
     opacity: 1;
     transform: none;
     transition: none;
   }
+
   #innbuddy-scope .focus-copy .fl {
     opacity: 1;
     filter: none;

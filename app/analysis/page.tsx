@@ -2,7 +2,6 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { notFound } from 'next/navigation';
 import './analysis.css';
 
 interface NewContentCategory {
@@ -33,6 +32,7 @@ interface HangingBookItem {
   sub: string;
   summary?: string;
   bgColor: string;
+  neonColor?: string;
   height: string;
   width: string;
   swingDelay: string;
@@ -90,7 +90,7 @@ const NEW_CONTENTS: NewContentCategory[] = [
   },
 ];
 
-// 単品PDF（段違いカードレイアウト）
+// 単品PDF（3冊のガイドブック）
 const STANDALONE_GUIDES: StandaloneGuide[] = [
   {
     id: 'guide-ota',
@@ -117,16 +117,31 @@ const STANDALONE_GUIDES: StandaloneGuide[] = [
     downloadName: 'InnBuddy_宿の戦略設計ブック（簡易版）.pdf',
     delay: '.12s',
   },
+  {
+    id: 'guide-calendar',
+    no: 'No.003',
+    category: 'インバウンド / 集客計画',
+    badgeText: '無料PDF',
+    title: 'インバウンド年間繁忙期カレンダー',
+    desc: '訪日インバウンド上位20国の訪問する月を分析し、いつから準備するといいか目安をまとめたカレンダーです。',
+    meta: 'PDF形式 ・ 無料ダウンロード',
+    image: `${ASSET_BASE}/images/calendar.jpg`,
+    pdfUrl: `${ASSET_BASE}/downloads/InnBuddy_インバウンド年間繁忙期カレンダー.pdf`,
+    downloadName: 'InnBuddy_インバウンド年間繁忙期カレンダー.pdf',
+    delay: '.24s',
+  },
 ];
 
-// 本棚1：宿泊市場分析レポート（全7エリア）
+// 本棚1: 宿泊市場分析レポート（全7エリア・ガラス本棚＆ホバー時ネオン枠）
 const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
   {
     id: 'area-1',
     title: '北海道東北エリア',
     sub: '第01編',
-    summary: '北海道・東北6県の稼働率推移、季節変動、インバウンド比率と主要エリア別の単価動向を分析。',
+    summary:
+      '北海道・東北6県の稼働率推移、季節変動、インバウンド比率と主要エリア別の単価動向を分析。',
     bgColor: '#1F3A2C',
+    neonColor: '#22F09E',
     height: '328px',
     width: '74px',
     swingDelay: '0s',
@@ -138,8 +153,10 @@ const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
     id: 'area-2',
     title: '関東エリア',
     sub: '第02編',
-    summary: '首都圏・北関東の都市ホテル・旅館のADR上限、訪日客シェアと週末・平日の需要構造を整理。',
+    summary:
+      '首都圏・北関東の都市ホテル・旅館のADR上限、訪日客シェアと週末・平日の需要構造を整理。',
     bgColor: '#B4552D',
+    neonColor: '#FF6B2B',
     height: '340px',
     width: '74px',
     swingDelay: '-0.7s',
@@ -151,8 +168,10 @@ const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
     id: 'area-3',
     title: '東海エリア',
     sub: '第03編',
-    summary: '愛知・静岡・岐阜・三重の広域周遊ルート、温泉地・ビジネス需要のバランスと単価改善余地を解説。',
+    summary:
+      '愛知・静岡・岐阜・三重の広域周遊ルート、温泉地・ビジネス需要のバランスと単価改善余地を解説。',
     bgColor: '#274A40',
+    neonColor: '#14E8D5',
     height: '318px',
     width: '74px',
     swingDelay: '-1.4s',
@@ -164,8 +183,10 @@ const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
     id: 'area-4',
     title: '北信越エリア',
     sub: '第04編',
-    summary: '新潟・長野・石川・富山・福井の国内リピーター動向、欧米豪インバウンドの伸びと高付加価値化のポイントを分析。',
+    summary:
+      '新潟・長野・石川・富山・福井の国内リピーター動向、欧米豪インバウンドの伸びと高付加価値化のポイントを分析。',
     bgColor: '#E7DFC8',
+    neonColor: '#22C8FF',
     height: '312px',
     width: '74px',
     swingDelay: '-2.1s',
@@ -178,8 +199,10 @@ const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
     id: 'area-5',
     title: '関西エリア',
     sub: '第05編',
-    summary: '大阪・京都・兵庫・奈良等のインバウンド集中度、エリア分散の兆しと客室タイプ別稼働データを収録。',
+    summary:
+      '大阪・京都・兵庫・奈良等のインバウンド集中度、エリア分散の兆しと客室タイプ別稼働データを収録。',
     bgColor: '#26221B',
+    neonColor: '#B77BFF',
     height: '334px',
     width: '74px',
     swingDelay: '-2.8s',
@@ -191,8 +214,10 @@ const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
     id: 'area-6',
     title: '中国・四国エリア',
     sub: '第06編',
-    summary: '瀬戸内・山陰山陽・四国エリアの滞在日数傾向、体験型コンテンツと連動した集客モデルを分析。',
+    summary:
+      '瀬戸内・山陰山陽・四国エリアの滞在日数傾向、体験型コンテンツと連動した集客モデルを分析。',
     bgColor: '#A9852F',
+    neonColor: '#FFB800',
     height: '322px',
     width: '74px',
     swingDelay: '-1.0s',
@@ -204,8 +229,10 @@ const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
     id: 'area-7',
     title: '九州・沖縄エリア',
     sub: '第07編',
-    summary: '東アジア・東南アジアからの直行便動向、リゾート・温泉地の季節指数と収益最大化指標を収録。',
+    summary:
+      '東アジア・東南アジアからの直行便動向、リゾート・温泉地の季節指数と収益最大化指標を収録。',
     bgColor: '#8A4A2B',
+    neonColor: '#FF4D4D',
     height: '338px',
     width: '74px',
     swingDelay: '-1.9s',
@@ -215,7 +242,7 @@ const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
   },
 ];
 
-// 本棚2：アジアESG×ブランディングレポート（準備中・全7巻・背表紙専用）
+// 本棚2: アジアESG×ブランディングレポート（元のデザイン・準備中・全7巻・背表紙専用）
 const ASIA_ESG_BOOKS: HangingBookItem[] = [
   {
     id: 'esg-1',
@@ -326,13 +353,50 @@ const nationalitiesList = [
   '中南米',
   'その他',
 ];
+
 const ratioOptions = Array.from({ length: 11 }, (_, i) => (i * 10).toString());
+
+// 特設・運営メディア3枠の背景画像（jpg / png / webp / jpeg を自動判別）
+const ECO_IMG_EXTS = ['jpg', 'png', 'webp', 'jpeg'] as const;
+
+function EcoCardBg({ name }: { name: 'inbound' | 'halal' | 'library' }) {
+  const [extIdx, setExtIdx] = useState(0);
+  const [loaded, setLoaded] = useState(false);
+  const imgRef = useRef<HTMLImageElement>(null);
+
+  useEffect(() => {
+    setLoaded(false);
+    const img = imgRef.current;
+    if (!img) return;
+    if (img.complete) {
+      if (img.naturalWidth > 0) {
+        setLoaded(true);
+      } else {
+        setExtIdx((prev) => prev + 1);
+      }
+    }
+  }, [extIdx, name]);
+
+  if (extIdx >= ECO_IMG_EXTS.length) return null;
+
+  return (
+    <img
+      ref={imgRef}
+      className={`eco-card-bg ${loaded ? 'is-loaded' : ''}`}
+      src={`${ASSET_BASE}/images/${name}.${ECO_IMG_EXTS[extIdx]}`}
+      alt=""
+      aria-hidden="true"
+      onLoad={() => setLoaded(true)}
+      onError={() => {
+        setLoaded(false);
+        setExtIdx((prev) => prev + 1);
+      }}
+    />
+  );
+}
 
 export default function AnalysisPage() {
   // 本番環境では非公開（404）にし、ローカルの npm run dev だけ表示する（公開時はこの3行を削除）
-  if (process.env.NODE_ENV === 'production') {
-    notFound();
-  }
 
   const [isMounted, setIsMounted] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -348,6 +412,7 @@ export default function AnalysisPage() {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [pendingTarget, setPendingTarget] = useState<DownloadTarget | null>(null);
+
   const [ratio, setRatio] = useState<string>('');
   const [selectedNationalities, setSelectedNationalities] = useState<string[]>([]);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
@@ -458,24 +523,23 @@ export default function AnalysisPage() {
     }
   };
 
-  // 既存GAS（/api/download）へどの資料からの登録かも含めて送信
+  // 既存GAS (/api/download) へどの資料からの登録かも含めて送信
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
+
     const form = e.currentTarget;
     const formData = new FormData(form);
 
     const payload = {
-      downloadType: pendingTarget?.title
-        ? `analysis（${pendingTarget.title}）`
-        : 'analysis',
+      downloadType: pendingTarget?.title ? `analysis (${pendingTarget.title})` : 'analysis',
       facilityName: formData.get('facilityName') as string,
       contactName: formData.get('representativeName') as string,
       email: formData.get('email') as string,
       phone: formData.get('phone') as string,
       address: formData.get('address') as string,
       ratio: ratio,
-      nationalities: selectedNationalities.join(' / '),
+      nationalities: selectedNationalities.join('/'),
     };
 
     try {
@@ -517,7 +581,7 @@ export default function AnalysisPage() {
         <div id="announce">
           <div className="wrap">
             <span>
-              2026.11 — 『OTAハンドブック（簡易版）』『宿の戦略設計ブック（簡易版）』『宿泊市場分析レポート（全7エリア）』を公開中
+              2026.11 『OTAハンドブック（簡易版）』『宿の戦略設計ブック（簡易版）』『インバウンド年間繁忙期カレンダー』『宿泊市場分析レポート（全7エリア）』を公開中
             </span>
             <a href="#free-download-cta">資料無料ダウンロード</a>
             <button
@@ -542,10 +606,18 @@ export default function AnalysisPage() {
           </a>
 
           <nav className="gnav" aria-label="Global">
-            <a href="#reports"><i>01</i> ガイドブック</a>
-            <a href="#area-series"><i>02</i> 宿泊市場分析</a>
-            <a href="#esg-series"><i>03</i> アジアESG</a>
-            <a href="#ecosystem"><i>04</i> 特設・メディア</a>
+            <a href="#reports">
+              <i>01</i> ガイドブック
+            </a>
+            <a href="#area-series">
+              <i>02</i> 宿泊市場分析
+            </a>
+            <a href="#esg-series">
+              <i>03</i> アジアESG
+            </a>
+            <a href="#ecosystem">
+              <i>04</i> 特設・メディア
+            </a>
           </nav>
 
           <div className="h-actions">
@@ -587,11 +659,21 @@ export default function AnalysisPage() {
           if ((e.target as HTMLElement).closest('a, button')) setMenuOpen(false);
         }}
       >
-        <a href="#reports">ガイドブック <i>01</i></a>
-        <a href="#area-series">宿泊市場分析 <i>02</i></a>
-        <a href="#esg-series">アジアESG <i>03</i></a>
-        <a href="#ecosystem">特設・メディア <i>04</i></a>
-        <a href="https://innbuddy-japan.com/contact/">お問い合わせ <i>05</i></a>
+        <a href="#reports">
+          ガイドブック <i>01</i>
+        </a>
+        <a href="#area-series">
+          宿泊市場分析 <i>02</i>
+        </a>
+        <a href="#esg-series">
+          アジアESG <i>03</i>
+        </a>
+        <a href="#ecosystem">
+          特設・メディア <i>04</i>
+        </a>
+        <a href="https://innbuddy-japan.com/contact/">
+          お問い合わせ <i>05</i>
+        </a>
         <div className="mnav-cta">
           <button
             type="button"
@@ -610,7 +692,7 @@ export default function AnalysisPage() {
       </nav>
 
       <main>
-        {/* Hero & NEWコンテンツ（ストーリー風丸バッジ＋コンパクト四角カード） */}
+        {/* Hero & NEWコンテンツ（ストーリー風丸バッジ+コンパクト四角カード） */}
         <section id="top" aria-label="InnBuddy">
           <video
             className="hero-video"
@@ -631,7 +713,6 @@ export default function AnalysisPage() {
                   <span className="nc-story-sub">コンテンツ</span>
                 </div>
               </div>
-
               <div className="nc-grid">
                 {NEW_CONTENTS.map((item) => (
                   <a key={item.id} className="nc-card" href={item.targetHref}>
@@ -653,13 +734,14 @@ export default function AnalysisPage() {
             <span className="fl">輪郭のない市場のざわめきに、</span>
             <span className="fl">データでピントを合わせる。</span>
           </h1>
+
           <div className="scroll-hint" aria-hidden="true">
             <i />
             <b />
           </div>
         </section>
 
-        {/* 01: 単品PDF（段違いカード＋ダウンロードCTAボタン） */}
+        {/* 01: 単品PDF（3冊のガイドブック+ダウンロードCTAボタン） */}
         <section className="block" id="reports">
           <div className="wrap">
             <div className="sec-head rv">
@@ -669,9 +751,9 @@ export default function AnalysisPage() {
                   <span className="lb">Featured Guides</span>
                   <span className="ln" />
                 </div>
-                <h2>まずは押さえたい2冊のガイドブック</h2>
+                <h2>まずは押さえたい3冊のガイドブック</h2>
                 <p className="sec-lead">
-                  現場のOTA集客と宿の戦略設計をまとめた簡易版PDF。一度ご登録いただくと、すべての資料をそのままダウンロードできます。
+                  現場のOTA集客・宿の戦略設計・インバウンド繁忙期対策をまとめた実践ガイドPDF。一度ご登録いただくと、すべての資料をそのままダウンロードできます。
                 </p>
               </div>
               {isRegistered && (
@@ -681,7 +763,7 @@ export default function AnalysisPage() {
               )}
             </div>
 
-            <div className="mrow r2-guides">
+            <div className="mrow r3-guides">
               {STANDALONE_GUIDES.map((guide) => (
                 <article
                   key={guide.id}
@@ -714,7 +796,7 @@ export default function AnalysisPage() {
                       >
                         <span>
                           {isRegistered
-                            ? 'PDFを今すぐダウンロード ↓'
+                            ? 'PDFを今すぐダウンロード'
                             : '無料ダウンロード（登録して入手）'}
                         </span>
                       </button>
@@ -736,14 +818,14 @@ export default function AnalysisPage() {
           </div>
         </section>
 
-        {/* 02: 本棚1 — 宿泊市場分析レポート（全7エリア・ホバーで表紙が正面を向く） */}
+        {/* 02: ガラス本棚 - 宿泊市場分析レポート（全7エリア・ホバーでカラー＆ネオン枠点灯） */}
         <section className="block" id="area-series">
           <div className="wrap">
             <div className="sec-head rv">
               <div>
                 <div className="sec-eyebrow">
                   <span className="no">(02)</span>
-                  <span className="lb">Area Series — 7 Regions</span>
+                  <span className="lb">Area Series 7 Regions</span>
                   <span className="ln" />
                 </div>
                 <h2>宿泊市場分析レポート（全7エリア）</h2>
@@ -754,7 +836,7 @@ export default function AnalysisPage() {
             </div>
           </div>
 
-          <div className="hanging-stage rv">
+          <div className="hanging-stage hanging-stage--glass rv">
             <div className="ceiling-rail" aria-hidden="true" />
             <div className="hanging-viewport">
               <div className="hanging-row">
@@ -763,13 +845,16 @@ export default function AnalysisPage() {
                   return (
                     <div
                       key={book.id}
-                      className={`hanging-unit ${book.light ? 'light' : ''} ${isOpen ? 'is-open' : ''}`}
+                      className={`hanging-unit ${book.light ? 'is-light' : ''} ${
+                        isOpen ? 'is-open' : ''
+                      }`}
                       onMouseEnter={() => setActiveBookId(book.id)}
                       onMouseLeave={() => setActiveBookId(null)}
                       onClick={() => setActiveBookId(isOpen ? null : book.id)}
                       style={
                         {
                           '--bc': book.bgColor,
+                          '--neon': book.neonColor ?? '#38BDF8',
                           '--bh': book.height,
                           '--bw': book.width,
                           '--swing-delay': book.swingDelay,
@@ -779,7 +864,7 @@ export default function AnalysisPage() {
                     >
                       <span className="cord" aria-hidden="true" />
                       <div className="hanging-book">
-                        {/* 通常時の背表紙 */}
+                        {/* 通常時の背表紙（ガラス） */}
                         <div className="book-spine-face">
                           <span className="spin-ring" aria-hidden="true">
                             <span className="spin-glyph">✦</span>
@@ -790,11 +875,13 @@ export default function AnalysisPage() {
                           </span>
                         </div>
 
-                        {/* ホバー/選択時の表面（概要＋ダウンロードボタン） */}
+                        {/* ホバー/選択時の表面（光沢なしカラー＋ネオン枠＋概要＋ダウンロードボタン） */}
                         <div className="book-front-face" onClick={(e) => e.stopPropagation()}>
                           <div className="bf-top">
                             <span className="bf-sub">{book.sub} ・ 全国宿泊施設データ</span>
-                            <span className="bf-mini-ring" aria-hidden="true">✦</span>
+                            <span className="bf-mini-ring" aria-hidden="true">
+                              ✦
+                            </span>
                           </div>
                           <h3 className="bf-title">{book.title}</h3>
                           <p className="bf-summary">{book.summary}</p>
@@ -803,13 +890,13 @@ export default function AnalysisPage() {
                             className="btn terra bf-btn"
                             onClick={() =>
                               handleDownloadClick({
-                                title: `宿泊市場分析レポート_${book.title}`,
+                                title: `宿泊市場分析レポート ${book.title}`,
                                 pdfUrl: book.pdfUrl,
                                 downloadName: book.downloadName,
                               })
                             }
                           >
-                            {isRegistered ? 'PDFダウンロード ↓' : '無料ダウンロード'}
+                            {isRegistered ? 'PDFダウンロード' : '無料ダウンロード'}
                           </button>
                         </div>
                       </div>
@@ -818,23 +905,24 @@ export default function AnalysisPage() {
                 })}
               </div>
             </div>
+            <div className="glass-shelf" aria-hidden="true" />
           </div>
 
           <div className="wrap">
             <p className="shelf-note">
-              ※ 背表紙にカーソルを合わせる（スマホはタップ）と表紙が正面を向き、概要とダウンロードボタンが表示されます。
+              ※ガラスの本にカーソルを合わせる（スマホはタップ）とカラーが灯り、表紙の概要とダウンロードボタンが表示されます。
             </p>
           </div>
         </section>
 
-        {/* 03: 本棚2 — アジアESG×ブランディングレポート（準備中・全7巻・背表紙専用） */}
+        {/* 03: 本棚2 - アジアESG×ブランディングレポート（元のデザイン・準備中・全7巻・背表紙専用） */}
         <section className="block" id="esg-series" style={{ paddingTop: 0 }}>
           <div className="wrap">
             <div className="sec-head rv">
               <div>
                 <div className="sec-eyebrow">
                   <span className="no">(03)</span>
-                  <span className="lb">Coming Soon — 7 Volumes</span>
+                  <span className="lb">Coming Soon 7 Volumes</span>
                   <span className="ln" />
                 </div>
                 <h2>
@@ -855,7 +943,7 @@ export default function AnalysisPage() {
                 {ASIA_ESG_BOOKS.map((book) => (
                   <div
                     key={book.id}
-                    className={`hanging-unit hanging-unit--static ${book.light ? 'light' : ''}`}
+                    className={`hanging-unit hanging-unit--static ${book.light ? 'is-light' : ''}`}
                     style={
                       {
                         '--bc': book.bgColor,
@@ -893,7 +981,11 @@ export default function AnalysisPage() {
                 <span className="label">FREE DOWNLOAD</span>
                 <h2>資料無料ダウンロード</h2>
                 <p>
-                  一度ご登録いただくと、<strong>『OTAハンドブック（簡易版）』『宿の戦略設計ブック（簡易版）』『宿泊市場分析レポート（全7エリア）』</strong>のすべてを制限なく無料でダウンロードいただけます。
+                  一度ご登録いただくと、
+                  <strong>
+                    『OTAハンドブック（簡易版）』『宿の戦略設計ブック（簡易版）』『インバウンド年間繁忙期カレンダー』『宿泊市場分析レポート（全7エリア）』
+                  </strong>
+                  のすべてを制限なく無料でダウンロードいただけます。
                 </p>
               </div>
               <div className="dl-banner-actions">
@@ -911,10 +1003,7 @@ export default function AnalysisPage() {
                     ? '✓ 全資料一覧からまとめてダウンロード →'
                     : '無料登録して全資料をダウンロード →'}
                 </button>
-                <a
-                  className="btn ghost btn-lg"
-                  href="https://innbuddy-japan.com/contact/"
-                >
+                <a className="btn ghost btn-lg" href="https://innbuddy-japan.com/contact/">
                   自施設の課題について問い合わせる
                 </a>
               </div>
@@ -929,7 +1018,7 @@ export default function AnalysisPage() {
               <div>
                 <div className="sec-eyebrow">
                   <span className="no">(04)</span>
-                  <span className="lb">Media & Special Pages</span>
+                  <span className="lb">Media &amp; Special Pages</span>
                   <span className="ln" />
                 </div>
                 <h2>特設ページ・運営メディアのご案内</h2>
@@ -941,9 +1030,10 @@ export default function AnalysisPage() {
 
             <div className="eco-grid">
               <a
-                className="eco-card rv"
+                className="eco-card has-bg rv"
                 href="https://innbuddy-japan.com/inbound/"
               >
+                <EcoCardBg name="inbound" />
                 <span className="eco-tag">特設ページ</span>
                 <h3>インバウンド集客・受入対策</h3>
                 <p>
@@ -953,10 +1043,11 @@ export default function AnalysisPage() {
               </a>
 
               <a
-                className="eco-card rv"
+                className="eco-card has-bg rv"
                 href="https://innbuddy-japan.com/halal/"
                 style={{ '--d': '.08s' } as React.CSSProperties}
               >
+                <EcoCardBg name="halal" />
                 <span className="eco-tag">特設ページ</span>
                 <h3>ハラル・ムスリム対応支援</h3>
                 <p>
@@ -966,10 +1057,11 @@ export default function AnalysisPage() {
               </a>
 
               <a
-                className="eco-card rv"
+                className="eco-card has-bg rv"
                 href="https://innbuddy-japan.com/library/"
                 style={{ '--d': '.16s' } as React.CSSProperties}
               >
+                <EcoCardBg name="library" />
                 <span className="eco-tag">運営メディア</span>
                 <h3>InnBuddy 運営メディア一覧</h3>
                 <p>
@@ -982,17 +1074,14 @@ export default function AnalysisPage() {
             {/* 最終問い合わせCTAボックス */}
             <div className="contact-cta-box rv">
               <div>
-                <span className="contact-eyebrow">CONTACT & CONSULTATION</span>
+                <span className="contact-eyebrow">CONTACT &amp; CONSULTATION</span>
                 <h3>データをもとに、貴施設の集客・単価改善を一緒に設計しませんか？</h3>
                 <p>
                   レポートの詳しい見方や、エリア特性に合わせたOTA運用・インバウンド対策のご相談を承っています。
                 </p>
               </div>
               <div className="contact-cta-btns">
-                <a
-                  className="btn terra btn-lg"
-                  href="https://innbuddy-japan.com/contact/"
-                >
+                <a className="btn terra btn-lg" href="https://innbuddy-japan.com/contact/">
                   お問い合わせフォームへ進む →
                 </a>
               </div>
@@ -1017,39 +1106,69 @@ export default function AnalysisPage() {
             <div>
               <h4>分析・資料</h4>
               <ul>
-                <li><a href="#reports">ガイドブック（簡易版）</a></li>
-                <li><a href="#area-series">宿泊市場分析（全7エリア）</a></li>
-                <li><a href="#esg-series">アジアESG×ブランディング</a></li>
-                <li><a href="#free-download-cta">資料無料ダウンロード</a></li>
+                <li>
+                  <a href="#reports">ガイドブック（3冊）</a>
+                </li>
+                <li>
+                  <a href="#area-series">宿泊市場分析（全7エリア）</a>
+                </li>
+                <li>
+                  <a href="#esg-series">アジアESG×ブランディング</a>
+                </li>
+                <li>
+                  <a href="#free-download-cta">資料無料ダウンロード</a>
+                </li>
               </ul>
             </div>
             <div>
               <h4>特設・メディア</h4>
               <ul>
-                <li><a href="https://innbuddy-japan.com/">ブランドページ</a></li>
-                <li><a href="https://innbuddy-japan.com/inbound/">インバウンド特設ページ</a></li>
-                <li><a href="https://innbuddy-japan.com/halal/">ハラル特設ページ</a></li>
-                <li><a href="https://innbuddy-japan.com/library/">運営メディア一覧</a></li>
+                <li>
+                  <a href="https://innbuddy-japan.com/">ブランドページ</a>
+                </li>
+                <li>
+                  <a href="https://innbuddy-japan.com/inbound/">インバウンド特設ページ</a>
+                </li>
+                <li>
+                  <a href="https://innbuddy-japan.com/halal/">ハラル特設ページ</a>
+                </li>
+                <li>
+                  <a href="https://innbuddy-japan.com/library/">運営メディア一覧</a>
+                </li>
+                <li>
+                  <a href="https://innbuddy-japan.com/ota/">OTAコンサルティング</a>
+                </li>
+                <li>
+                  <a href="https://innbuddy-japan.com/wellbeing/">採用＆組織ウェルビーイング</a>
+                </li>
+                <li>
+                  <a href="https://innbuddy-japan.com/sustainable/">宿のSDGs</a>
+                </li>
+                <li>
+                  <a href="https://innbuddy-japan.com/journal/">集客＆運営ノウハウ</a>
+                </li>
               </ul>
             </div>
             <div>
               <h4>サポート</h4>
               <ul>
-                <li><a href="https://innbuddy-japan.com/contact/">お問い合わせフォーム</a></li>
-                <li><a href="https://innbuddy-japan.com/privacy-policy/">プライバシーポリシー</a></li>
+                <li>
+                  <a href="https://innbuddy-japan.com/contact/">お問い合わせフォーム</a>
+                </li>
+                <li>
+                  <a href="https://innbuddy-japan.com/privacy-policy/">プライバシーポリシー</a>
+                </li>
               </ul>
             </div>
           </div>
           <div className="bottom">
             <span>© 2026 InnBuddy Inc. All rights reserved.</span>
-            <span>Market Intelligence — Tokyo</span>
+            <span>Market Intelligence</span>
           </div>
         </div>
       </footer>
 
-      {/* =========================================================
-          既存GAS連携 ダウンロードポップアップ（createPortalでbody直下に描画）
-      ========================================================= */}
+      {/* 既存GAS連携 ダウンロードポップアップ（createPortal でbody直下に描画） */}
       {isMounted &&
         showForm &&
         createPortal(
@@ -1136,8 +1255,16 @@ export default function AnalysisPage() {
                   >
                     ご入力ありがとうございました。
                   </h2>
-                  <p style={{ fontSize: '12px', color: '#666666', marginBottom: '18px', lineHeight: 1.6 }}>
-                    以下のボタンより、各資料をご自由にダウンロードいただけます。<br />
+                  <p
+                    style={{
+                      fontSize: '12px',
+                      color: '#666666',
+                      marginBottom: '18px',
+                      lineHeight: 1.6,
+                    }}
+                  >
+                    以下のボタンより、各資料をご自由にダウンロードいただけます。
+                    <br />
                     ページ上の各ボタンからも登録なしでそのままダウンロード可能です。
                   </p>
 
@@ -1170,8 +1297,14 @@ export default function AnalysisPage() {
                           gap: '10px',
                         }}
                       >
-                        <span style={{ fontSize: '12px', fontWeight: 'bold', color: '#111111' }}>
-                          📄 {file.title}
+                        <span
+                          style={{
+                            fontSize: '12px',
+                            fontWeight: 'bold',
+                            color: '#111111',
+                          }}
+                        >
+                          {file.title}
                         </span>
                         <span
                           style={{
@@ -1240,7 +1373,13 @@ export default function AnalysisPage() {
                     onSubmit={handleSubmit}
                     style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}
                   >
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
+                    <div
+                      style={{
+                        display: 'grid',
+                        gridTemplateColumns: '1fr 1fr',
+                        gap: '12px',
+                      }}
+                    >
                       <div>
                         <label
                           style={{
@@ -1299,7 +1438,13 @@ export default function AnalysisPage() {
                       </div>
                     </div>
 
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
+                    <div
+                      style={{
+                        display: 'grid',
+                        gridTemplateColumns: '1fr 1fr',
+                        gap: '12px',
+                      }}
+                    >
                       <div>
                         <label
                           style={{
@@ -1360,7 +1505,13 @@ export default function AnalysisPage() {
                       </div>
                     </div>
 
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
+                    <div
+                      style={{
+                        display: 'grid',
+                        gridTemplateColumns: '1fr 1fr',
+                        gap: '12px',
+                      }}
+                    >
                       <div>
                         <label
                           style={{
@@ -1468,7 +1619,9 @@ export default function AnalysisPage() {
                               type="checkbox"
                               value={country}
                               checked={selectedNationalities.includes(country)}
-                              onChange={(e) => handleNationalityChange(country, e.target.checked)}
+                              onChange={(e) =>
+                                handleNationalityChange(country, e.target.checked)
+                              }
                               style={{
                                 accentColor: '#ed6a2b',
                                 width: '14px',
@@ -1504,7 +1657,7 @@ export default function AnalysisPage() {
                       >
                         {isSubmitting
                           ? '送信中...'
-                          : `⬇ ${pendingTarget?.title ?? '資料'}をダウンロード`}
+                          : `${pendingTarget?.title ?? '資料'} をダウンロード`}
                       </button>
                     </div>
 
@@ -1517,7 +1670,7 @@ export default function AnalysisPage() {
                         lineHeight: 1.5,
                       }}
                     >
-                      ※一度ご登録いただくと、本ページ内の全9資料すべてをそのままダウンロードいただけます。
+                      ※一度ご登録いただくと、本ページ内の全{ALL_DOWNLOADABLE_FILES.length}資料すべてをそのままダウンロードいただけます。
                     </p>
                   </form>
                 </div>

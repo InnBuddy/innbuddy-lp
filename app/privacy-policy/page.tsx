@@ -1,10 +1,47 @@
 "use client";
 
+import { useRouter } from "next/navigation";
+
 export default function PrivacyPolicyPage() {
+  const router = useRouter();
+
+  const handleBack = () => {
+    if (window.history.length > 1) {
+      router.back();
+      return;
+    }
+    if (document.referrer) {
+      try {
+        const refUrl = new URL(document.referrer);
+        if (refUrl.origin === window.location.origin) {
+          window.location.href = document.referrer;
+          return;
+        }
+      } catch {
+        // ignore
+      }
+    }
+    router.push("/");
+  };
+
   return (
     <main className="min-h-screen bg-[#fafafa] text-[#222]">
+      {/* Top Back Button */}
+      <div className="mx-auto max-w-[820px] px-5 pt-8 md:pt-12">
+        <button
+          type="button"
+          onClick={handleBack}
+          className="group inline-flex cursor-pointer items-center gap-2 text-xs tracking-[0.12em] text-[#666] transition hover:text-[#222]"
+        >
+          <span className="transition-transform group-hover:-translate-x-1">
+            ←
+          </span>
+          <span>前のページに戻る</span>
+        </button>
+      </div>
+
       {/* Header */}
-      <section className="px-6 pt-20 pb-12 text-center">
+      <section className="px-6 pt-10 pb-12 text-center">
         <p className="mb-3 text-xs tracking-[0.25em] text-[#777]">
           PRIVACY POLICY
         </p>
@@ -19,9 +56,7 @@ export default function PrivacyPolicyPage() {
       {/* Content */}
       <section className="px-5 pb-24">
         <div className="mx-auto max-w-[820px] border border-[#dedede] bg-white px-7 py-10 shadow-[0_2px_12px_rgba(0,0,0,0.02)] md:px-14 md:py-14">
-          
           <div className="space-y-10 text-[15px] leading-[1.95] tracking-[0.02em] text-[#444]">
-            
             {/* Introduction */}
             <div>
               <p>
@@ -162,8 +197,19 @@ export default function PrivacyPolicyPage() {
               <p>制定日：2026年10月</p>
               <p className="mt-1">InnBuddy</p>
             </div>
-
           </div>
+        </div>
+
+        {/* Bottom Back Button */}
+        <div className="mx-auto mt-12 max-w-[820px] text-center">
+          <button
+            type="button"
+            onClick={handleBack}
+            className="inline-flex cursor-pointer items-center justify-center gap-2 border border-[#222] bg-white px-8 py-3 text-sm tracking-[0.08em] text-[#222] transition hover:bg-[#222] hover:text-white"
+          >
+            <span>←</span>
+            <span>前のページに戻る</span>
+          </button>
         </div>
       </section>
     </main>
