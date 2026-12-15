@@ -1,16 +1,17 @@
 1:"$Sreact.fragment"
-2:I[39756,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js"],"default"]
-3:I[37457,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js"],"default"]
-4:"$Sreact.suspense"
-5:I[20229,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js"],"default"]
-6:I[38230,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js","/_next/static/chunks/3xyt402c62511.js","/_next/static/chunks/0667t0z5a1b16.js"],"default"]
-1d:I[68027,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js"],"default",1]
+2:I[73834,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"default"]
+3:I[39756,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"default"]
+4:I[37457,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"default"]
+5:"$Sreact.suspense"
+6:I[20229,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"default"]
+7:I[38230,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js","/_next/static/chunks/3xyt402c62511.js","/_next/static/chunks/0667t0z5a1b16.js"],"default"]
+1e:I[68027,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"default",1]
 :HL["/_next/static/chunks/3b5hc373sn3gq.css","style"]
 :HL["/_next/static/chunks/1z14y05ct47bf.css","style"]
 :HL["/_next/static/chunks/1xa8ho0wu7w2g.css","style"]
 :HL["/_next/static/chunks/09hux5dj7lyvo.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Zen+Old+Mincho:wght@400;500;600;700&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap","style"]
-7:T13bb,
+8:T13bb,
       <p>日本の冬の魅力を探しているあなたへ。一面の銀世界、冷たい空気の中で楽しむアクティビティ、そして冷えた体を芯から温めてくれる癒しの時間。日本の冬には、一度経験すると決して忘れられない魔法のような魅力がありますよね。</p>
       <p>先日、これまでに3回も日本の冬でスキー旅行を楽しんでいる香港からの旅仲間と、時間を忘れて語り合いました。その会話の中で出てきたエピソードは、これから日本を訪れるあなたにとって、きっと最高の旅行プランのヒントになるはずです。今回は、すっかり日本の冬の虜になってしまった友人の生の声とともに、最高に贅沢な日本の冬の楽しみ方をご紹介します！</p>
       <h2>昼はアクティブに、夜は極上のリラックスタイムを</h2>
@@ -28,7 +29,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    8:T1558,
+    9:T1558,
       <p>日本への旅行を計画する際、「東京にするか、それとも大阪にするか」は、多くの人が最初にぶつかる悩みですよね。どちらも世界的な大都市であり、それぞれに異なる素晴らしい魅力があります。</p>
       <p>もしあなたが今、どちらの都市から旅を始めようか迷っているなら、先日、中国で教師をしている旅仲間のAさん（20代女性）と楽しくおしゃべりした時のエピソードをシェアさせてください。彼女はこれまでに5回も日本を訪れている旅の達人。初めての日本旅行では定番の有名都市をぐるりと巡ったそうですが、2回目以降はすっかり大阪を中心としたエリアの虜になり、毎回関西へ足を運んでいます。</p>
       <p>彼女がなぜそこまで大阪に恋をしたのか。そこには、これから日本を訪れるあなたにもぜひ知ってほしい「関西の誘惑」が詰まっていました。</p>
@@ -51,7 +52,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    9:T1b1d,
+    a:T1b1d,
       <p>東京旅行を計画中の皆さん！東京の観光地といえば、新宿や渋谷、銀座のような近代的な大都会をイメージする方が多いのではないでしょうか？もちろんそれらの街も素晴らしいですが、もし「もっとディープで面白い東京を体験したい！」と思っているなら、絶対に外せないエリアがあります。</p>
       <p>それが「上野（Ueno）」です！</p>
       <p>先日、東京で働きながら日本生活を満喫している中国人の友人たち（日本在住1年目のAさん、2年目のBさん）と集まった際、「上野って本当に面白いよね！」という話題で大盛り上がりしました。</p>
@@ -78,7 +79,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    a:T1ad7,
+    b:T1ad7,
       <p>日本への旅行を計画している皆さん、こんにちは！日本の旅行で絶対に体験したいアクティビティといえば、やっぱり「温泉」ですよね。</p>
       <p>先日、日本が大好きな台湾の友人と「次に日本に来るならどこに行きたい？」という話題で大盛り上がりしました。彼女はすでに日本へ3回も遊びに来ているリピーターですが、実はまだ温泉未体験！「日本にいると時間が経つのがあっという間で、台湾からはアクセスも良いからついつい油断して、まだ温泉に行けていないの！」とのこと。</p>
       <p>そこで、「次こそは絶対に温泉！」と即答した彼女と一緒に、ネットを見ながら「次に行きたい温泉ベスト5」をランキングにしてみました！日本の温泉選びに迷っている皆さん、ぜひ彼女のリアルなウィッシュリストを参考にしてみてくださいね。</p>
@@ -106,7 +107,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    b:T1aa2,
+    c:T1aa2,
       <p>毎日日本での仕事や勉強、本当にお疲れ様です！週末や連休の旅行をモチベーションに日々頑張っているという方も多いのではないでしょうか？</p>
       <p>日本には魅力的な観光地が多すぎて、次の休みにどこへ行こうか迷ってしまいますよね。先日、日本で働くベトナム人の友人たちと「次に行きたい日本のスポット」についてワイワイ盛り上がりました。</p>
       <p>日本滞在歴も住んでいる場所も違う3人のリアルな旅行計画、きっとあなたの次の旅の参考になるはずです。さっそく、ワクワクするような彼らの声を見ていきましょう！</p>
@@ -130,7 +131,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    c:T165b,
+    d:T165b,
       <p>日本が大好きで、日本の美しい四季を感じる旅を計画しているあなたへ。「次の春はどこで最高の桜の景色を見よう？」と、今からリサーチを始めているのではないでしょうか。</p>
       <p>東京や京都など、有名な観光地の桜ももちろん素晴らしいですが、もしあなたが「もう少しローカルで、心が震えるような圧倒的な絶景に出会いたい」と思っているなら、今回ご紹介する場所は絶対にリストに加えておくべきです。</p>
       <p>今回は、毎年日本を訪れているタイ人の友人から聞いた、とっておきの桜スポット「奈良県・吉野山の奥千本桜」についてご紹介します。彼女はもともとヨーロッパの街並みが大好きだったそうですが、この場所に出会ってから「ヨーロッパのことは忘れてしまった」と言うほど、すっかり日本の魅力の虜になってしまいました。</p>
@@ -156,7 +157,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    d:T1a96,
+    e:T1a96,
       <p>待ちに待った初めての日本旅行！1週間の大阪滞在に向けて、小紅書 (RED)などのSNSで徹底的にリサーチをして、すでに完璧な旅程を組んでいる方も多いのではないでしょうか？</p>
       <p>大阪の定番観光スポットをベースに、京都へのショートトリップ。思い切り遊びたい日はUSJへ行き、日本の古い文化を深く味わいたいなら奈良へ足を伸ばす……。マレーシアから訪れる皆さんの定番かつ、絶対に外さない大人気のルートですよね。スマホのメモ帳には、絶対に食べたい絶品グルメのリストが「1週間じゃ到底食べきれない！」というくらい、ぎっしり詰まっているはずです。</p>
       <p>楽しむ準備はもう万端！……のはずなのに、いざ出発が近づくと、ふとこんな不安が頭をよぎりませんか？</p>
@@ -187,7 +188,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    e:T1bf6,
+    f:T1bf6,
       <p>日本旅行の計画を立てる時、真っ先に思い浮かぶのはどこですか？SNSで毎日見かけるネオン輝く大都会や、静寂に包まれた歴史的なお寺を、自分の目で見てみたいと願う方は多いはずです。</p>
       <p>先日、まだ日本を訪れたことのないインドネシアの友人3名（ムスリム2名、仏教徒1名）と、「もし日本に行くなら、どんな旅にしたい？」というテーマで大盛り上がりしました。</p>
       <p>王道の観光地への憧れから、雪景色が広がるディープな地方都市への好奇心、そして「言葉」や「食事」に対するリアルな不安まで。この記事では、私たちの会話から見えてきた「日本の地方都市の魅力」と、初めての土地でも安心してローカルな旅を楽しむための実践的なアドバイスをご紹介します！</p>
@@ -223,7 +224,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    f:T162b,
+    10:T162b,
       <p>SNSのタイムラインを何気なくスクロールしていて、ふと指が止まってしまうような美しい日本の田舎の動画を見たことはありませんか？派手な観光スポットでも、有名なテーマパークでもない、ただ静かに広がる自然の風景。それなのに、なぜか心が強く揺さぶられ、「いつか絶対にこの場所へ行ってみたい」と強く惹かれてしまうことがありますよね。</p>
       <p>先日、ウガンダ出身で現在30代の友人と、そんなSNSの動画から始まった「日本の魅力」について楽しく語り合いました。イギリスの大学院で数年間学び、ヨーロッパの美しい街並みや自然をたくさん旅してきた彼が、なぜ日本の何気ない田舎の風景にこれほどまでに心を奪われたのでしょうか？今回は、彼のリアルな体験談とともに、これから日本を訪れるあなたにぜひ体験してほしい「秋の田舎旅」の魅力をご紹介します！</p>
       <h2>ヨーロッパの絶景を知り尽くした友人が衝撃を受けた「1本の動画」</h2>
@@ -248,7 +249,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    10:T17d4,
+    11:T17d4,
       <p>古都・京都の美しい街並みや歴史あるお寺に魅了され、「いつかまた絶対に京都へ戻りたい！」と思っている方は多いですよね。数日間の観光だけではとても回りきれないほど奥深い魅力を持つ京都ですが、もしあなたが「次はもっとゆっくりと、暮らすように日本を味わいたい」と感じているなら、少しだけ滞在スタイルを変えてみるのがおすすめです。</p>
       <p>先日、毎年のように日本を訪れているフランス出身の友人と再会し、彼のユニークな旅のスタイルについてたっぷりと語り合いました。美しい自然に囲まれたスイスで暮らしている彼が、なぜこれほどまでに日本、そして京都に惹かれ続けるのでしょうか？今回は、彼のリアルなライフスタイルとともに、これから日本を訪れるあなたにぜひ試してほしい「長期滞在×リモートワーク」という新しい旅のカタチをご紹介します！</p>
       <h2>ヨーロッパの絶景に暮らしていても、やっぱり「日本は特別」</h2>
@@ -276,7 +277,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    11:T126a,
+    12:T126a,
       <p>すでに日本へ何度か旅行したことがあるあなた。「次は東京や大阪、京都以外の、まだあまり知られていない美しい場所に行ってみたい！」と思っていませんか？</p>
       <p>先日、これまでに5回も日本を訪れているタイ出身の20代の友人と、次の日本旅行の計画についてワクワクしながら語り合いました。日本の魅力を知り尽くしている彼女が、次の目的地として選んだのは、なんと北陸地方にある「富山県」です！周りにはまだ行ったことがある人が少ないというこの場所で、彼女がどうしても見たかった絶景とは一体何なのでしょうか？今回は、彼女の熱いエピソードとともに、まだ世界にはあまり知られていない「日本の秘境・富山県」の魅力をご紹介します！</p>
       <h2>インスタグラムで一目惚れ！周りにはまだ誰も行っていない「富山県」へ</h2>
@@ -295,7 +296,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    12:T13bb,
+    13:T13bb,
       <p>日本旅行のグルメといえば、何を思い浮かべますか？お寿司、ラーメン、天ぷら、焼肉……どれも絶品で外せないものばかりですよね。でも、実は日本人が日常的に愛してやまない国民食であり、一度その美味しさを知ると忘れられなくなる隠れた名物があるのをご存知でしょうか？それが「日本のカレーライス」です！</p>
       <p>先日、かつて日本に約8年間住んでいた中国出身の30代の友人と久しぶりに電話でゆっくり語り合いました。その会話の中で、彼が熱っぽく語ってくれたのが「日本のカレーライスが恋しすぎる！」という意外なエピソードでした。今回は、彼のリアルな声とともに、これから日本を訪れるあなたにぜひ味わってほしい「日本のカレーライス」の奥深い魅力をご紹介します！</p>
       <h2>中国では「日本式カレー」と呼ばれる特別な存在</h2>
@@ -319,7 +320,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    13:T1508,
+    14:T1508,
       <p>「日本語の勉強を始めたけれど、なかなかモチベーションが続かない……」「いつか日本に住んだり、働いたりしてみたいけれど、何から始めればいいの？」そんなふうに悩んでいませんか？新しい言語を学ぶのは楽しい反面、一人で机に向かっているとゴールが見えなくなってしまいますよね。</p>
       <p>先日、マレーシア出身で20代の友人と、彼女の最近の嬉しいニュースについて語り合いました。なんと彼女、先日ついに日本語能力試験 (JLPT)のN5に合格したのです！数年前まではただの旅行者だった彼女が、なぜここまで楽しく日本語を学び続け、さらに「いつか日本の本社で働く」という大きな夢を描くようになったのでしょうか？今回は、彼女のリアルな体験談とともに、日本語学習のモチベーションを保ち、未来のキャリアにつなげるヒントをご紹介します！</p>
       <h2>家族旅行で度肝を抜かれた「東京と大阪のエネルギー」</h2>
@@ -342,7 +343,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    14:T1687,
+    15:T1687,
       <p>「日本語の教科書も買ったし、SNSの勉強動画も毎日見ているのに、なかなか会話ができるようにならない……」「いつか日本に留学して、現地の友達をたくさん作りたい！」そんなふうに思っていませんか？</p>
       <p>日本のアニメやドラマが大好きで日本語の勉強を始めたけれど、独学の壁にぶつかってしまうことはとてもよくありますよね。先日、インドネシア出身で20代の友人と、彼女の日本語学習のリアルな悩みについてたっぷりと語り合いました。字幕なしでアニメを100%楽しみ、日本人の友達を作りたいという彼女が、1年間の独学を経て気づいた「語学上達の決定的なカギ」とは何だったのでしょうか？今回は、彼女の等身大のエピソードとともに、これから日本への語学留学を考えているあなたへ向けたアドバイスをお届けします！</p>
       <h2>教科書とTikTokで楽しくスタート！でも気づけば1年が過ぎて……</h2>
@@ -366,7 +367,7 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    15:T151c,
+    16:T151c,
       <p>日本のアニメを見ていると、息をのむほど美しい森や静かな山里の風景がよく登場しますよね。「この美しい場所は本当に実在するのかな？」と気になってSNSで検索し、そのまま日本の田舎の魅力にすっかりハマってしまった経験はありませんか？</p>
       <p>先日、チュニジア出身で30代のアニメ好きな友人と、そんな「日本のディープな自然」について熱く語り合いました。きらびやかな東京の都会ではなく、なんと彼は今、「日本の山の中で自由に暮らしてみたい！」というユニークな夢を抱いているのです。今回は、彼のロマンあふれる憧れのライフスタイルとともに、これから日本を訪れるあなたにもぜひ体験してほしい「日本の田舎暮らし・山暮らし体験」の魅力をご紹介します！</p>
       <h2>アニメの背景を探していたら出会った「山で自由に生きる動画」</h2>
@@ -394,21 +395,21 @@
         <p class="cta-title">【宿泊施設・観光事業者の皆様へ】</p>
         <p>Waai Story（運営元: InnBuddy）では、アジア各国の独自の現地ネットワークを活かした独自リサーチや集客支援が可能です。<a href="/contact">ご相談はこちらから →</a></p>
       </div>
-    0:{"P":null,"c":["","story",""],"q":"","i":false,"f":[[["",{"children":["story",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3b5hc373sn3gq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1z14y05ct47bf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0fwl0-8mh83pw.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/14mrh2-p_w84d.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ja","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Zen+Old+Mincho:wght@400;500;600;700&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$4",null,{"fallback":null,"children":["$","$L5",null,{}]}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[["$","$L6",null,{"initialArticles":[{"id":"japan-winter-ski-onsen-ryokan-magic","publishedAt":"2026-11-26","title":"日本の冬に恋をして: 究極のスキー旅行と温泉で味わう大自然の魔法","category":{"name":"季節・自然"},"coverImage":{"url":"/images/stories/01-winter-ski-onsen.jpg"},"content":"$7"},{"id":"tokyo-vs-osaka-why-kansai-travel-is-amazing","publishedAt":"2026-11-26","title":"【東京か大阪か迷っている方へ】私が大阪に恋した理由と、関西旅行の圧倒的な魅力","category":{"name":"エリアガイド"},"coverImage":{"url":"/images/stories/02-osaka-kansai-travel.jpg"},"content":"$8"},{"id":"tokyo-ueno-shitamachi-local-guide","publishedAt":"2026-11-26","title":"【東京旅行】異国感あふれる下町情緒！日本で働く友人と語る「上野」が面白すぎる理由","category":{"name":"エリアガイド"},"coverImage":{"url":"/images/stories/03-tokyo-ueno-ameyoko.jpg"},"content":"$9"},{"id":"japan-top-5-onsen-wishlist-and-manners","publishedAt":"2026-11-26","title":"【夢の温泉デビュー！】台湾の友人が本気で狙う！次に行きたい日本の名湯5選と入浴マナー","category":{"name":"温泉・文化"},"coverImage":{"url":"/images/stories/04-japan-onsen-manners.jpg"},"content":"$a"},{"id":"vietnamese-workers-in-japan-next-travel-spots","publishedAt":"2026-11-26","title":"【日本在住ベトナム人必見】次の休みはどこ行こう？日本で働く仲間と語る「次に行きたい旅行先」","category":{"name":"在住者ライフ"},"coverImage":{"url":"/images/stories/05-mt-fuji-japan-travel.jpg"},"content":"$b"},{"id":"nara-yoshinoyama-okusenbon-sakura-spring","publishedAt":"2026-11-26","title":"日本の春を一生の思い出に。言葉を失う絶景、奈良県・吉野山の「奥千本桜」","category":{"name":"季節・自然"},"coverImage":{"url":"/images/stories/06-nara-yoshinoyama-sakura.jpg"},"content":"$c"},{"id":"malaysia-to-osaka-first-japan-trip-manners","publishedAt":"2026-11-26","title":"【マレーシアから大阪へ】初めての日本旅行！小紅書 (RED)では教えてくれない文化とマナーの注意点","category":{"name":"旅のノウハウ・マナー"},"coverImage":{"url":"/images/stories/07-osaka-train-manners.jpg"},"content":"$d"},{"id":"indonesia-travelers-rural-japan-halal-language-tips","publishedAt":"2026-11-26","title":"【初めての日本旅行】東京の次はどこへ？インドネシアの若者が夢見る地方の絶景（北海道・新潟・富山）とハラル＆言語対策","category":{"name":"旅のノウハウ・マナー"},"coverImage":{"url":"/images/stories/08-niigata-fireworks-snow.jpg"},"content":"$e"},{"id":"japan-autumn-countryside-scenery","publishedAt":"2026-11-26","title":"SNSで見つけた黄金色の衝撃。世界中のどこよりも美しいと感じた「日本の秋」と田舎の風景","category":{"name":"季節・自然"},"coverImage":{"url":"/images/stories/09-japan-autumn-countryside.jpg"},"content":"$f"},{"id":"kyoto-long-stay-remote-work-japan","publishedAt":"2026-11-26","title":"毎年京都へ帰ってくる理由。スイスの絶景に暮らす友人が教える、日本での「極上リモートワーク＆長期滞在」の楽しみ方","category":{"name":"滞在スタイル"},"coverImage":{"url":"/images/stories/10-kyoto-remote-work.jpg"},"content":"$10"},{"id":"toyama-japan-hidden-gem-amaharashi-tateyama","publishedAt":"2026-11-26","title":"5回目の日本旅行でついに見つけた究極の秘境！日本好きの友人が「住みたくなるかも！」と語る富山県の絶景とは？","category":{"name":"エリアガイド"},"coverImage":{"url":"/images/stories/11-toyama-amaharashi-tateyama.jpg"},"content":"$11"},{"id":"japanese-curry-rice-travel-guide","publishedAt":"2026-11-26","title":"寿司やラーメンだけじゃない！日本に8年住んだ友人が恋しくてたまらない「日本のカレーライス」の奥深き魅力","category":{"name":"グルメ"},"coverImage":{"url":"/images/stories/12-japanese-curry-rice.jpg"},"content":"$12"},{"id":"jlpt-n5-motivation-working-in-japan","publishedAt":"2026-11-26","title":"ついにJLPT N5合格！家族旅行の感動から始まった「いつか日本で働く」という夢と、楽しく日本語を続ける秘訣","category":{"name":"日本語学習・キャリア"},"coverImage":{"url":"/images/stories/13-jlpt-study-working-japan.jpg"},"content":"$13"},{"id":"study-japanese-in-japan-language-school","publishedAt":"2026-11-26","title":"教科書もSNSも試したけれど話せない……！アニメ好きの友人が気づいた「本当に日本語が上達する」最大の秘訣と日本留学への憧れ","category":{"name":"日本語学習・キャリア"},"coverImage":{"url":"/images/stories/14-japan-study-abroad.jpg"},"content":"$14"},{"id":"rural-japan-mountain-life-experience-tour","publishedAt":"2026-11-26","title":"アニメの聖地巡礼からたどり着いた究極の夢！チュニジアの友人が憧れる「日本の山籠り＆自給自足の田舎暮らし」とは？","category":{"name":"滞在スタイル"},"coverImage":{"url":"/images/stories/15-rural-japan-mountain-life.jpg"},"content":"$15"}]}],["$L16","$L17","$L18","$L19"],"$L1a"]}],{},null,false,null]},null,false,"$@1b"]},null,false,null],"$L1c",false]],"m":"$undefined","G":["$1d",["$L1e","$L1f"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qwfWf0PNTC7BdqEzWy3ll"}
-20:I[97367,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
-23:I[97367,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js"],"ViewportBoundary"]
-25:I[97367,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js"],"MetadataBoundary"]
-16:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1xa8ho0wu7w2g.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-17:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/09hux5dj7lyvo.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-18:["$","script","script-0",{"src":"/_next/static/chunks/3xyt402c62511.js","async":true,"nonce":"$undefined"}]
-19:["$","script","script-1",{"src":"/_next/static/chunks/0667t0z5a1b16.js","async":true,"nonce":"$undefined"}]
-1a:["$","$L20",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]
-22:[]
-1b:"$W22"
-1c:["$","$1","h",{"children":[null,["$","$L23",null,{"children":"$L24"}],["$","div",null,{"hidden":true,"children":["$","$L25",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":"$L26"}]}]}],null]}]
-1e:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3b5hc373sn3gq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-1f:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1z14y05ct47bf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-24:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-27:I[27201,["/_next/static/chunks/0fwl0-8mh83pw.js","/_next/static/chunks/14mrh2-p_w84d.js"],"IconMark"]
-21:null
-26:[["$","title","0",{"children":"Story | 世界から届くジャパントーク | InnBuddy"}],["$","meta","1",{"name":"description","content":"世界の旅行者が語る日本体験ストーリー。"}],["$","link","2",{"rel":"canonical","href":"https://innbuddy-japan.com/"}],["$","link","3",{"rel":"icon","href":"/icon.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icon.png"}],["$","$L27","5",{}]]
+    0:{"P":null,"c":["","story",""],"q":"","i":false,"f":[[["",{"children":["story",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3b5hc373sn3gq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1z14y05ct47bf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0khjqys7m6684.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/14mrh2-p_w84d.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ja","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Zen+Old+Mincho:wght@400;500;600;700&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":[["$","$L2",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$5",null,{"fallback":null,"children":["$","$L6",null,{}]}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[["$","$L7",null,{"initialArticles":[{"id":"japan-winter-ski-onsen-ryokan-magic","publishedAt":"2026-11-26","title":"日本の冬に恋をして: 究極のスキー旅行と温泉で味わう大自然の魔法","category":{"name":"季節・自然"},"coverImage":{"url":"/images/stories/01-winter-ski-onsen.jpg"},"content":"$8"},{"id":"tokyo-vs-osaka-why-kansai-travel-is-amazing","publishedAt":"2026-11-26","title":"【東京か大阪か迷っている方へ】私が大阪に恋した理由と、関西旅行の圧倒的な魅力","category":{"name":"エリアガイド"},"coverImage":{"url":"/images/stories/02-osaka-kansai-travel.jpg"},"content":"$9"},{"id":"tokyo-ueno-shitamachi-local-guide","publishedAt":"2026-11-26","title":"【東京旅行】異国感あふれる下町情緒！日本で働く友人と語る「上野」が面白すぎる理由","category":{"name":"エリアガイド"},"coverImage":{"url":"/images/stories/03-tokyo-ueno-ameyoko.jpg"},"content":"$a"},{"id":"japan-top-5-onsen-wishlist-and-manners","publishedAt":"2026-11-26","title":"【夢の温泉デビュー！】台湾の友人が本気で狙う！次に行きたい日本の名湯5選と入浴マナー","category":{"name":"温泉・文化"},"coverImage":{"url":"/images/stories/04-japan-onsen-manners.jpg"},"content":"$b"},{"id":"vietnamese-workers-in-japan-next-travel-spots","publishedAt":"2026-11-26","title":"【日本在住ベトナム人必見】次の休みはどこ行こう？日本で働く仲間と語る「次に行きたい旅行先」","category":{"name":"在住者ライフ"},"coverImage":{"url":"/images/stories/05-mt-fuji-japan-travel.jpg"},"content":"$c"},{"id":"nara-yoshinoyama-okusenbon-sakura-spring","publishedAt":"2026-11-26","title":"日本の春を一生の思い出に。言葉を失う絶景、奈良県・吉野山の「奥千本桜」","category":{"name":"季節・自然"},"coverImage":{"url":"/images/stories/06-nara-yoshinoyama-sakura.jpg"},"content":"$d"},{"id":"malaysia-to-osaka-first-japan-trip-manners","publishedAt":"2026-11-26","title":"【マレーシアから大阪へ】初めての日本旅行！小紅書 (RED)では教えてくれない文化とマナーの注意点","category":{"name":"旅のノウハウ・マナー"},"coverImage":{"url":"/images/stories/07-osaka-train-manners.jpg"},"content":"$e"},{"id":"indonesia-travelers-rural-japan-halal-language-tips","publishedAt":"2026-11-26","title":"【初めての日本旅行】東京の次はどこへ？インドネシアの若者が夢見る地方の絶景（北海道・新潟・富山）とハラル＆言語対策","category":{"name":"旅のノウハウ・マナー"},"coverImage":{"url":"/images/stories/08-niigata-fireworks-snow.jpg"},"content":"$f"},{"id":"japan-autumn-countryside-scenery","publishedAt":"2026-11-26","title":"SNSで見つけた黄金色の衝撃。世界中のどこよりも美しいと感じた「日本の秋」と田舎の風景","category":{"name":"季節・自然"},"coverImage":{"url":"/images/stories/09-japan-autumn-countryside.jpg"},"content":"$10"},{"id":"kyoto-long-stay-remote-work-japan","publishedAt":"2026-11-26","title":"毎年京都へ帰ってくる理由。スイスの絶景に暮らす友人が教える、日本での「極上リモートワーク＆長期滞在」の楽しみ方","category":{"name":"滞在スタイル"},"coverImage":{"url":"/images/stories/10-kyoto-remote-work.jpg"},"content":"$11"},{"id":"toyama-japan-hidden-gem-amaharashi-tateyama","publishedAt":"2026-11-26","title":"5回目の日本旅行でついに見つけた究極の秘境！日本好きの友人が「住みたくなるかも！」と語る富山県の絶景とは？","category":{"name":"エリアガイド"},"coverImage":{"url":"/images/stories/11-toyama-amaharashi-tateyama.jpg"},"content":"$12"},{"id":"japanese-curry-rice-travel-guide","publishedAt":"2026-11-26","title":"寿司やラーメンだけじゃない！日本に8年住んだ友人が恋しくてたまらない「日本のカレーライス」の奥深き魅力","category":{"name":"グルメ"},"coverImage":{"url":"/images/stories/12-japanese-curry-rice.jpg"},"content":"$13"},{"id":"jlpt-n5-motivation-working-in-japan","publishedAt":"2026-11-26","title":"ついにJLPT N5合格！家族旅行の感動から始まった「いつか日本で働く」という夢と、楽しく日本語を続ける秘訣","category":{"name":"日本語学習・キャリア"},"coverImage":{"url":"/images/stories/13-jlpt-study-working-japan.jpg"},"content":"$14"},{"id":"study-japanese-in-japan-language-school","publishedAt":"2026-11-26","title":"教科書もSNSも試したけれど話せない……！アニメ好きの友人が気づいた「本当に日本語が上達する」最大の秘訣と日本留学への憧れ","category":{"name":"日本語学習・キャリア"},"coverImage":{"url":"/images/stories/14-japan-study-abroad.jpg"},"content":"$15"},{"id":"rural-japan-mountain-life-experience-tour","publishedAt":"2026-11-26","title":"アニメの聖地巡礼からたどり着いた究極の夢！チュニジアの友人が憧れる「日本の山籠り＆自給自足の田舎暮らし」とは？","category":{"name":"滞在スタイル"},"coverImage":{"url":"/images/stories/15-rural-japan-mountain-life.jpg"},"content":"$16"}]}],["$L17","$L18","$L19","$L1a"],"$L1b"]}],{},null,false,null]},null,false,"$@1c"]},null,false,null],"$L1d",false]],"m":"$undefined","G":["$1e",["$L1f","$L20"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"TK0OgxfLnwBuLvAt9sliL"}
+21:I[97367,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+24:I[97367,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"ViewportBoundary"]
+26:I[97367,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"MetadataBoundary"]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1xa8ho0wu7w2g.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+18:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/09hux5dj7lyvo.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+19:["$","script","script-0",{"src":"/_next/static/chunks/3xyt402c62511.js","async":true,"nonce":"$undefined"}]
+1a:["$","script","script-1",{"src":"/_next/static/chunks/0667t0z5a1b16.js","async":true,"nonce":"$undefined"}]
+1b:["$","$L21",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
+23:[]
+1c:"$W23"
+1d:["$","$1","h",{"children":[null,["$","$L24",null,{"children":"$L25"}],["$","div",null,{"hidden":true,"children":["$","$L26",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$L27"}]}]}],null]}]
+1f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3b5hc373sn3gq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+20:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1z14y05ct47bf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+25:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+28:I[27201,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"IconMark"]
+22:null
+27:[["$","title","0",{"children":"Story | 世界から届くジャパントーク | InnBuddy"}],["$","meta","1",{"name":"description","content":"世界の旅行者が語る日本体験ストーリー。"}],["$","link","2",{"rel":"canonical","href":"https://innbuddy-japan.com/"}],["$","link","3",{"rel":"icon","href":"/icon.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icon.png"}],["$","$L28","5",{}]]

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Suspense } from "react";
 import HubSpotTracker from "@/components/HubSpotTracker";
+import PageTransitionScroller from "@/components/PageTransitionScroller";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://innbuddy-japan.com"),
@@ -38,7 +39,7 @@ export default function RootLayout({
       </head>
 
       <body>
-        {children}
+        <PageTransitionScroller>{children}</PageTransitionScroller>
 
         <Suspense fallback={null}>
           <HubSpotTracker />
