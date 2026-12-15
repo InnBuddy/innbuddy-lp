@@ -4,6 +4,7 @@ import { useState, useMemo } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import articlesData from "@/data/sustainablearticles.json";
+import SidebarMediaBanners from "./SidebarMediaBanners";
 
 interface ArticleMeta {
   id: string;
@@ -33,7 +34,6 @@ export default function ArticleSidebarSearch() {
     return (articlesData as unknown as ArticleMeta[]) || [];
   }, []);
 
-  // キーワード入力に連動したリアルタイム検索結果（最大5件）
   const liveResults = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return [];
@@ -49,7 +49,6 @@ export default function ArticleSidebarSearch() {
       .slice(0, 5);
   }, [articles, query]);
 
-  // 全件ヒット数
   const totalMatches = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return 0;
@@ -63,7 +62,6 @@ export default function ArticleSidebarSearch() {
     }).length;
   }, [articles, query]);
 
-  // Enter押下時に一覧ページへ遷移
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter" && query.trim()) {
       router.push(`/sustainable/articles?q=${encodeURIComponent(query.trim())}`);
@@ -90,14 +88,14 @@ export default function ArticleSidebarSearch() {
               <path
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                strokeWidth={2}
+                strokeWidth={1.8}
                 d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
               />
             </svg>
             <input
               id="sidebar-search-input"
               type="search"
-              placeholder="例：食品ロス、001"
+              placeholder="例: 食品ロス、001"
               className="sidebar-search-input"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
@@ -135,7 +133,7 @@ export default function ArticleSidebarSearch() {
                       href={`/sustainable/articles?q=${encodeURIComponent(query.trim())}`}
                       className="sidebar-view-all-link"
                     >
-                      該当する全 {totalMatches} 件を一覧で見る ↗
+                      該当する全 {totalMatches} 件を一覧で見る →
                     </Link>
                   )}
                 </>
@@ -150,7 +148,7 @@ export default function ArticleSidebarSearch() {
 
         {/* SDGsゴールから探す */}
         <div className="sidebar-filter-group">
-          <span className="sidebar-label">SDGsゴールから探す</span>
+          <span className="sidebar-label">SDGs ゴールから探す</span>
           <div className="sidebar-goal-pills">
             {FILTER_GOALS.map((goal) => (
               <Link
@@ -179,6 +177,9 @@ export default function ArticleSidebarSearch() {
           </Link>
         </div>
       </div>
+
+      {/* 自社メディア5連バナー */}
+      <SidebarMediaBanners />
     </div>
   );
 }

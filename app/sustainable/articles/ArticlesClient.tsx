@@ -94,24 +94,38 @@ function ArticlesContent() {
 
   return (
     <>
-      <header className="portal-hero">
-        <p className="portal-kicker">FROM EARTH TO HOTEL / KNOWLEDGE ARCHIVE</p>
-        <h1 className="portal-title">
-          サステナビリティを、
-          <br className="hero-title-break" />
-          現場の実践へ。
-        </h1>
-        <p className="portal-desc">
-          理想論ではなく、現場の数字と改善の工夫から紐解く
-          ホテル・宿のサステナビリティ。
-          コスト削減と選ばれる価値を両立するための、
-          500の実践事例アーカイブです。
-        </p>
-        <div className="portal-hero-bottom">
-          <span className="hero-index">RESEARCH / INSIGHT / ACTION</span>
-          <span className="hero-count">
-            {articles.length.toLocaleString("ja-JP")} ARTICLES
-          </span>
+      <header className="portal-hero-wrap">
+        <div className="portal-hero-card">
+          <div className="portal-hero-main">
+            <p className="portal-kicker">FROM EARTH TO HOTEL / KNOWLEDGE ARCHIVE</p>
+            <h1 className="portal-title">
+              サステナビリティを、
+              <br className="hero-title-break" />
+              現場の実践へ。
+            </h1>
+            <p className="portal-desc">
+              理想論ではなく、現場の数字と改善の工夫から紐解くホテル・宿のサステナビリティ。
+              コスト削減と選ばれる価値を両立するための、500の実践事例アーカイブです。
+            </p>
+          </div>
+
+          <div className="portal-hero-stats">
+            <div className="hero-stat-box">
+              <span className="hero-stat-num">
+                {articles.length.toLocaleString("ja-JP")}
+              </span>
+              <span className="hero-stat-label">CASE REPORTS / 収録事例</span>
+            </div>
+            <div className="hero-stat-box">
+              <span className="hero-stat-num">8</span>
+              <span className="hero-stat-label">SDGs GOALS / 対応ゴール</span>
+            </div>
+          </div>
+
+          <div className="portal-hero-bottom">
+            <span className="hero-index">RESEARCH / INSIGHT / ACTION</span>
+            <span className="hero-count">INNBUDDY SUSTAINABILITY ARCHIVE</span>
+          </div>
         </div>
       </header>
 
@@ -119,7 +133,7 @@ function ArticlesContent() {
         <section className="featured-section" aria-labelledby="featured-title">
           <div className="section-heading">
             <div>
-              <p className="section-eyebrow">EDITOR'S SELECTION</p>
+              <p className="section-eyebrow">EDITOR&apos;S SELECTION</p>
               <h2 id="featured-title" className="section-title">
                 注目の実践事例
               </h2>
@@ -153,11 +167,11 @@ function ArticlesContent() {
                   </div>
                   <div className="featured-content">
                     <div className="featured-meta">
-                      <span>CASE {article.id}</span>
+                      <span>CASE #{article.id}</span>
                       <span
-                        className="featured-goal"
+                        className="card-goal-badge"
                         style={{
-                          color: article.goalColor || "#17201d",
+                          backgroundColor: article.goalColor || "#17201d",
                         }}
                       >
                         {article.goal}
@@ -190,7 +204,8 @@ function ArticlesContent() {
             </p>
           </div>
           <span className="archive-total">
-            {filtered.length.toLocaleString("ja-JP")} / {articles.length.toLocaleString("ja-JP")}
+            {filtered.length.toLocaleString("ja-JP")} /{" "}
+            {articles.length.toLocaleString("ja-JP")}
           </span>
         </div>
 
@@ -209,7 +224,7 @@ function ArticlesContent() {
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  strokeWidth={2}
+                  strokeWidth={1.8}
                   d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
                 />
               </svg>
@@ -259,7 +274,7 @@ function ArticlesContent() {
                 setSelectedGoal("ALL");
               }}
             >
-              条件をリセット ×
+              条件をリセット
             </button>
           )}
         </div>
@@ -271,13 +286,15 @@ function ArticlesContent() {
                 key={article.id}
                 href={`/sustainable/articles/${article.id}`}
                 className="editorial-card"
-                style={{
-                  "--card-goal-color": article.goalColor || "#17201d",
-                } as React.CSSProperties}
+                style={
+                  {
+                    "--card-goal-color": article.goalColor || "#17201d",
+                  } as React.CSSProperties
+                }
               >
                 <div className="card-content">
                   <div className="card-meta-head">
-                    <span className="card-num">CASE {article.id}</span>
+                    <span className="card-num">CASE #{article.id}</span>
                     <span
                       className="card-goal-badge"
                       style={{
@@ -327,54 +344,71 @@ function ArticlesContent() {
 export default function ArticlesClient() {
   return (
     <div className="articles-portal">
-      {/* 外部CSS（style.css）による文字崩れ・巨大化を完全にブロックするスタイル保護 */}
-      <style dangerouslySetInnerHTML={{ __html: `
-        .portal-hero h1.portal-title {
-          font-size: clamp(2rem, 5vw, 3.5rem) !important;
-          line-height: 1.25 !important;
-          margin: 1rem 0 !important;
-          letter-spacing: -0.02em !important;
-        }
-        .portal-hero {
-          position: relative;
-          z-index: 1;
-        }
-        .archive-footer a:hover {
-          opacity: 1 !important;
-          text-decoration: underline !important;
-        }
-      `}} />
+      {/* 外部CSS (style.css) による文字崩れ・巨大化を完全にブロックするスタイル保護 */}
+      <style
+        dangerouslySetInnerHTML={{
+          __html: `
+            .portal-hero-card h1.portal-title {
+              font-family: 'Shippori Mincho', Georgia, serif !important;
+              font-size: clamp(2rem, 4.4vw, 3.3rem) !important;
+              line-height: 1.35 !important;
+              margin: 0.6rem 0 1.2rem !important;
+              letter-spacing: 0.03em !important;
+              color: #ffffff !important;
+            }
+          `,
+        }}
+      />
 
       <nav className="floating-sub-nav" aria-label="サイトナビゲーション">
         <Link href="/sustainable" className="brand-tag">
-          HOTEL <span>x</span> SDGs 2030
+          HOTEL <span>×</span> SDGs 2030
         </Link>
         <Link href="/sustainable" className="nav-back-link">
           ← LPトップへ戻る
         </Link>
       </nav>
 
-      <Suspense fallback={<div className="portal-hero">Loading...</div>}>
+      <Suspense fallback={<div className="portal-hero-wrap">Loading...</div>}>
         <ArticlesContent />
       </Suspense>
 
       <footer className="archive-footer">
         <Link href="/sustainable" className="footer-brand">
-          HOTEL <span>x</span> SDGs 2030
+          HOTEL <span>×</span> SDGs 2030
         </Link>
-        
-        {/* 白文字で見やすく配置した4大リンク */}
-        <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px 24px", margin: "16px 0", fontSize: "13px" }}>
-          <a href="https://innbuddy-japan.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#ffffff", textDecoration: "none", opacity: 0.9 }}>InnBuddyとは</a>
-          <a href="https://innbuddy-japan.com/team/" target="_blank" rel="noopener noreferrer" style={{ color: "#ffffff", textDecoration: "none", opacity: 0.9 }}>運営組織</a>
-          <a href="https://innbuddy-japan.com/library/" target="_blank" rel="noopener noreferrer" style={{ color: "#ffffff", textDecoration: "none", opacity: 0.9 }}>メディア一覧</a>
-          <a href="https://innbuddy-japan.com/contact/" target="_blank" rel="noopener noreferrer" style={{ color: "#ffffff", textDecoration: "none", opacity: 0.9 }}>お問い合わせ</a>
+        <div className="footer-links-row">
+          <a
+            href="https://innbuddy-japan.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            InnBuddyとは
+          </a>
+          <a
+            href="https://innbuddy-japan.com/team/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            運営組織
+          </a>
+          <a
+            href="https://innbuddy-japan.com/library/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            メディア一覧
+          </a>
+          <a
+            href="https://innbuddy-japan.com/contact/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            お問い合わせ
+          </a>
         </div>
-
         <p>Knowledge for a more sustainable hospitality industry.</p>
-        <span className="footer-copyright">
-          RESEARCH · INSIGHT · ACTION
-        </span>
+        <span className="footer-copyright">RESEARCH / INSIGHT / ACTION</span>
       </footer>
     </div>
   );
