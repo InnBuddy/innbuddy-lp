@@ -1,4 +1,3 @@
-/* app/analysis/analysis.css */
 @font-face {
   font-family: 'Instrument Serif';
   font-style: normal;
@@ -125,31 +124,62 @@
   background: var(--green);
   color: var(--paper);
   font-size: 12px;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
 }
 
 #innbuddy-scope #announce .wrap {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 16px;
-  min-height: 38px;
+  gap: 12px;
+  min-height: 40px;
+  padding-top: 7px;
+  padding-bottom: 7px;
   text-align: center;
+  position: relative;
 }
 
-#innbuddy-scope #announce a {
+#innbuddy-scope .ann-text {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 8px;
+  flex-wrap: wrap;
+  line-height: 1.45;
+}
+
+#innbuddy-scope .ann-badge {
+  background: var(--terra);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+#innbuddy-scope #announce a.ann-link {
   text-decoration: underline;
   text-underline-offset: 3px;
-  text-decoration-color: rgba(255, 255, 255, 0.5);
+  text-decoration-color: rgba(255, 255, 255, 0.65);
   white-space: nowrap;
   font-weight: 700;
+  color: #E8B98A;
+  flex-shrink: 0;
+}
+
+#innbuddy-scope #announce a.ann-link:hover {
+  color: #fff;
 }
 
 #innbuddy-scope #ann-close {
   opacity: 0.75;
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1;
-  padding: 4px;
+  padding: 4px 6px;
+  flex-shrink: 0;
 }
 
 /* Header */
@@ -315,6 +345,7 @@
   height: 40px;
   position: relative;
   z-index: 80;
+  flex-shrink: 0;
 }
 
 #innbuddy-scope #mbtn span {
@@ -365,7 +396,7 @@
 }
 
 #innbuddy-scope #mnav a {
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 700;
   letter-spacing: 0.06em;
   padding: 12px 0;
@@ -385,6 +416,10 @@
 
 #innbuddy-scope #mnav .mnav-cta {
   margin-top: 24px;
+}
+
+#innbuddy-scope #mnav .mnav-cta .btn {
+  width: 100%;
 }
 
 #innbuddy-scope #mnav .mnav-foot {
@@ -507,7 +542,7 @@
   }
 }
 
-/* NEWコンテンツ（ストーリー風丸バッジ+コンパクト四角カード） */
+/* NEWコンテンツ (ストーリー風丸バッジ+コンパクト四角カード) */
 #innbuddy-scope .new-contents-overlay {
   position: absolute;
   top: 0;
@@ -525,9 +560,13 @@
   margin: 0 auto;
   padding: 12px var(--gutter);
   overflow-x: auto;
+  scrollbar-width: none;
 }
 
-/* インスタストーリー風の丸型バッジ（NEW / コンテンツ） */
+#innbuddy-scope .new-contents-inner::-webkit-scrollbar {
+  display: none;
+}
+
 #innbuddy-scope .nc-story-badge {
   flex: 0 0 auto;
   width: 66px;
@@ -575,7 +614,6 @@
   align-items: center;
 }
 
-/* 半分サイズのコンパクトな四角カード */
 #innbuddy-scope .nc-card {
   flex: 0 0 auto;
   width: 176px;
@@ -723,7 +761,7 @@
   border-radius: 99px;
 }
 
-/* Standalone Guides Grid（3冊横並び対応） */
+/* Standalone Guides Grid */
 #innbuddy-scope .mrow {
   display: grid;
   gap: clamp(24px, 3.2vw, 44px);
@@ -913,9 +951,7 @@
   color: rgba(255, 255, 255, 0.65);
 }
 
-/* =========================================================
-   Bookshelf Common & Original Style（ESG本棚＝元のデザイン）
-   ========================================================= */
+/* Bookshelf Common & Original Style */
 #innbuddy-scope .coming-badge {
   display: inline-block;
   vertical-align: middle;
@@ -1007,8 +1043,7 @@
 }
 
 @keyframes bookSwing {
-  0%,
-  100% {
+  0%, 100% {
     transform: rotate(-2.4deg);
   }
   50% {
@@ -1016,7 +1051,6 @@
   }
 }
 
-/* 背表紙レイヤー（デフォルト＝元のデザイン） */
 #innbuddy-scope .book-spine-face {
   position: absolute;
   inset: 0;
@@ -1085,7 +1119,6 @@
   padding: 12px 0;
 }
 
-/* 縦書きで中黒「・」が左詰めにならないよう palt を解除して中央軸に揃える */
 #innbuddy-scope .b-title {
   font-family: var(--mincho);
   font-weight: 700;
@@ -1107,7 +1140,6 @@
   font-feature-settings: normal;
 }
 
-/* ESG本棚の「準備中」拡大&丸囲みバッジ */
 #innbuddy-scope .soon-circle {
   writing-mode: horizontal-tb;
   width: 50px;
@@ -1141,9 +1173,7 @@
   color: rgba(38, 34, 27, 0.65);
 }
 
-/* =========================================================
-   02専用: Glass Bookshelf & Neon Border on Hover
-   ========================================================= */
+/* 02専用: Glass Bookshelf & Neon Border on Hover */
 #innbuddy-scope .hanging-stage--glass {
   overflow: hidden;
   background:
@@ -1158,7 +1188,6 @@
   padding-bottom: 28px;
 }
 
-/* 上部のフロストガラス製レール */
 #innbuddy-scope .hanging-stage--glass .ceiling-rail {
   position: relative;
   z-index: 2;
@@ -1178,7 +1207,6 @@
     inset 0 -1px 2px rgba(110, 132, 128, 0.35);
 }
 
-/* 下部のフロストガラス棚板 */
 #innbuddy-scope .hanging-stage--glass .glass-shelf {
   position: relative;
   z-index: 2;
@@ -1202,14 +1230,12 @@
     inset 0 1.5px 1px rgba(255, 255, 255, 1);
 }
 
-/* ネオン発光が見切れないよう下パディングを確保 */
 #innbuddy-scope .hanging-stage--glass .hanging-viewport {
   position: relative;
   z-index: 1;
   padding: 0 var(--gutter) 28px;
 }
 
-/* ガラス・シルバー調の吊りワイヤー */
 #innbuddy-scope .hanging-stage--glass .cord {
   background: linear-gradient(
     to bottom,
@@ -1220,7 +1246,6 @@
   box-shadow: 1px 0 2px rgba(255, 255, 255, 0.6);
 }
 
-/* 通常時の本：透明感のあるフロストガラス */
 #innbuddy-scope .hanging-stage--glass .hanging-book {
   background-color: rgba(255, 255, 255, 0.34);
   background-image: linear-gradient(
@@ -1244,7 +1269,6 @@
     0 2px 6px rgba(20, 36, 32, 0.05);
 }
 
-/* 通常時の背表紙テキスト（ガラス上のダークインク） */
 #innbuddy-scope .hanging-stage--glass .spin-ring {
   border: 1px dashed rgba(26, 23, 18, 0.34);
   background: rgba(255, 255, 255, 0.28);
@@ -1263,12 +1287,10 @@
   color: rgba(26, 23, 18, 0.62);
 }
 
-/* ホバー中、選択されていない他のガラス本を少し淡くして主役を際立たせる */
 #innbuddy-scope .hanging-stage--glass .hanging-row:hover .hanging-unit:not(:hover):not(.is-open) .hanging-book {
   opacity: 0.58;
 }
 
-/* ホバー／タップ選択時：光沢を完全に無くし、ソリッドカラー＋ネオン外枠に切り替え */
 #innbuddy-scope .hanging-stage--glass .hanging-unit:hover .hanging-book,
 #innbuddy-scope .hanging-stage--glass .hanging-unit.is-open .hanging-book {
   width: 280px;
@@ -1289,7 +1311,6 @@
     0 20px 36px -14px rgba(15, 20, 18, 0.38);
 }
 
-/* 表面（表紙）レイヤー: エリア別本棚のホバー/選択時にフェードイン */
 #innbuddy-scope .book-front-face {
   position: absolute;
   inset: 0;
@@ -1375,7 +1396,7 @@
   background: var(--paper-2);
   border: 1px solid var(--line);
   border-radius: 16px;
-  padding: clamp(36px, 5vw, 64px);
+  padding: clamp(32px, 5vw, 64px);
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   gap: 36px;
@@ -1433,7 +1454,6 @@
   box-shadow: 0 14px 30px rgba(26, 23, 18, 0.06);
 }
 
-/* 3枠の透過背景画像 & 文字の太字・視認性強化 */
 #innbuddy-scope .eco-card.has-bg {
   position: relative;
   overflow: hidden;
@@ -1678,6 +1698,82 @@
   transform: none;
 }
 
+/* Modal Styles (Portal) */
+.dl-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.dl-modal-box {
+  background-color: #ffffff;
+  color: #111111;
+  max-width: 560px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 28px 24px;
+  border-radius: 8px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+  position: relative;
+  margin: auto;
+}
+
+.dl-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  font-size: 24px;
+  line-height: 1;
+  color: #666666;
+}
+
+.dl-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.dl-form-label {
+  font-size: 11px;
+  font-weight: bold;
+  color: #333333;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.dl-form-input {
+  width: 100%;
+  height: 38px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0 10px;
+  color: #111;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.dl-nation-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px 4px;
+  background-color: #f9f9f9;
+  padding: 10px;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
+
 /* Responsive */
 @media (max-width: 1080px) {
   #innbuddy-scope .gnav {
@@ -1707,8 +1803,98 @@
 }
 
 @media (max-width: 720px) {
+  /* 1. お知らせバーのスマホ最適化（「OTA運用代行サービス「初月キャンペーン実施中」」対応） */
+  #innbuddy-scope #announce .wrap {
+    padding-right: 36px;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  #innbuddy-scope .ann-text {
+    font-size: 11.5px;
+    justify-content: flex-start;
+    text-align: left;
+    gap: 4px 6px;
+  }
+
+  #innbuddy-scope #announce a.ann-link {
+    font-size: 11.5px;
+  }
+
+  #innbuddy-scope #ann-close {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  /* 2. ヘッダーの横幅はみ出し修正 */
+  #innbuddy-scope #header .wrap {
+    height: 60px;
+    gap: 8px;
+  }
+
+  #innbuddy-scope .brand {
+    font-size: 20px;
+  }
+
+  #innbuddy-scope .brand small {
+    display: none;
+  }
+
+  #innbuddy-scope .h-actions {
+    gap: 6px;
+  }
+
   #innbuddy-scope .h-actions .btn.ghost {
     display: none;
+  }
+
+  #innbuddy-scope .h-actions .btn {
+    padding: 8px 11px;
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+
+  /* 3. ヒーロー高さ・メインコピーの視認性・配置最適化 */
+  #innbuddy-scope #top {
+    min-height: 76svh;
+  }
+
+  #innbuddy-scope .focus-copy {
+    top: 56%;
+    bottom: auto;
+    left: var(--gutter);
+    right: var(--gutter);
+    transform: translateY(-50%);
+    text-align: center;
+    font-family: var(--mincho);
+    font-weight: 700;
+    font-size: clamp(18px, 5vw, 22px);
+    line-height: 1.9;
+    text-shadow:
+      0 2px 16px rgba(0, 0, 0, 0.85),
+      0 0 4px rgba(0, 0, 0, 0.65);
+  }
+
+  #innbuddy-scope .focus-copy.run .fl {
+    letter-spacing: 0.08em;
+  }
+
+  #innbuddy-scope .scroll-hint {
+    bottom: 14px;
+    height: 40px;
+  }
+
+  /* 4. グリッド・セクション調整 */
+  #innbuddy-scope .sec-eyebrow {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  #innbuddy-scope .sec-eyebrow .lb {
+    letter-spacing: 0.14em;
+    font-size: 10px;
   }
 
   #innbuddy-scope .r2-guides,
@@ -1724,16 +1910,48 @@
     grid-template-columns: 1fr;
   }
 
+  /* 5. 無料ダウンロード枠・ボタンのはみ出し修正 */
+  #innbuddy-scope .dl-banner {
+    padding: 28px 20px;
+    gap: 24px;
+  }
+
+  #innbuddy-scope .dl-banner-actions .btn,
+  #innbuddy-scope .contact-cta-btns .btn,
+  #innbuddy-scope .btn-lg {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+    padding: 13px 16px;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  #innbuddy-scope .contact-cta-box {
+    padding: 28px 20px;
+  }
+
   #innbuddy-scope footer .top {
     grid-template-columns: 1fr;
     gap: 34px;
   }
 
-  #innbuddy-scope .focus-copy {
-    top: auto;
-    bottom: 10vh;
-    transform: none;
-    font-size: 14px;
+  /* 6. モーダル内のフォームをスマホで1列化（iOSズーム防止16px） */
+  .dl-modal-box {
+    padding: 24px 18px;
+  }
+
+  .dl-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dl-form-input {
+    font-size: 16px;
+    height: 42px;
+  }
+
+  .dl-nation-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 

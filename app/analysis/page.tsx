@@ -132,11 +132,11 @@ const STANDALONE_GUIDES: StandaloneGuide[] = [
   },
 ];
 
-// 本棚1: 宿泊市場分析レポート（全7エリア・ガラス本棚＆ホバー時ネオン枠）
+// 本棚1：宿泊市場分析レポート（全7エリア・ガラス本棚＆ホバー時ネオン枠）
 const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
   {
     id: 'area-1',
-    title: '北海道東北エリア',
+    title: '北海道・東北エリア',
     sub: '第01編',
     summary:
       '北海道・東北6県の稼働率推移、季節変動、インバウンド比率と主要エリア別の単価動向を分析。',
@@ -186,7 +186,7 @@ const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
     summary:
       '新潟・長野・石川・富山・福井の国内リピーター動向、欧米豪インバウンドの伸びと高付加価値化のポイントを分析。',
     bgColor: '#E7DFC8',
-    neonColor: '#22C8FF',
+    neonColor: '#32C8FF',
     height: '312px',
     width: '74px',
     swingDelay: '-2.1s',
@@ -242,7 +242,7 @@ const PREFECTURE_AREA_BOOKS: HangingBookItem[] = [
   },
 ];
 
-// 本棚2: アジアESG×ブランディングレポート（元のデザイン・準備中・全7巻・背表紙専用）
+// 本棚2：アジアESG×ブランディングレポート（元のデザイン・準備中・全7巻・背表紙専用）
 const ASIA_ESG_BOOKS: HangingBookItem[] = [
   {
     id: 'esg-1',
@@ -302,7 +302,7 @@ const ASIA_ESG_BOOKS: HangingBookItem[] = [
   },
   {
     id: 'esg-6',
-    title: 'ESG 中国&韓国',
+    title: 'ESG 中国＆韓国',
     sub: '準備中',
     bgColor: '#A9852F',
     height: '338px',
@@ -396,8 +396,6 @@ function EcoCardBg({ name }: { name: 'inbound' | 'halal' | 'library' }) {
 }
 
 export default function AnalysisPage() {
-  // 本番環境では非公開（404）にし、ローカルの npm run dev だけ表示する（公開時はこの3行を削除）
-
   const [isMounted, setIsMounted] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [annOpen, setAnnOpen] = useState(true);
@@ -412,7 +410,6 @@ export default function AnalysisPage() {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [pendingTarget, setPendingTarget] = useState<DownloadTarget | null>(null);
-
   const [ratio, setRatio] = useState<string>('');
   const [selectedNationalities, setSelectedNationalities] = useState<string[]>([]);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
@@ -577,16 +574,20 @@ export default function AnalysisPage() {
     <div id="innbuddy-scope">
       <div id="progress" ref={progRef} />
 
+      {/* お知らせバー：OTA運用初月キャンペーン（スマホ最適化済み） */}
       {annOpen && (
         <div id="announce">
           <div className="wrap">
-            <span>
-              2026.11 『OTAハンドブック（簡易版）』『宿の戦略設計ブック（簡易版）』『インバウンド年間繁忙期カレンダー』『宿泊市場分析レポート（全7エリア）』を公開中
-            </span>
-            <a href="#free-download-cta">資料無料ダウンロード</a>
+            <p className="ann-text">
+              <span className="ann-badge">キャンペーン</span>
+              <span>OTA運用代行サービス「初月キャンペーン実施中」</span>
+            </p>
+            <a href="https://innbuddy-japan.com/ota/" className="ann-link">
+              詳細確認 →
+            </a>
             <button
               id="ann-close"
-              aria-label="close"
+              aria-label="お知らせを閉じる"
               type="button"
               onClick={() => setAnnOpen(false)}
             >
@@ -640,7 +641,7 @@ export default function AnalysisPage() {
               id="mbtn"
               type="button"
               className={menuOpen ? 'active' : ''}
-              aria-label="menu"
+              aria-label="メニューを開く"
               aria-expanded={menuOpen}
               onClick={() => setMenuOpen(!menuOpen)}
             >
@@ -692,7 +693,7 @@ export default function AnalysisPage() {
       </nav>
 
       <main>
-        {/* Hero & NEWコンテンツ（ストーリー風丸バッジ+コンパクト四角カード） */}
+        {/* Hero & NEWコンテンツ */}
         <section id="top" aria-label="InnBuddy">
           <video
             className="hero-video"
@@ -741,7 +742,7 @@ export default function AnalysisPage() {
           </div>
         </section>
 
-        {/* 01: 単品PDF（3冊のガイドブック+ダウンロードCTAボタン） */}
+        {/* 01: 単品PDF（3冊のガイドブック＋ダウンロードCTAボタン） */}
         <section className="block" id="reports">
           <div className="wrap">
             <div className="sec-head rv">
@@ -818,7 +819,7 @@ export default function AnalysisPage() {
           </div>
         </section>
 
-        {/* 02: ガラス本棚 - 宿泊市場分析レポート（全7エリア・ホバーでカラー＆ネオン枠点灯） */}
+        {/* 02: ガラス本棚 - 宿泊市場分析レポート（全7エリア） */}
         <section className="block" id="area-series">
           <div className="wrap">
             <div className="sec-head rv">
@@ -875,10 +876,10 @@ export default function AnalysisPage() {
                           </span>
                         </div>
 
-                        {/* ホバー/選択時の表面（光沢なしカラー＋ネオン枠＋概要＋ダウンロードボタン） */}
+                        {/* ホバー/選択時の表面 */}
                         <div className="book-front-face" onClick={(e) => e.stopPropagation()}>
                           <div className="bf-top">
-                            <span className="bf-sub">{book.sub} ・ 全国宿泊施設データ</span>
+                            <span className="bf-sub">{book.sub} 全国宿泊施設データ</span>
                             <span className="bf-mini-ring" aria-hidden="true">
                               ✦
                             </span>
@@ -915,7 +916,7 @@ export default function AnalysisPage() {
           </div>
         </section>
 
-        {/* 03: 本棚2 - アジアESG×ブランディングレポート（元のデザイン・準備中・全7巻・背表紙専用） */}
+        {/* 03: 本棚2 - アジアESG×ブランディングレポート */}
         <section className="block" id="esg-series" style={{ paddingTop: 0 }}>
           <div className="wrap">
             <div className="sec-head rv">
@@ -1029,10 +1030,7 @@ export default function AnalysisPage() {
             </div>
 
             <div className="eco-grid">
-              <a
-                className="eco-card has-bg rv"
-                href="https://innbuddy-japan.com/inbound/"
-              >
+              <a className="eco-card has-bg rv" href="https://innbuddy-japan.com/inbound/">
                 <EcoCardBg name="inbound" />
                 <span className="eco-tag">特設ページ</span>
                 <h3>インバウンド集客・受入対策</h3>
@@ -1103,6 +1101,7 @@ export default function AnalysisPage() {
                 宿泊・観光産業のための B2B マーケット分析レポートメディア。一次データをもとに意思決定に使える情報を編集・発信しています。
               </p>
             </div>
+
             <div>
               <h4>分析・資料</h4>
               <ul>
@@ -1120,6 +1119,7 @@ export default function AnalysisPage() {
                 </li>
               </ul>
             </div>
+
             <div>
               <h4>特設・メディア</h4>
               <ul>
@@ -1149,6 +1149,7 @@ export default function AnalysisPage() {
                 </li>
               </ul>
             </div>
+
             <div>
               <h4>サポート</h4>
               <ul>
@@ -1161,6 +1162,7 @@ export default function AnalysisPage() {
               </ul>
             </div>
           </div>
+
           <div className="bottom">
             <span>© 2026 InnBuddy Inc. All rights reserved.</span>
             <span>Market Intelligence</span>
@@ -1168,59 +1170,21 @@ export default function AnalysisPage() {
         </div>
       </footer>
 
-      {/* 既存GAS連携 ダウンロードポップアップ（createPortal でbody直下に描画） */}
+      {/* 既存GAS連携 ダウンロードポップアップ */}
       {isMounted &&
         showForm &&
         createPortal(
           <div
-            style={{
-              position: 'fixed',
-              top: 0,
-              left: 0,
-              right: 0,
-              bottom: 0,
-              zIndex: 999999,
-              backgroundColor: 'rgba(0, 0, 0, 0.8)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              padding: '16px',
-              overflowY: 'auto',
-            }}
+            className="dl-modal-overlay"
             onClick={(e) => {
               if (e.target === e.currentTarget) setShowForm(false);
             }}
           >
-            <div
-              style={{
-                backgroundColor: '#ffffff',
-                color: '#111111',
-                maxWidth: '560px',
-                width: '100%',
-                maxHeight: '90vh',
-                overflowY: 'auto',
-                padding: '28px 24px',
-                borderRadius: '4px',
-                boxShadow: '0 20px 25px -5px rgba(0, 0, 0, 0.5)',
-                position: 'relative',
-                margin: 'auto',
-              }}
-            >
+            <div className="dl-modal-box">
               <button
                 type="button"
+                className="dl-modal-close"
                 onClick={() => setShowForm(false)}
-                style={{
-                  position: 'absolute',
-                  top: '12px',
-                  right: '14px',
-                  background: 'none',
-                  border: 'none',
-                  cursor: 'pointer',
-                  padding: '4px',
-                  fontSize: '24px',
-                  lineHeight: 1,
-                  color: '#666666',
-                }}
                 aria-label="閉じる"
               >
                 ×
@@ -1233,8 +1197,8 @@ export default function AnalysisPage() {
                       display: 'inline-flex',
                       alignItems: 'center',
                       justifyContent: 'center',
-                      width: '48px',
-                      height: '48px',
+                      width: 48,
+                      height: 48,
                       borderRadius: '50%',
                       backgroundColor: '#ed6a2b',
                       color: '#ffffff',
@@ -1267,7 +1231,6 @@ export default function AnalysisPage() {
                     <br />
                     ページ上の各ボタンからも登録なしでそのままダウンロード可能です。
                   </p>
-
                   <div
                     style={{
                       display: 'flex',
@@ -1319,7 +1282,6 @@ export default function AnalysisPage() {
                       </a>
                     ))}
                   </div>
-
                   <button
                     type="button"
                     onClick={() => setShowForm(false)}
@@ -1373,88 +1335,34 @@ export default function AnalysisPage() {
                     onSubmit={handleSubmit}
                     style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}
                   >
-                    <div
-                      style={{
-                        display: 'grid',
-                        gridTemplateColumns: '1fr 1fr',
-                        gap: '12px',
-                      }}
-                    >
+                    <div className="dl-form-grid">
                       <div>
-                        <label
-                          style={{
-                            fontSize: '11px',
-                            fontWeight: 'bold',
-                            color: '#333333',
-                            display: 'block',
-                            marginBottom: '4px',
-                          }}
-                        >
+                        <label className="dl-form-label">
                           施設名 <span style={{ color: 'red' }}>*</span>
                         </label>
                         <input
                           name="facilityName"
                           required
                           placeholder="例: ホテル インバディ"
-                          style={{
-                            width: '100%',
-                            height: '38px',
-                            fontSize: '12px',
-                            border: '1px solid #ccc',
-                            padding: '0 8px',
-                            color: '#111',
-                            backgroundColor: '#fff',
-                            boxSizing: 'border-box',
-                          }}
+                          className="dl-form-input"
                         />
                       </div>
                       <div>
-                        <label
-                          style={{
-                            fontSize: '11px',
-                            fontWeight: 'bold',
-                            color: '#333333',
-                            display: 'block',
-                            marginBottom: '4px',
-                          }}
-                        >
+                        <label className="dl-form-label">
                           ご担当者名 <span style={{ color: 'red' }}>*</span>
                         </label>
                         <input
                           name="representativeName"
                           required
                           placeholder="例: 旅行 太郎"
-                          style={{
-                            width: '100%',
-                            height: '38px',
-                            fontSize: '12px',
-                            border: '1px solid #ccc',
-                            padding: '0 8px',
-                            color: '#111',
-                            backgroundColor: '#fff',
-                            boxSizing: 'border-box',
-                          }}
+                          className="dl-form-input"
                         />
                       </div>
                     </div>
 
-                    <div
-                      style={{
-                        display: 'grid',
-                        gridTemplateColumns: '1fr 1fr',
-                        gap: '12px',
-                      }}
-                    >
+                    <div className="dl-form-grid">
                       <div>
-                        <label
-                          style={{
-                            fontSize: '11px',
-                            fontWeight: 'bold',
-                            color: '#333333',
-                            display: 'block',
-                            marginBottom: '4px',
-                          }}
-                        >
+                        <label className="dl-form-label">
                           メールアドレス <span style={{ color: 'red' }}>*</span>
                         </label>
                         <input
@@ -1462,28 +1370,11 @@ export default function AnalysisPage() {
                           type="email"
                           required
                           placeholder="example@innbuddy.com"
-                          style={{
-                            width: '100%',
-                            height: '38px',
-                            fontSize: '12px',
-                            border: '1px solid #ccc',
-                            padding: '0 8px',
-                            color: '#111',
-                            backgroundColor: '#fff',
-                            boxSizing: 'border-box',
-                          }}
+                          className="dl-form-input"
                         />
                       </div>
                       <div>
-                        <label
-                          style={{
-                            fontSize: '11px',
-                            fontWeight: 'bold',
-                            color: '#333333',
-                            display: 'block',
-                            marginBottom: '4px',
-                          }}
-                        >
+                        <label className="dl-form-label">
                           電話番号 <span style={{ color: 'red' }}>*</span>
                         </label>
                         <input
@@ -1491,65 +1382,25 @@ export default function AnalysisPage() {
                           type="tel"
                           required
                           placeholder="03-1234-5678"
-                          style={{
-                            width: '100%',
-                            height: '38px',
-                            fontSize: '12px',
-                            border: '1px solid #ccc',
-                            padding: '0 8px',
-                            color: '#111',
-                            backgroundColor: '#fff',
-                            boxSizing: 'border-box',
-                          }}
+                          className="dl-form-input"
                         />
                       </div>
                     </div>
 
-                    <div
-                      style={{
-                        display: 'grid',
-                        gridTemplateColumns: '1fr 1fr',
-                        gap: '12px',
-                      }}
-                    >
+                    <div className="dl-form-grid">
                       <div>
-                        <label
-                          style={{
-                            fontSize: '11px',
-                            fontWeight: 'bold',
-                            color: '#333333',
-                            display: 'block',
-                            marginBottom: '4px',
-                          }}
-                        >
+                        <label className="dl-form-label">
                           ご住所 <span style={{ color: 'red' }}>*</span>
                         </label>
                         <input
                           name="address"
                           required
-                          placeholder="例: 東京都渋谷区〇〇1-2-3"
-                          style={{
-                            width: '100%',
-                            height: '38px',
-                            fontSize: '12px',
-                            border: '1px solid #ccc',
-                            padding: '0 8px',
-                            color: '#111',
-                            backgroundColor: '#fff',
-                            boxSizing: 'border-box',
-                          }}
+                          placeholder="例: 東京都渋谷区○○1-2-3"
+                          className="dl-form-input"
                         />
                       </div>
                       <div>
-                        <label
-                          style={{
-                            fontSize: '11px',
-                            fontWeight: 'bold',
-                            color: '#333333',
-                            display: 'block',
-                            marginBottom: '4px',
-                          }}
-                        >
+                        <label className="dl-form-label">
                           外国人宿泊比率 <span style={{ color: 'red' }}>*</span>
                         </label>
                         <select
@@ -1557,17 +1408,8 @@ export default function AnalysisPage() {
                           value={ratio}
                           onChange={(e) => setRatio(e.target.value)}
                           required
-                          style={{
-                            width: '100%',
-                            height: '38px',
-                            fontSize: '12px',
-                            border: '1px solid #ccc',
-                            padding: '0 8px',
-                            color: '#111',
-                            backgroundColor: '#fff',
-                            boxSizing: 'border-box',
-                            cursor: 'pointer',
-                          }}
+                          className="dl-form-input"
+                          style={{ cursor: 'pointer' }}
                         >
                           <option value="" disabled>
                             選択してください
@@ -1582,27 +1424,10 @@ export default function AnalysisPage() {
                     </div>
 
                     <div>
-                      <label
-                        style={{
-                          fontSize: '11px',
-                          fontWeight: 'bold',
-                          color: '#333333',
-                          display: 'block',
-                          marginBottom: '6px',
-                        }}
-                      >
+                      <label className="dl-form-label" style={{ marginBottom: '6px' }}>
                         ここ1年で利用されたお客様の国籍（複数選択可）
                       </label>
-                      <div
-                        style={{
-                          display: 'grid',
-                          gridTemplateColumns: 'repeat(4, 1fr)',
-                          gap: '8px 4px',
-                          backgroundColor: '#f9f9f9',
-                          padding: '10px',
-                          border: '1px solid #eee',
-                        }}
-                      >
+                      <div className="dl-nation-grid">
                         {nationalitiesList.map((country) => (
                           <label
                             key={country}
@@ -1611,7 +1436,7 @@ export default function AnalysisPage() {
                               alignItems: 'center',
                               gap: '4px',
                               cursor: 'pointer',
-                              fontSize: '10px',
+                              fontSize: '11px',
                               color: '#333',
                             }}
                           >
@@ -1619,9 +1444,7 @@ export default function AnalysisPage() {
                               type="checkbox"
                               value={country}
                               checked={selectedNationalities.includes(country)}
-                              onChange={(e) =>
-                                handleNationalityChange(country, e.target.checked)
-                              }
+                              onChange={(e) => handleNationalityChange(country, e.target.checked)}
                               style={{
                                 accentColor: '#ed6a2b',
                                 width: '14px',
@@ -1642,7 +1465,7 @@ export default function AnalysisPage() {
                         style={{
                           width: '100%',
                           height: '44px',
-                          backgroundColor: isSubmitting ? '#999' : '#ed6a2b',
+                          backgroundColor: isSubmitting ? '#999999' : '#ed6a2b',
                           color: '#ffffff',
                           border: 'none',
                           fontSize: '12.5px',
@@ -1657,7 +1480,7 @@ export default function AnalysisPage() {
                       >
                         {isSubmitting
                           ? '送信中...'
-                          : `${pendingTarget?.title ?? '資料'} をダウンロード`}
+                          : `『${pendingTarget?.title ?? '資料'}』をダウンロード`}
                       </button>
                     </div>
 
@@ -1670,7 +1493,8 @@ export default function AnalysisPage() {
                         lineHeight: 1.5,
                       }}
                     >
-                      ※一度ご登録いただくと、本ページ内の全{ALL_DOWNLOADABLE_FILES.length}資料すべてをそのままダウンロードいただけます。
+                      ※一度ご登録いただくと、本ページ内の全{ALL_DOWNLOADABLE_FILES.length}
+                      資料すべてをそのままダウンロードいただけます。
                     </p>
                   </form>
                 </div>
