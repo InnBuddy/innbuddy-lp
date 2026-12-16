@@ -7,27 +7,45 @@ import { BODY_MARKUP } from "./body-markup";
 import Boot from "./boot";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://innbuddy-japan.com"),
   title: {
     absolute:
-      "「REAL vs TEXT BOOK」Japanese dialects will make your travels more exciting",
+      "SHIRANGAKE — Real vs Textbook Japanese Dialects & Local Slang for Travelers",
   },
   description:
-    "Discover authentic Japanese dialects beyond the textbook and make your travels in Japan even more exciting.",
+    "Discover authentic Japanese dialects and regional slang beyond the textbook. Learn real local phrases from Osaka, Kyoto, Fukuoka, Hokkaido, and across Japan to make your travels more exciting.",
+  keywords: [
+    "Japanese dialects",
+    "Japanese slang",
+    "Real vs textbook Japanese",
+    "Osaka dialect",
+    "Kyoto dialect",
+    "Japan travel phrases",
+    "SHIRANGAKE",
+  ],
+  alternates: {
+    canonical: "https://innbuddy-japan.com/shirangake/",
+  },
   openGraph: {
     type: "website",
+    locale: "en_US",
     url: "https://innbuddy-japan.com/shirangake/",
-    siteName: "SHIRANGAKE",
+    siteName: "SHIRANGAKE | InnBuddy",
     title:
-      "「REAL vs TEXT BOOK」Japanese dialects will make your travels more exciting",
+      "SHIRANGAKE — Real vs Textbook Japanese Dialects & Local Slang for Travelers",
     description:
       "Discover authentic Japanese dialects beyond the textbook and make your travels in Japan even more exciting.",
   },
   twitter: {
     card: "summary_large_image",
     title:
-      "「REAL vs TEXT BOOK」Japanese dialects will make your travels more exciting",
+      "SHIRANGAKE — Real vs Textbook Japanese Dialects & Local Slang for Travelers",
     description:
       "Discover authentic Japanese dialects beyond the textbook and make your travels in Japan even more exciting.",
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 
@@ -50,8 +68,27 @@ const i18n = {
 const embed = (v: unknown) => JSON.stringify(v).replace(/</g, "\\u003c");
 
 export default function Page() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "SHIRANGAKE — Real vs Textbook Japanese Dialects",
+    description:
+      "Discover authentic Japanese dialects and regional slang beyond the textbook to make your travels in Japan more exciting.",
+    url: "https://innbuddy-japan.com/shirangake/",
+    inLanguage: "en",
+    publisher: {
+      "@type": "Organization",
+      name: "InnBuddy",
+      url: "https://innbuddy-japan.com/",
+    },
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div
         suppressHydrationWarning
         dangerouslySetInnerHTML={{

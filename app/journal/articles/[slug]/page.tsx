@@ -5,7 +5,7 @@ import { getArticleBySlug, getArticles, getImage, formatDate } from "@/lib/journ
 import { Markdown } from "@/lib/journal/markdown";
 import "../../style.css";
 
-const getVal = (obj: any, lang: 'ja' | 'en' | 'zh') => {
+const getVal = (obj: any, lang: "ja" | "en" | "zh") => {
   if (!obj) return "";
   if (typeof obj === "string") return obj;
   return obj[lang] || obj.ja || "";
@@ -45,16 +45,31 @@ export async function generateMetadata({
   const { slug } = await params;
   const a = getArticleBySlug(slug);
   if (!a) return {};
-  const titleText = typeof a.title === "string" ? a.title : a.title?.ja || "";
-  const excerptText =
-    a.meta?.excerpt?.ja ||
-    (typeof a.excerpt === "string" ? a.excerpt : a.excerpt?.ja) ||
-    "";
+
+  const titleText = getVal(a.title, "ja");
+  const excerptText = getVal(a.meta?.excerpt || a.excerpt, "ja");
+  const imagePath = resolveJournalImage(a);
+  const canonicalUrl = `https://innbuddy-japan.com/journal/articles/${slug}/`;
+
   return {
-    title: `${titleText} | InnBuddy JOURNAL`,
+    // layout.tsx の template ("%s｜InnBuddy Journal") が適用されるため、ここは記事タイトルのみにする
+    title: titleText,
     description: excerptText,
     alternates: {
-      canonical: `/journal/articles/${slug}/`,
+      canonical: canonicalUrl,
+    },
+    openGraph: {
+      title: `${titleText}｜InnBuddy Journal`,
+      description: excerptText,
+      url: canonicalUrl,
+      siteName: "InnBuddy Journal",
+      locale: "ja_JP",
+      type: "article",
+      images: imagePath ? [`https://innbuddy-japan.com${imagePath}`] : [],
+    },
+    robots: {
+      index: true,
+      follow: true,
     },
   };
 }
@@ -67,7 +82,7 @@ export default async function ArticlePage({ params }: any) {
   const all = typeof getArticles === "function" ? getArticles() : [];
   const idx = all.findIndex((a: any) => a.slug === article.slug);
   const currentCat = article.meta?.cat || article.cat || article.category;
-  
+
   const related = all
     .filter(
       (a: any) =>
@@ -75,34 +90,100 @@ export default async function ArticlePage({ params }: any) {
         (a.meta?.cat === currentCat || a.cat === currentCat || a.category === currentCat)
     )
     .slice(0, 3);
-    
+
   const prev = idx > 0 ? all[idx - 1] : null;
   const next = idx >= 0 && idx < all.length - 1 ? all[idx + 1] : null;
-  
+
   const articleDate = article.meta?.date || article.date;
   const categoryName = article.meta?.cat ?? article.cat ?? article.category ?? "JOURNAL";
   const categoryEn = article.meta?.catEn ?? article.catEn ?? "JOURNAL";
 
+  const jaTitle = getVal(article.title, "ja");
+  const jaExcerpt = getVal(article.meta?.excerpt || article.excerpt, "ja");
+  const heroImageUrl = resolveJournalImage(article);
+  const canonicalUrl = `https://innbuddy-japan.com/journal/articles/${slug}/`;
+
+  // Google検索エンジン向けの構造化データ（Article + パンくずリスト）
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline: jaTitle,
+        description: jaExcerpt,
+        image: heroImageUrl ? [`https://innbuddy-japan.com${heroImageUrl}`] : [],
+        datePublished: articleDate || undefined,
+        inLanguage: "ja",
+        mainEntityOfPage: {
+          "@type": "WebPage",
+          "@id": canonicalUrl,
+        },
+        author: {
+          "@type": "Organization",
+          name: "InnBuddy",
+          url: "https://innbuddy-japan.com/",
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "InnBuddy Journal",
+          url: "https://innbuddy-japan.com/journal/",
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "InnBuddy",
+            item: "https://innbuddy-japan.com/",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "InnBuddy Journal",
+            item: "https://innbuddy-japan.com/journal/",
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: jaTitle,
+            item: canonicalUrl,
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <div id="articleView">
-      <script dangerouslySetInnerHTML={{ __html: `
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        dangerouslySetInnerHTML={{
+          __html: `
         (function() {
           try {
             var params = new URLSearchParams(window.location.search);
-            var lang = params.get('lang');
-            if (!lang) {
-              lang = localStorage.getItem('journal_lang') || 'ja';
-              var newUrl = new URL(window.location.href);
-              newUrl.searchParams.set('lang', lang);
-              window.history.replaceState({}, '', newUrl);
-            } else {
-              localStorage.setItem('journal_lang', lang);
-            }
+            var lang = params.get('lang') || localStorage.getItem('journal_lang') || 'ja';
+            localStorage.setItem('journal_lang', lang);
             document.documentElement.setAttribute('data-lang', lang);
+            // デフォルト言語(ja)の場合はURLに ?lang=ja を強制付与せずクリーンURLを維持する
+            if (params.get('lang') === 'ja') {
+              var cleanUrl = new URL(window.location.href);
+              cleanUrl.searchParams.delete('lang');
+              window.history.replaceState({}, '', cleanUrl);
+            }
           } catch(e) {}
         })();
-      `}} />
-      <style dangerouslySetInnerHTML={{ __html: `
+      `,
+        }}
+      />
+      <style
+        dangerouslySetInnerHTML={{
+          __html: `
         html:not([data-lang]) .en-only, html:not([data-lang]) .zh-only { display: none !important; }
         html[data-lang="ja"] .en-only, html[data-lang="ja"] .zh-only { display: none !important; }
         html[data-lang="en"] .ja-only, html[data-lang="en"] .zh-only { display: none !important; }
@@ -165,7 +246,9 @@ export default async function ArticlePage({ params }: any) {
           margin: 0 !important;
           line-height: 1.4 !important;
         }
-      `}} />
+      `,
+        }}
+      />
 
       <header className="article-headbar container">
         <Link className="logo serif" href="/journal/">
@@ -173,53 +256,71 @@ export default async function ArticlePage({ params }: any) {
         </Link>
         <div className="head-right">
           <Link className="back" href="/journal/">
-- JOURNAL
+            - JOURNAL
           </Link>
           <div className="lang">
-            <a href="?lang=ja"><button type="button" className="lang-ja" style={{ pointerEvents: 'none' }}>日本語</button></a>
-            <a href="?lang=en"><button type="button" className="lang-en" style={{ pointerEvents: 'none' }}>EN</button></a>
-            <a href="?lang=zh"><button type="button" className="lang-zh" style={{ pointerEvents: 'none' }}>中文</button></a>
+            <a href={`/journal/articles/${slug}/`}>
+              <button type="button" className="lang-ja" style={{ pointerEvents: "none" }}>
+                日本語
+              </button>
+            </a>
+            <a href="?lang=en" rel="nofollow">
+              <button type="button" className="lang-en" style={{ pointerEvents: "none" }}>
+                EN
+              </button>
+            </a>
+            <a href="?lang=zh" rel="nofollow">
+              <button type="button" className="lang-zh" style={{ pointerEvents: "none" }}>
+                中文
+              </button>
+            </a>
           </div>
         </div>
       </header>
-      
+
       <main className="container">
         <article className="article">
           <div className="kicker">
             <span className="chip">{categoryName}</span>
             <span className="ARTICLE">{String(Math.max(1, idx + 1)).padStart(3, "0")}</span>
           </div>
-          
+
           <h1>
-            <span className="ja-only">{getVal(article.title, 'ja')}</span>
-            <span className="en-only">{getVal(article.title, 'en')}</span>
-            <span className="zh-only">{getVal(article.title, 'zh')}</span>
+            <span className="ja-only">{jaTitle}</span>
+            <span className="en-only">{getVal(article.title, "en")}</span>
+            <span className="zh-only">{getVal(article.title, "zh")}</span>
           </h1>
-          
-          {getVal(article.meta?.excerpt || article.excerpt, 'ja') && (
+
+          {jaExcerpt && (
             <p className="excerpt">
-              <span className="ja-only">{getVal(article.meta?.excerpt || article.excerpt, 'ja')}</span>
-              <span className="en-only">{getVal(article.meta?.excerpt || article.excerpt, 'en')}</span>
-              <span className="zh-only">{getVal(article.meta?.excerpt || article.excerpt, 'zh')}</span>
+              <span className="ja-only">{jaExcerpt}</span>
+              <span className="en-only">{getVal(article.meta?.excerpt || article.excerpt, "en")}</span>
+              <span className="zh-only">{getVal(article.meta?.excerpt || article.excerpt, "zh")}</span>
             </p>
           )}
-          
+
           <div className="hero-img">
-            <img src={resolveJournalImage(article)} alt={getVal(article.title, 'ja')} />
+            <img src={heroImageUrl} alt={jaTitle} />
           </div>
-          
+
           <div className="meta-row">
             <span>{typeof formatDate === "function" && articleDate ? formatDate(articleDate) : articleDate}</span>
             <span>{categoryEn}</span>
-            <span>{Math.max(1, Math.ceil((getVal(article.body, 'ja').length || 700) / 700))}分で読めます</span>
+            <span>{Math.max(1, Math.ceil((getVal(article.body, "ja").length || 700) / 700))}分で読めます</span>
           </div>
-          
+
           <div className="body">
-            <div className="ja-only"><Markdown source={getVal(article.body, 'ja')} /></div>
-            <div className="en-only"><Markdown source={getVal(article.body, 'en')} /></div>
-            <div className="zh-only"><Markdown source={getVal(article.body, 'zh')} /></div>
+            <div className="ja-only">
+              <Markdown source={getVal(article.body, "ja")} />
+            </div>
+            <div className="en-only">
+              <Markdown source={getVal(article.body, "en")} />
+            </div>
+            <div className="zh-only">
+              <Markdown source={getVal(article.body, "zh")} />
+            </div>
           </div>
-          
+
           <div className="rel">
             <div className="rel-label">
               <span className="ja-only">RELATED 同じテーマの記事</span>
@@ -231,15 +332,15 @@ export default async function ArticlePage({ params }: any) {
                 const rDate = r.meta?.date || r.date;
                 return (
                   <Link href={`/journal/articles/${r.slug}/`} key={r.slug}>
-                    <img src={resolveJournalImage(r)} alt={getVal(r.title, 'ja')} />
+                    <img src={resolveJournalImage(r)} alt={getVal(r.title, "ja")} />
                     <div className="t">
                       <div className="d">
                         {typeof formatDate === "function" && rDate ? formatDate(rDate) : rDate}
                       </div>
                       <h4>
-                        <span className="ja-only">{getVal(r.title, 'ja')}</span>
-                        <span className="en-only">{getVal(r.title, 'en')}</span>
-                        <span className="zh-only">{getVal(r.title, 'zh')}</span>
+                        <span className="ja-only">{getVal(r.title, "ja")}</span>
+                        <span className="en-only">{getVal(r.title, "en")}</span>
+                        <span className="zh-only">{getVal(r.title, "zh")}</span>
                       </h4>
                     </div>
                   </Link>
@@ -247,30 +348,34 @@ export default async function ArticlePage({ params }: any) {
               })}
             </div>
           </div>
-          
+
           <div className="pager">
             {prev ? (
               <Link href={`/journal/articles/${prev.slug}/`}>
-- <span className="ja-only">{getVal(prev.title, 'ja')}</span>
-                  <span className="en-only">{getVal(prev.title, 'en')}</span>
-                  <span className="zh-only">{getVal(prev.title, 'zh')}</span>
+                - <span className="ja-only">{getVal(prev.title, "ja")}</span>
+                <span className="en-only">{getVal(prev.title, "en")}</span>
+                <span className="zh-only">{getVal(prev.title, "zh")}</span>
               </Link>
-            ) : <span />}
+            ) : (
+              <span />
+            )}
             {next ? (
               <Link href={`/journal/articles/${next.slug}/`}>
-                  <span className="ja-only">{getVal(next.title, 'ja')}</span>
-                  <span className="en-only">{getVal(next.title, 'en')}</span>
-                  <span className="zh-only">{getVal(next.title, 'zh')}</span> -
+                <span className="ja-only">{getVal(next.title, "ja")}</span>
+                <span className="en-only">{getVal(next.title, "en")}</span>
+                <span className="zh-only">{getVal(next.title, "zh")}</span> -
               </Link>
-            ) : <span />}
+            ) : (
+              <span />
+            )}
           </div>
         </article>
       </main>
-      
+
       <footer>
         <div className="f1">InnBuddy</div>
         <div className="f2">WEB × OPERATION × BRANDING - ホテル運営の知恵を、もっと身近に。</div>
-        
+
         <div className="f-nav">
           <a href="https://innbuddy-japan.com/" target="_blank" rel="noopener noreferrer" className="journal-clean-link">
             <span className="ja-only">InnBuddyとは</span>
