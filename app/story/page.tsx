@@ -1,4 +1,4 @@
-import WaTalkFull from '@/components/wa-talk/WaTalkFull';
+import WaTalkFull from './WaTalkFull';
 import { LOCAL_STORIES } from '@/data/localStories';
 import './story.css';
 

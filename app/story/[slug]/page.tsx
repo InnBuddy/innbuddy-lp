@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { LOCAL_STORIES } from '@/data/localStories';
 import '../story.css';
 
+const SITE_URL = 'https://innbuddy-japan.com';
+
 export const dynamic = 'force-static';
 
 export async function generateStaticParams() {
@@ -28,19 +30,58 @@ export async function generateMetadata({
     .replace(/<[^>]*>/g, '')
     .replace(/\s+/g, ' ')
     .trim();
+
   const description =
     rawText.length > 120 ? `${rawText.slice(0, 120)}...` : rawText;
 
+  const title = `${article.title} | WAAI STORY - InnBuddy`;
+  const url = `${SITE_URL}/story/${slug}/`;
+  const ogImage = article.coverImage?.url
+    ? article.coverImage.url.startsWith('http')
+      ? article.coverImage.url
+      : `${SITE_URL}${article.coverImage.url}`
+    : `${SITE_URL}/og-default.jpg`;
+
   return {
-    title: `${article.title} | WAAI STORY - InnBuddy`,
+    title,
     description,
     alternates: {
-      canonical: `/story/${slug}/`,
+      canonical: url,
+      languages: {
+        ja: url,
+        'x-default': url,
+      },
+    },
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: 'InnBuddy',
+      type: 'article',
+      publishedTime: article.publishedAt,
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: article.title,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [ogImage],
     },
   };
 }
 
-export default async function StoryDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function StoryDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
   const { slug } = await params;
   const article = LOCAL_STORIES.find((item) => item.id === slug);
   if (!article) notFound();
@@ -62,10 +103,14 @@ export default async function StoryDetailPage({ params }: { params: Promise<{ sl
           <div className="flex items-center justify-center gap-3 mb-4">
             {article.category && (
               <span className="inline-block text-xs font-medium tracking-wider text-[#b85a3a] bg-[#b85a3a]/10 border border-[#b85a3a]/25 px-3 py-1 rounded-full">
-                {typeof article.category === 'object' ? article.category.name : article.category}
+                {typeof article.category === 'object'
+                  ? article.category.name
+                  : article.category}
               </span>
             )}
-            <time className="text-xs tracking-wider text-[#777777]">{article.publishedAt}</time>
+            <time className="text-xs tracking-wider text-[#777777]">
+              {article.publishedAt}
+            </time>
           </div>
 
           <h1 className="font-serif font-medium text-2xl sm:text-3xl md:text-4xl leading-[1.45] text-[#1a1a1a] tracking-tight">

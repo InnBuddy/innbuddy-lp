@@ -213,7 +213,7 @@ export default function AiPage() {
           <span>AIと宿</span>
         </Link>
         <nav className="nav-links">
-          <Link href="/articles">記事一覧</Link>
+          <Link href="/ai/articles">記事一覧</Link>
           <button 
             onClick={() => setIsDownloadOpen(true)} 
             style={{ background: 'none', border: 'none', color: 'inherit', font: 'inherit', cursor: 'pointer', padding: 0 }}
@@ -276,7 +276,7 @@ export default function AiPage() {
 
         <div className="worry-grid" style={{ marginTop: '32px' }}>
           {(cases || []).slice(0, 6).map((c: any) => (
-            <Link href={`/articles/${c.first?.art || c.slug}`} key={c.slug} className="worry-card">
+            <Link href={`/ai/articles/${c.first?.art || c.slug}`} key={c.slug} className="worry-card">
               <div>
                 <span>{c.group}</span>
                 <strong style={{ display: 'block', marginTop: '8px', fontSize: '16px', color: 'var(--wood)' }}>{c.title}</strong>
@@ -324,7 +324,7 @@ export default function AiPage() {
           </div>
 
           {/* 【レイヤー 10】：最前面に表示されるボタン */}
-          <Link href="/articles" className="lime-pulse-btn" style={{ flexDirection: 'column', padding: '10px 32px', position: 'relative', zIndex: 10 }}>
+          <Link href="/ai/articles" className="lime-pulse-btn" style={{ flexDirection: 'column', padding: '10px 32px', position: 'relative', zIndex: 10 }}>
             <span style={{ fontSize: '15px', fontWeight: '700', display: 'block', lineHeight: '1.3' }}>便利ノート一覧を読む</span>
             <span style={{ fontSize: '12px', fontWeight: 'normal', display: 'block', marginTop: '2px', opacity: 0.9 }}>（全60記事）</span>
           </Link>
@@ -341,7 +341,7 @@ export default function AiPage() {
 
           <div className="notes-grid">
             {featuredArticles.map((note: any) => (
-              <Link href={`/articles/${note.slug}`} key={note.slug} className="note-card">
+              <Link href={`/ai/articles/${note.slug}`} key={note.slug} className="note-card">
                 <div className="note-top">
                   <span>NOTE No.{String(note.no || 1).padStart(2, '0')}</span>
                   <BookOpen size={16} />
@@ -479,7 +479,7 @@ export default function AiPage() {
               <span className="level-no">LEVEL 01</span>
               <h3>AIを知る・触れる</h3>
               <p>「AIって何？」から“まず使ってみよう”まで。ChatGPT・Gemini・Claudeの始め方、はじめの質問、失敗しないコツまで約束します。</p>
-              <Link href="/articles/ai-tte-nani" className="text-link">AIを知る・触れるをはじめから <ArrowRight size={14} /></Link>
+              <Link href="/ai/articles/ai-tte-nani" className="text-link">AIを知る・触れるをはじめから <ArrowRight size={14} /></Link>
             </div>
           </div>
 
@@ -495,7 +495,7 @@ export default function AiPage() {
               <span className="level-no">LEVEL 02</span>
               <h3>AIを宿の仕事で使う</h3>
               <p>「これ、AIに手伝ってもらえるかも」を増やす。接客・OTA・口コミ・求人・会議など、宿の実務に特化した活用法をひとつずつ解説します。</p>
-              <Link href="/articles/chatgpt-hajimekata" className="text-link">AIを宿の仕事で使うをはじめから <ArrowRight size={14} /></Link>
+              <Link href="/ai/articles/chatgpt-hajimekata" className="text-link">AIを宿の仕事で使うをはじめから <ArrowRight size={14} /></Link>
             </div>
           </div>
 
@@ -511,7 +511,7 @@ export default function AiPage() {
               <span className="level-no">LEVEL 03</span>
               <h3>AIを日常的に使う</h3>
               <p>「とりあえずAIに聞いてみよう」が習慣になる。高度な指示ではなく、AIを職場の相棒として使うための整理術・思考法を身につけます。</p>
-              <Link href="/articles/ai-hajimete-shitsumon" className="text-link">AIを日常的に使うをはじめから <ArrowRight size={14} /></Link>
+              <Link href="/ai/articles/ai-hajimete-shitsumon" className="text-link">AIを日常的に使うをはじめから <ArrowRight size={14} /></Link>
             </div>
           </div>
         </div>
