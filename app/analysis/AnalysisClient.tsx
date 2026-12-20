@@ -33,6 +33,8 @@ interface DownloadTarget {
 }
 
 const STORAGE_KEY = 'innbuddy_analysis_registered_v1';
+const GAS_URL =
+  'https://script.google.com/macros/s/AKfycbyCAJFO27j_De7jI5oMGYjwSZZtpAAQHwUJOw8A7k8AWH-wpS2W90pIRoQuRXHXdpXs/exec';
 
 const NEW_CONTENTS: NewContentCategory[] = [
   {
@@ -414,7 +416,7 @@ export default function AnalysisClient({ initialSlug }: { initialSlug?: string }
     }
   };
 
-  // 既存GAS (/api/download) へどの資料からの登録かも含めて送信
+  // Cloudflare Pages（静的サイト）対応：GASへ直接POST送信
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
@@ -423,6 +425,7 @@ export default function AnalysisClient({ initialSlug }: { initialSlug?: string }
     const formData = new FormData(form);
 
     const payload = {
+      diagnosticType: 'download',
       slug: pendingTarget?.slug ?? 'bulk',
       downloadType: pendingTarget?.title
         ? `analysis (${pendingTarget.title})`
@@ -437,15 +440,12 @@ export default function AnalysisClient({ initialSlug }: { initialSlug?: string }
     };
 
     try {
-      const res = await fetch('/api/download', {
+      await fetch(GAS_URL, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify(payload),
       });
-
-      if (!res.ok) {
-        throw new Error('送信に失敗しました');
-      }
 
       try {
         window.localStorage.setItem(STORAGE_KEY, 'true');
