@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[53950,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js","/_next/static/chunks/3w6j5d2cguhty.js"],"default"]
+3:I[97367,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+:HL["/_next/static/chunks/3ls9h5orfysj9.css","style"]
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"initialSlug":"area-hokkaido-tohoku"}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3ls9h5orfysj9.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3w6j5d2cguhty.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"N_zxLYWCDyvn0n7nh1xGz"}
+5:null
