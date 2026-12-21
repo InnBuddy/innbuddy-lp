@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://innbuddy-japan.com
+Sitemap: https://innbuddy-japan.com/sitemap.xml
+Sitemap: https://innbuddy-japan.com/ai-pro/sitemap.xml

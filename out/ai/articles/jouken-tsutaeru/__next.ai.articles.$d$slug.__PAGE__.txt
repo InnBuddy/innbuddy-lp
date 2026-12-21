@@ -2,5 +2,5 @@
 2:I[68102,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js","/_next/static/chunks/2k3edacv6f7qd.js","/_next/static/chunks/1jaevsow5cmjk.js"],"default"]
 3:I[97367,["/_next/static/chunks/0khjqys7m6684.js","/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"jouken-tsutaeru"}],[["$","script","script-0",{"src":"/_next/static/chunks/2k3edacv6f7qd.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1jaevsow5cmjk.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"N_zxLYWCDyvn0n7nh1xGz"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"jouken-tsutaeru"}],[["$","script","script-0",{"src":"/_next/static/chunks/2k3edacv6f7qd.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1jaevsow5cmjk.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"1BAJudSFiT688y8xxI1jl"}
 5:null
