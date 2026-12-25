@@ -1,141 +1,109 @@
-import React from "react";
-import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { otaArticles } from "../../articlesData";
-import ArticleDetailClient from "./ArticleDetailClient";
+import type { Metadata } from 'next'
+import { notFound } from 'next/navigation'
+import { otaArticles } from '../../articlesData'
+import ArticleDetailClient from './ArticleDetailClient'
 
 type Props = {
-  params: Promise<{ slug: string }>;
-};
-
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { slug } = await params;
-  const article = otaArticles.find((item) => item.slug === slug);
-
-  if (!article) {
-    return {
-      title: "記事が見つかりません｜InnBuddy OTA",
-      robots: { index: false, follow: false },
-    };
-  }
-
-  const pageTitle = `${article.title}｜InnBuddy OTA`;
-  const pageDescription = article.excerpt || article.lead || "";
-  const pageUrl = `https://innbuddy-japan.com/ota/articles/${article.slug}/`;
-  const imageUrl = article.image.startsWith("http")
-    ? article.image
-    : `https://innbuddy-japan.com${article.image}`;
-
-  return {
-    title: pageTitle,
-    description: pageDescription,
-    alternates: {
-      canonical: pageUrl,
-    },
-    openGraph: {
-      title: pageTitle,
-      description: pageDescription,
-      url: pageUrl,
-      siteName: "InnBuddy",
-      locale: "ja_JP",
-      type: "article",
-      images: [
-        {
-          url: imageUrl,
-          alt: article.title,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: pageTitle,
-      description: pageDescription,
-      images: [imageUrl],
-    },
-    robots: {
-      index: true,
-      follow: true,
-    },
-  };
+  params: Promise<{ slug: string }>
 }
 
 export function generateStaticParams() {
-  return otaArticles.map((article) => ({
-    slug: article.slug,
-  }));
+  return otaArticles.map((a) => ({ slug: a.slug }))
 }
 
-export default async function OtaArticleDetailPage({ params }: Props) {
-  const { slug } = await params;
-  const article = otaArticles.find((item) => item.slug === slug);
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params
+  const article = otaArticles.find((a) => a.slug === slug)
+  if (!article) return {}
 
-  if (!article) {
-    notFound();
+  const title = `${article.seoTitle ?? article.title} | InnBuddy`
+  const description = article.metaDescription ?? article.excerpt
+
+  return {
+    title,
+    description,
+    keywords: article.keywords,
+    alternates: {
+      canonical: `https://innbuddy-japan.com/ota/articles/${article.slug}`,
+    },
+    openGraph: {
+      title: article.seoTitle ?? article.title,
+      description,
+      type: 'article',
+      publishedTime: article.publishedAt.replace(/\./g, '-'),
+      modifiedTime: (article.updatedAt ?? article.publishedAt).replace(/\./g, '-'),
+      images: [
+        {
+          url: `https://innbuddy-japan.com${article.image}`,
+          alt: article.ogAlt ?? article.title,
+        },
+      ],
+    },
+  }
+}
+
+export default async function ArticlePage({ params }: Props) {
+  const { slug } = await params
+  const article = otaArticles.find((a) => a.slug === slug)
+  if (!article) notFound()
+
+  const articleJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: article.title,
+    description: article.metaDescription ?? article.excerpt,
+    datePublished: article.publishedAt.replace(/\./g, '-'),
+    dateModified: (article.updatedAt ?? article.publishedAt).replace(/\./g, '-'),
+    author: {
+      '@type': 'Organization',
+      name: article.author ?? 'InnBuddy',
+      url: 'https://innbuddy-japan.com',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'InnBuddy',
+      url: 'https://innbuddy-japan.com',
+    },
+    image: `https://innbuddy-japan.com${article.image}`,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': `https://innbuddy-japan.com/ota/articles/${article.slug}`,
+    },
   }
 
-  const pageUrl = `https://innbuddy-japan.com/ota/articles/${article.slug}/`;
-  const imageUrl = article.image.startsWith("http")
-    ? article.image
-    : `https://innbuddy-japan.com${article.image}`;
-
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        headline: article.title,
-        description: article.excerpt || article.lead || "",
-        image: [imageUrl],
-        datePublished: (article as any).date || (article as any).publishedAt || undefined,
-        inLanguage: "ja",
-        mainEntityOfPage: {
-          "@type": "WebPage",
-          "@id": pageUrl,
-        },
-        author: {
-          "@type": "Organization",
-          name: "InnBuddy",
-          url: "https://innbuddy-japan.com/",
-        },
-        publisher: {
-          "@type": "Organization",
-          name: "InnBuddy",
-          url: "https://innbuddy-japan.com/",
-        },
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "InnBuddy",
-            item: "https://innbuddy-japan.com/",
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "OTA集客",
-            item: "https://innbuddy-japan.com/ota/",
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: article.title,
-            item: pageUrl,
-          },
-        ],
-      },
-    ],
-  };
+  const faqBlocks = article.sections.flatMap((s) =>
+    (s.blocks ?? []).filter((b) => b.type === 'faq')
+  )
+  const faqItems = faqBlocks.flatMap((b) => (b.type === 'faq' ? b.items : []))
+  const faqJsonLd =
+    faqItems.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: faqItems.map((it) => ({
+            '@type': 'Question',
+            name: it.question,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: it.answer.map((seg) => seg.text).join('').trim(),
+            },
+          })),
+        }
+      : null
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
       <ArticleDetailClient />
     </>
-  );
+  )
 }

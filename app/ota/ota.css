@@ -1,6 +1,4 @@
-/* =========================================================
-   INNBUDDY OTA PAGE DEDICATED STYLES (CLEAN, UNIFIED & OPTIMIZED)
-========================================================= */
+/* INNBUDDY OTA PAGE DEDICATED STYLES (CLEAN, UNIFIED & OPTIMIZED) */
 :root {
   --ota-ink: #111d2b;
   --ota-smoky-blue: #183654;
@@ -16,9 +14,7 @@
   --ota-section-border: rgba(252, 175, 23, 0.25);
 }
 
-/* =========================================================
-   BASE & GLOBAL RESET
-========================================================= */
+/* BASE & GLOBAL RESET */
 .ota-page-root {
   background-color: var(--ota-dark-bg);
   color: var(--ota-ink);
@@ -60,16 +56,8 @@
   border-bottom: 1px solid var(--ota-section-border);
 }
 
-/* globals.css の干渉を打ち消してマーブル背景を生かす */
-.ota-page-root .hero::before,
-.ota-page-root .hero::after,
-.ota-page-root .section::before,
-.ota-page-root .section::after,
-.ota-page-root .dark::before,
-.ota-page-root .dark::after,
-.ota-page-root .light::before,
-.ota-page-root .light::after,
-.ota-page-root .wrap::before,
+/* globals.css 縺ｮ蟷ｲ貂峨ｒ謇薙■豸医＠縺ｦ繝槭�繝悶Ν閭梧勹繧堤函縺九☆ */
+.ota-page-root .hero::before, .ota-page-root .hero::after, .ota-page-root .section::before, .ota-page-root .section::after, .ota-page-root .dark::before, .ota-page-root .dark::after, .ota-page-root .light::before, .ota-page-root .light::after, .ota-page-root .wrap::before,
 .ota-page-root .wrap::after {
   display: none !important;
   content: none !important;
@@ -94,9 +82,7 @@
   background-color: rgba(250, 249, 246, 0.96) !important;
 }
 
-/* =========================================================
-   FLUID MARBLE BACKGROUND + GRID (軽量GPU描画)
-========================================================= */
+/* FLUID MARBLE BACKGROUND + GRID (霆ｽ驥秀PU謠冗判) */
 @keyframes fluidMarbleMixWave {
   0% { transform: translate3d(0, 0, 0) scale(1); }
   50% { transform: translate3d(-2%, 1.5%, 0) scale(1.04); }
@@ -114,11 +100,16 @@
   z-index: 0 !important;
   pointer-events: none !important;
   background:
-    radial-gradient(ellipse 65% 50% at 50% 45%, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.56) 45%, transparent 75%),
-    radial-gradient(ellipse 65% 65% at 14% 30%, rgba(35, 105, 160, 0.85) 0%, rgba(55, 125, 175, 0.45) 40%, transparent 68%),
-    radial-gradient(ellipse 65% 65% at 86% 25%, rgba(252, 175, 23, 0.82) 0%, rgba(240, 130, 25, 0.44) 40%, transparent 68%),
-    radial-gradient(ellipse 60% 60% at 82% 78%, rgba(25, 80, 125, 0.8) 0%, rgba(45, 110, 160, 0.4) 40%, transparent 68%),
-    radial-gradient(ellipse 60% 60% at 18% 80%, rgba(252, 175, 23, 0.78) 0%, rgba(235, 115, 30, 0.4) 40%, transparent 68%),
+    radial-gradient(ellipse 65% 50% at 50% 45%, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255,
+255, 0.56) 45%, transparent 75%),
+    radial-gradient(ellipse 65% 65% at 14% 30%, rgba(35, 105, 160, 0.85) 0%, rgba(55, 125,
+175, 0.45) 40%, transparent 68%),
+    radial-gradient(ellipse 65% 65% at 86% 25%, rgba(252, 175, 23, 0.82) 0%, rgba(240, 130,
+25, 0.44) 40%, transparent 68%),
+    radial-gradient(ellipse 60% 60% at 82% 78%, rgba(25, 80, 125, 0.8) 0%, rgba(45, 110, 160,
+0.4) 40%, transparent 68%),
+    radial-gradient(ellipse 60% 60% at 18% 80%, rgba(252, 175, 23, 0.78) 0%, rgba(235, 115, 30,
+0.4) 40%, transparent 68%),
     radial-gradient(ellipse 70% 50% at 50% 85%, rgba(155, 180, 205, 0.52) 0%, transparent 70%),
     linear-gradient(135deg, #d2e4f3 0%, #faecd7 35%, #cfe1f1 70%, #a2c7e4 100%) !important;
   background-size: cover !important;
@@ -139,9 +130,7 @@
   background-position: 0 0 !important;
 }
 
-/* =========================================================
-   COMMON HEADINGS, BUTTONS & BADGES
-========================================================= */
+/* COMMON HEADINGS, BUTTONS & BADGES */
 .section-kicker,
 .services-kicker {
   margin: 0 0 10px;
@@ -164,7 +153,6 @@
 .ota-page-root h2 span {
   color: var(--ota-orange) !important;
 }
-
 .intro {
   color: var(--ota-smoky-blue) !important;
   font-size: 15.5px;
@@ -213,9 +201,7 @@
   transform: translateY(-2px);
 }
 
-/* =========================================================
-   HEADER & SILVER GLOW ANIMATION
-========================================================= */
+/* HEADER & SILVER GLOW ANIMATION */
 @keyframes silverGlowPulse {
   0%, 100% {
     color: #cdd4dc;
@@ -311,9 +297,7 @@
   transform: translateY(-1px);
 }
 
-/* =========================================================
-   HERO
-========================================================= */
+/* HERO */
 .ota-page-root .hero {
   height: 100vh;
   min-height: 660px;
@@ -427,8 +411,7 @@
   line-height: 1.35;
   z-index: 4;
 }
-
-/* FV右側:信頼要素カード + 下部3パネル横並び */
+/* FV蜿ｳ蛛ｴ:菫｡鬆ｼ隕∫ｴ�繧ｫ繝ｼ繝� + 荳矩Κ3繝代ロ繝ｫ讓ｪ荳ｦ縺ｳ */
 .hero-right-stack {
   display: flex;
   flex-direction: column;
@@ -515,7 +498,6 @@
   box-shadow: 0 14px 32px rgba(17, 29, 43, 0.22);
   padding: 14px 10px;
 }
-
 .square-glass-panel-v2.panel-about {
   border: 1.5px solid rgba(24, 54, 84, 0.38) !important;
 }
@@ -613,7 +595,7 @@
   color: var(--ota-smoky-mid);
 }
 
-/* スマホ用FV信頼要素 */
+/* 繧ｹ繝槭�逕ｨFV菫｡鬆ｼ隕∫ｴ� */
 .hero-trust-mobile {
   width: 100%;
   margin: 4px 0 16px;
@@ -645,9 +627,7 @@
   color: var(--ota-orange-gold);
 }
 
-/* =========================================================
-   INBOUND / HALAL MODAL
-========================================================= */
+/* INBOUND / HALAL MODAL */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -735,7 +715,6 @@
   transition: background 0.25s ease;
   z-index: 1;
 }
-
 .inbound-square-item:hover {
   transform: translateY(-5px);
 }
@@ -772,9 +751,7 @@
   padding: 0 20px;
 }
 
-/* =========================================================
-   PRICE LIST DOWNLOAD MODAL
-========================================================= */
+/* PRICE LIST DOWNLOAD MODAL */
 .price-dl-modal {
   position: relative;
   width: 100%;
@@ -954,10 +931,7 @@
   cursor: pointer;
   padding: 8px;
 }
-
-/* =========================================================
-   PROBLEM
-========================================================= */
+/* PROBLEM */
 .section-editorial-header {
   display: grid;
   grid-template-columns: 1fr 400px;
@@ -1043,10 +1017,7 @@
   color: var(--ota-ink);
   line-height: 1.65;
 }
-
-/* =========================================================
-   SERVICES + SPOT CONSULT CARD
-========================================================= */
+/* SERVICES + SPOT CONSULT CARD */
 .services-heading-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1238,7 +1209,7 @@
   font-size: 12px;
 }
 
-/* 単発・スポット相談カード */
+/* 蜊倡匱繝ｻ繧ｹ繝昴ャ繝育嶌隲�き繝ｼ繝� */
 .spot-consult-card {
   margin-top: 32px;
   padding: 28px 32px;
@@ -1282,9 +1253,7 @@
   flex-shrink: 0;
 }
 
-/* =========================================================
-   OTA DISTRIBUTION + PRICE LIST BANNER
-========================================================= */
+/* OTA DISTRIBUTION + PRICE LIST BANNER */
 .ota-top-layout {
   display: grid;
   grid-template-columns: 1fr 400px;
@@ -1306,7 +1275,6 @@
   box-shadow: 0 18px 40px rgba(24, 54, 84, 0.18);
   border: 2px solid rgba(255, 255, 255, 0.88);
 }
-
 .ota-feature-photo img {
   width: 100%;
   height: 100%;
@@ -1384,7 +1352,7 @@
   border-radius: 4px;
 }
 
-/* 価格表ダウンロードバナー */
+/* 萓｡譬ｼ陦ｨ繝繧ｦ繝ｳ繝ｭ繝ｼ繝峨ヰ繝翫� */
 .pricelist-download-banner {
   margin-top: 36px;
   padding: 30px 34px;
@@ -1438,15 +1406,12 @@
   transition: background-color 0.2s ease, transform 0.2s ease;
   box-shadow: 0 10px 24px rgba(239, 108, 34, 0.35);
 }
-
 .pricelist-dl-trigger-btn:hover {
   background: #d95a14;
   transform: translateY(-2px);
 }
 
-/* =========================================================
-   FEATURES: InnBuddyの特徴 (3枚Bentoカード+背景画像3枚)
-========================================================= */
+/* FEATURES: InnBuddy縺ｮ迚ｹ蠕ｴ (3譫咤ento繧ｫ繝ｼ繝�+閭梧勹逕ｻ蜒�3譫�) */
 .features-bento-header {
   text-align: center;
   margin-bottom: 40px;
@@ -1482,7 +1447,6 @@
   height: 1px;
   background: linear-gradient(90deg, transparent, rgba(217, 119, 36, 0.55), transparent);
 }
-
 .features-bento-lead {
   margin: 0;
   font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
@@ -1569,7 +1533,6 @@
     rgba(11, 32, 56, 0.08) 100%
   );
 }
-
 .fbento-scrim-gold {
   background: linear-gradient(
     95deg,
@@ -1613,7 +1576,6 @@
   color: var(--ota-orange-gold);
   letter-spacing: -0.02em;
 }
-
 .fbento-num-white {
   color: #ffffff;
 }
@@ -1651,14 +1613,11 @@
   font-weight: 500;
 }
 
-/* =========================================================
-   COMPARISON: 他社との違い (背景半分画像+非対称3カラム)
-========================================================= */
+/* COMPARISON: 莉也､ｾ縺ｨ縺ｮ驕輔＞ (閭梧勹蜊雁�逕ｻ蜒�+髱槫ｯｾ遘ｰ3繧ｫ繝ｩ繝�) */
 .comparison-section {
   position: relative;
   overflow: hidden;
 }
-
 .comparison-half-bg {
   position: absolute;
   top: 0;
@@ -1713,7 +1672,7 @@
   padding: 22px 18px;
 }
 
-/* InnBuddyカード：オレンジ背景 × 黒文字 × ブルーハイライト */
+/* InnBuddy繧ｫ繝ｼ繝会ｼ壹が繝ｬ繝ｳ繧ｸ閭梧勹 ﾃ� 鮟呈枚蟄� ﾃ� 繝悶Ν繝ｼ繝上う繝ｩ繧､繝� */
 .comparison-card-innbuddy {
   background: linear-gradient(145deg, #ffbe3b 0%, #ffa21a 100%);
   border: 2px solid #183654;
@@ -1813,7 +1772,7 @@
   color: #ffffff;
 }
 
-/* リード文：ブルーの左線＋ブルー文字で強調 */
+/* 繝ｪ繝ｼ繝画枚�壹ヶ繝ｫ繝ｼ縺ｮ蟾ｦ邱夲ｼ九ヶ繝ｫ繝ｼ譁�ｭ励〒蠑ｷ隱ｿ */
 .comp-innbuddy-lead {
   margin: 0;
   padding: 11px 16px;
@@ -1833,12 +1792,11 @@
   line-height: 1.78;
   color: #111d2b;
 }
-
 .comp-innbuddy-body p:last-child {
   margin-bottom: 0;
 }
 
-/* ハイライト部分：濃いブルー */
+/* 繝上う繝ｩ繧､繝磯Κ蛻�ｼ壽ｿ�＞繝悶Ν繝ｼ */
 .comp-innbuddy-body strong {
   color: #0f4c81;
   font-weight: 900;
@@ -1847,9 +1805,7 @@
   border-radius: 3px;
 }
 
-/* =========================================================
-   COMPARISON直下: インバウンド対応サポート強み横長枠
-========================================================= */
+/* COMPARISON逶ｴ荳�: 繧､繝ｳ繝舌え繝ｳ繝牙ｯｾ蠢懊し繝昴�繝亥ｼｷ縺ｿ讓ｪ髟ｷ譫� */
 .inbound-strength-banner {
   margin-top: 28px;
   padding: 30px 36px;
@@ -1907,9 +1863,7 @@
   color: var(--ota-orange-gold);
 }
 
-/* =========================================================
-   SCALE PLANS: 施設規模別支援提案
-========================================================= */
+/* SCALE PLANS: 譁ｽ險ｭ隕乗ｨ｡蛻･謾ｯ謠ｴ謠先｡� */
 .scale-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1997,7 +1951,7 @@
 }
 
 .scale-points li::before {
-  content: '✓';
+  content: '笨�';
   position: absolute;
   left: 0;
   color: var(--ota-orange);
@@ -2053,10 +2007,7 @@
   font-size: 14px;
   box-shadow: 0 8px 20px rgba(252, 175, 23, 0.35);
 }
-
-/* =========================================================
-   CASE STUDIES: これまでの主な支援紹介 (6件カード)
-========================================================= */
+/* CASE STUDIES: 縺薙ｌ縺ｾ縺ｧ縺ｮ荳ｻ縺ｪ謾ｯ謠ｴ邏ｹ莉� (6莉ｶ繧ｫ繝ｼ繝�) */
 .cases-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -2140,7 +2091,6 @@
   color: var(--ota-smoky-blue);
   border: 1px solid rgba(24, 54, 84, 0.14);
 }
-
 .case-feature-title {
   margin: 0 0 14px;
   font-size: 16.5px;
@@ -2176,6 +2126,7 @@
   color: #4b5d6e;
   display: -webkit-box;
   -webkit-line-clamp: 3;
+  line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
   flex: 1;
@@ -2212,9 +2163,7 @@
   transform: translateX(4px);
 }
 
-/* =========================================================
-   CASE STUDY DETAIL MODAL (画面中央フィット・2カラムコンパクト表示)
-========================================================= */
+/* CASE STUDY DETAIL MODAL (逕ｻ髱｢荳ｭ螟ｮ繝輔ぅ繝�ヨ繝ｻ2繧ｫ繝ｩ繝�繧ｳ繝ｳ繝代け繝郁｡ｨ遉ｺ) */
 .cs-modal-backdrop {
   position: fixed !important;
   top: 0 !important;
@@ -2316,7 +2265,6 @@
   padding-bottom: 14px;
   border-bottom: 1px solid #edf1f6;
 }
-
 .cs-detail-grid {
   display: grid;
   grid-template-columns: 1fr 1.15fr;
@@ -2467,9 +2415,7 @@
   }
 }
 
-/* =========================================================
-   ARTICLES SECTION
-========================================================= */
+/* ARTICLES SECTION */
 .articles-heading-row {
   display: flex;
   align-items: flex-end;
@@ -2535,7 +2481,6 @@
   display: block;
   transition: transform 0.35s ease;
 }
-
 .article-card:hover .article-card-thumb img {
   transform: scale(1.04);
 }
@@ -2580,7 +2525,6 @@
 .article-card:hover .article-card-title {
   color: var(--ota-smoky-blue);
 }
-
 .article-card-excerpt {
   margin: 0 0 18px;
   font-size: 13.5px;
@@ -2622,9 +2566,7 @@
   color: #ffffff !important;
 }
 
-/* =========================================================
-   FRAMEWORK / APPROACH (ピンク×ライムグリーン背景)
-========================================================= */
+/* FRAMEWORK / APPROACH (繝斐Φ繧ｯﾃ励Λ繧､繝�繧ｰ繝ｪ繝ｼ繝ｳ閭梧勹) */
 .ota-page-root .framework-pink-lime {
   position: relative;
   overflow: hidden;
@@ -2640,11 +2582,16 @@
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 65% 50% at 50% 45%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.5) 45%, transparent 75%),
-    radial-gradient(ellipse 65% 65% at 15% 28%, rgba(244, 114, 182, 0.72) 0%, rgba(251, 146, 198, 0.38) 42%, transparent 70%),
-    radial-gradient(ellipse 65% 65% at 86% 24%, rgba(163, 230, 53, 0.72) 0%, rgba(190, 242, 100, 0.38) 42%, transparent 70%),
-    radial-gradient(ellipse 60% 60% at 82% 80%, rgba(236, 72, 153, 0.62) 0%, rgba(244, 114, 182, 0.32) 42%, transparent 70%),
-    radial-gradient(ellipse 60% 60% at 18% 82%, rgba(132, 204, 22, 0.65) 0%, rgba(163, 230, 53, 0.34) 42%, transparent 70%),
+    radial-gradient(ellipse 65% 50% at 50% 45%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255,
+255, 0.5) 45%, transparent 75%),
+    radial-gradient(ellipse 65% 65% at 15% 28%, rgba(244, 114, 182, 0.72) 0%, rgba(251, 146,
+198, 0.38) 42%, transparent 70%),
+    radial-gradient(ellipse 65% 65% at 86% 24%, rgba(163, 230, 53, 0.72) 0%, rgba(190, 242,
+100, 0.38) 42%, transparent 70%),
+    radial-gradient(ellipse 60% 60% at 82% 80%, rgba(236, 72, 153, 0.62) 0%, rgba(244, 114,
+182, 0.32) 42%, transparent 70%),
+    radial-gradient(ellipse 60% 60% at 18% 82%, rgba(132, 204, 22, 0.65) 0%, rgba(163, 230,
+53, 0.34) 42%, transparent 70%),
     linear-gradient(135deg, #fce7f3 0%, #f7fee7 38%, #fdf2f8 70%, #ecfccb 100%);
   background-size: cover;
 }
@@ -2749,7 +2696,6 @@
   max-width: 92%;
   white-space: pre-wrap;
 }
-
 .step-1, .step-2, .step-3, .step-4 {
   background: rgba(255, 255, 255, 0.94);
   color: var(--ota-ink);
@@ -2818,9 +2764,7 @@
   color: #ffffff;
 }
 
-/* =========================================================
-   WORKFLOW
-========================================================= */
+/* WORKFLOW */
 .ota-page-root .workflow {
   position: relative;
   overflow: hidden;
@@ -2880,7 +2824,6 @@
   stroke: var(--ota-smoky-blue);
   display: block;
 }
-
 .timeline-item b {
   color: var(--ota-orange) !important;
   font-size: 19px;
@@ -2901,9 +2844,7 @@
   line-height: 1.8;
 }
 
-/* =========================================================
-   PRICING (3分割背景 + LIMITED OFFER + キャンペーンボタン)
-========================================================= */
+/* PRICING (3蛻�牡閭梧勹 + LIMITED OFFER + 繧ｭ繝｣繝ｳ繝壹�繝ｳ繝懊ち繝ｳ) */
 .ota-page-root .pricing {
   position: relative;
   overflow: hidden;
@@ -2925,7 +2866,6 @@
   -webkit-mask-image: linear-gradient(to right, #000000 0%, #000000 72%, transparent 100%);
   mask-image: linear-gradient(to right, #000000 0%, #000000 72%, transparent 100%);
 }
-
 .pricing-bg-right {
   right: 0;
   -webkit-mask-image: linear-gradient(to left, #000000 0%, #000000 72%, transparent 100%);
@@ -3039,9 +2979,7 @@
   box-shadow: 0 16px 34px rgba(24, 54, 84, 0.32);
 }
 
-/* =========================================================
-   FAQ
-========================================================= */
+/* FAQ */
 .ota-page-root .faq details {
   border-bottom: 1px solid var(--ota-border-light) !important;
   padding: 24px 0;
@@ -3057,7 +2995,6 @@
   align-items: baseline;
   gap: 14px;
 }
-
 .faq summary::-webkit-details-marker {
   display: none;
 }
@@ -3080,9 +3017,7 @@
   margin-right: 8px;
 }
 
-/* =========================================================
-   CONTACT (無料チェック統合カード + 横長丸型特設ボタン)
-========================================================= */
+/* CONTACT (辟｡譁吶メ繧ｧ繝�け邨ｱ蜷医き繝ｼ繝� + 讓ｪ髟ｷ荳ｸ蝙狗音險ｭ繝懊ち繝ｳ) */
 .contact-grid-split {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -3220,7 +3155,7 @@
 }
 
 .huge-cta-v2-checklist li::before {
-  content: '✓';
+  content: '笨�';
   position: absolute;
   left: 0;
   color: var(--ota-orange-gold);
@@ -3249,7 +3184,7 @@
   color: var(--ota-ink);
 }
 
-/* インバウンド&ハラル 横長丸型(ピル型)ボタン */
+/* 繧､繝ｳ繝舌え繝ｳ繝�&繝上Λ繝ｫ 讓ｪ髟ｷ荳ｸ蝙�(繝斐Ν蝙�)繝懊ち繝ｳ */
 .contact-special-pills {
   margin-top: 40px;
   padding-top: 32px;
@@ -3334,9 +3269,7 @@
   color: var(--ota-ink);
 }
 
-/* =========================================================
-   FOOTER
-========================================================= */
+/* FOOTER */
 .ota-page-root .ota-footer-new {
   background-color: var(--ota-smoky-blue) !important;
   padding: 36px 0 28px !important;
@@ -3408,7 +3341,6 @@
   flex-wrap: wrap;
   gap: 24px !important;
 }
-
 .ota-page-root .ota-footer-links-group a {
   font-size: 13px !important;
   font-weight: 600 !important;
@@ -3425,9 +3357,7 @@
   letter-spacing: 0.05em !important;
 }
 
-/* =========================================================
-   ARTICLES SUB-PAGES (記事一覧・記事詳細ページ共通)
-========================================================= */
+/* ARTICLES SUB-PAGES (險倅ｺ倶ｸ隕ｧ繝ｻ險倅ｺ玖ｩｳ邏ｰ繝壹�繧ｸ蜈ｱ騾�) */
 .article-subpage-hero {
   position: relative;
   z-index: 2;
@@ -3452,7 +3382,6 @@
   color: var(--ota-smoky-blue);
   margin-bottom: 18px;
 }
-
 .breadcrumb-nav a:hover {
   color: var(--ota-orange);
 }
@@ -3577,9 +3506,7 @@
   background: var(--ota-smoky-blue);
 }
 
-/* =========================================================
-   InnBuddy OTA Articles Rich Components (.ib-*)
-========================================================= */
+/* InnBuddy OTA Articles Rich Components (.ib-*) */
 .ib-section-anchor {
   scroll-margin-top: 90px;
 }
@@ -3631,7 +3558,7 @@
   color: #ffffff;
 }
 
-/* 目次 */
+/* 逶ｮ谺｡ */
 .ib-toc-box {
   background: #f8fafc;
   border: 1px solid #e2e8f0;
@@ -3664,7 +3591,7 @@
   text-decoration: underline;
 }
 
-/* 見出し・リスト */
+/* 隕句�縺励�繝ｪ繧ｹ繝� */
 .ib-article-h3 {
   font-size: 18px;
   font-weight: 700;
@@ -3673,7 +3600,6 @@
   padding-bottom: 6px;
   border-bottom: 1px solid #e2e8f0;
 }
-
 .ib-article-list {
   margin: 16px 0 24px;
   padding-left: 22px;
@@ -3682,7 +3608,7 @@
   line-height: 1.8;
 }
 
-/* 判断基準・手順コールアウト */
+/* 蛻､譁ｭ蝓ｺ貅悶�謇矩��さ繝ｼ繝ｫ繧｢繧ｦ繝� */
 .ib-callout {
   padding: 18px 22px;
   border-radius: 8px;
@@ -3722,7 +3648,7 @@
   color: #1e293b;
 }
 
-/* テーブル */
+/* 繝��繝悶Ν */
 .ib-table-container {
   margin: 26px 0;
 }
@@ -3777,7 +3703,7 @@
   margin: 10px 0 0 !important;
 }
 
-/* 図解カード共通 */
+/* 蝗ｳ隗｣繧ｫ繝ｼ繝牙�騾� */
 .ib-diagram-card {
   background: #f8fafc;
   border: 1px solid #e2e8f0;
@@ -3794,7 +3720,7 @@
   margin-bottom: 16px;
 }
 
-/* ハブ図 */
+/* 繝上ヶ蝗ｳ */
 .ib-hub-center {
   width: fit-content;
   margin: 0 auto 16px;
@@ -3805,7 +3731,6 @@
   padding: 10px 24px;
   border-radius: 999px;
 }
-
 .ib-hub-spokes {
   display: flex;
   flex-wrap: wrap;
@@ -3823,7 +3748,7 @@
   font-weight: 600;
 }
 
-/* 2x2マトリクス */
+/* 2x2繝槭ヨ繝ｪ繧ｯ繧ｹ */
 .ib-matrix-axis {
   display: flex;
   justify-content: space-between;
@@ -3885,14 +3810,13 @@
 }
 .ib-tone-hold .ib-matrix-badge { color: #475569; }
 
-/* ピラミッド図 */
+/* 繝斐Λ繝溘ャ繝牙峙 */
 .ib-pyramid-wrap {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 6px;
 }
-
 .ib-pyramid-layer {
   padding: 10px 14px;
   border-radius: 6px;
@@ -3918,7 +3842,7 @@
 .ib-pyramid-lv-3 { background: #0284c7; }
 .ib-pyramid-lv-4 { background: #e0f2fe; color: #0c4a6e; border: 1px solid #7dd3fc; }
 
-/* フロー図 */
+/* 繝輔Ο繝ｼ蝗ｳ */
 .ib-flow-vertical {
   display: flex;
   flex-direction: column;
@@ -3973,14 +3897,13 @@
   font-size: 18px;
 }
 
-/* 収益比較100%積み上げグラフ */
+/* 蜿守寢豈碑ｼ�100%遨阪∩荳翫￡繧ｰ繝ｩ繝� */
 .ib-rev-bars {
   display: flex;
   justify-content: center;
   gap: 36px;
   margin: 12px 0;
 }
-
 .ib-rev-col {
   width: 150px;
   border: 1px solid #cbd5e1;
@@ -4024,8 +3947,7 @@
 .ib-seg-sys { background: #fbbf24; color: #78350f; font-size: 10px; }
 .ib-seg-profit { background: #10b981; }
 .ib-seg-profit-direct { background: #059669; }
-
-/* インタラクティブチェックリスト */
+/* 繧､繝ｳ繧ｿ繝ｩ繧ｯ繝�ぅ繝悶メ繧ｧ繝�け繝ｪ繧ｹ繝� */
 .ib-check-note {
   font-size: 13.5px !important;
   color: #64748b !important;
@@ -4077,7 +3999,7 @@
   color: #94a3b8;
 }
 
-/* アクションプラン */
+/* 繧｢繧ｯ繧ｷ繝ｧ繝ｳ繝励Λ繝ｳ */
 .ib-action-plan {
   background: #ecfdf5;
   border-left: 5px solid #10b981;
@@ -4115,7 +4037,7 @@
   white-space: nowrap;
 }
 
-/* 関連記事・前後記事・出典 */
+/* 髢｢騾｣險倅ｺ九�蜑榊ｾ瑚ｨ倅ｺ九�蜃ｺ蜈ｸ */
 .ib-related-box {
   background: #f8fafc;
   border: 1px solid #e2e8f0;
@@ -4156,7 +4078,6 @@
   gap: 14px;
   margin: 32px 0;
 }
-
 .ib-prev-next-card {
   display: flex;
   flex-direction: column;
@@ -4222,9 +4143,7 @@
   line-height: 1.6 !important;
 }
 
-/* =========================================================
-   REDUCED MOTION (アクセシビリティ＆低負荷対応)
-========================================================= */
+/* REDUCED MOTION (繧｢繧ｯ繧ｻ繧ｷ繝薙Μ繝�ぅ��ｽ手ｲ�闕ｷ蟇ｾ蠢�) */
 @media (prefers-reduced-motion: reduce) {
   .ota-page-root::before,
   .ota-page-root .site-header .logo,
@@ -4255,9 +4174,7 @@
   }
 }
 
-/* =========================================================
-   RESPONSIVE (統合)
-========================================================= */
+/* RESPONSIVE (邨ｱ蜷�) */
 @media (max-width: 1024px) {
   .problem-cards-grid,
   .articles-cards-grid,
@@ -4332,7 +4249,6 @@
   .features-bento-right-col {
     grid-template-rows: auto auto;
   }
-
   .fbento-card-01,
   .fbento-card-02,
   .fbento-card-03 {
@@ -4419,7 +4335,6 @@
   .ib-flow-horizontal {
     flex-direction: column;
   }
-
   .ib-pyramid-layer {
     width: 100% !important;
   }
@@ -4464,7 +4379,6 @@
     flex-direction: column;
     align-items: flex-start;
   }
-
   .timeline-item {
     grid-template-columns: 1fr;
     gap: 10px;
@@ -4489,5 +4403,457 @@
   .special-pill-btn {
     border-radius: 28px;
     padding: 18px 22px;
+  }
+}
+
+/* InnBuddy OTA Articles 窶� Inbound 2027 Extensions (.ib-x-*) 譌｢蟄倥� ota.css 縺ｮ譛ｫ蟆ｾ縺ｫ縺昴�縺ｾ縺ｾ霑ｽ險倥＠縺ｦ縺上□縺輔＞縲� 譌｢蟄倥� --ota-* 螟画焚縺ｮ縺ｿ繧貞盾辣ｧ縺励∵里蟄� .ib-* 繧ｯ繝ｩ繧ｹ縺ｨ遶ｶ蜷医＠縺ｾ縺帙ｓ縲� */
+
+/* 繧､繝ｳ繝ｩ繧､繝ｳ繝ｪ繝ｳ繧ｯ��.ota-page-root a 縺ｮ text-decoration:none 繧剃ｸ頑嶌縺搾ｼ� */
+.ota-page-root .article-detail-body a.ib-x-inline-link,
+.ota-page-root .ib-x-source a,
+.ota-page-root .ib-x-faq-answer a,
+.ota-page-root .ib-x-highlights a,
+.ota-page-root .ib-x-advice a,
+.ota-page-root .ib-x-note a {
+  color: #0369a1 !important;
+  text-decoration: underline !important;
+  text-decoration-color: rgba(3, 105, 161, 0.4) !important;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+
+.ota-page-root .article-detail-body a.ib-x-inline-link:hover,
+.ota-page-root .ib-x-source a:hover,
+.ota-page-root .ib-x-faq-answer a:hover,
+.ota-page-root .ib-x-highlights a:hover,
+.ota-page-root .ib-x-advice a:hover,
+.ota-page-root .ib-x-note a:hover {
+  color: var(--ota-orange) !important;
+  text-decoration-color: var(--ota-orange) !important;
+}
+
+/* 險倅ｺ句�繝ｪ繝ｼ繝会ｼ郁､�焚谿ｵ關ｽ蟇ｾ蠢懶ｼ� */
+.article-lead-box p {
+  margin: 0 0 12px;
+  font-size: 15.5px;
+  line-height: 1.9;
+  color: var(--ota-smoky-blue);
+}
+.article-lead-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* 隕∫せ繝ｻ邨占ｫ悶�繝�け繧ｹ��.article-lead-box 逶ｴ荳具ｼ� */
+.ib-x-highlights {
+  background: var(--ota-light-bg);
+  border: 1px solid var(--ota-border-light);
+  border-left: 4px solid var(--ota-smoky-blue);
+  border-radius: 0 10px 10px 0;
+  padding: 20px 24px;
+  margin: -16px 0 32px;
+}
+
+.ib-x-highlights-kicker {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: var(--ota-orange);
+  margin: 0 0 4px;
+}
+
+.ib-x-highlights-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ota-smoky-blue);
+  margin: 0 0 12px;
+}
+
+.ib-x-highlights-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.ib-x-highlights-list li {
+  position: relative;
+  padding-left: 22px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--ota-ink);
+  font-weight: 600;
+}
+
+.ib-x-highlights-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.42em;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--ota-orange);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.8 8.3l2.6 2.6 5.8-5.8'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 10px 10px;
+}
+
+/* 繝ｪ繝�メ譛ｬ譁�ユ繝ｼ繝悶Ν諡｡蠑ｵ�域里蟄� .ib-table 繧呈ｴｻ縺九＠縺滓焚蛟､蜿ｳ蟇�○繝ｻ蠅玲ｸ帙ヰ繝�ず繝ｻ繧ｫ繝ｬ繝ｳ繝繝ｼ蠑ｷ隱ｿ�� */
+.ib-table.ib-x-table th.is-num,
+.ib-table.ib-x-table td.is-num {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.ib-table.ib-x-table thead th {
+  background: var(--ota-smoky-blue);
+  color: #ffffff;
+  border-bottom: 2px solid var(--ota-orange-gold);
+}
+
+.ib-table.ib-x-table tbody tr:nth-child(even) td {
+  background: #fafbfc;
+}
+
+.ib-table.ib-x-table tbody tr.ib-x-row-summary td {
+  background: #eef3f7 !important;
+  font-weight: 800;
+  color: var(--ota-smoky-blue);
+  border-top: 2px solid #cbd5e1;
+}
+
+.ib-table.ib-x-table-heatmap td.ib-x-peak {
+  background: rgba(252, 175, 23, 0.24) !important;
+  color: #7c3f05 !important;
+  font-weight: 800;
+}
+
+.ib-x-delta {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 12.5px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.ib-x-delta.is-pos {
+  color: #065f46;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+}
+
+.ib-x-delta.is-neg {
+  color: #991b1b;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+/* 蜃ｺ蜈ｸ陦� */
+.ib-x-source {
+  font-size: 12.5px !important;
+  line-height: 1.7 !important;
+  color: #64748b !important;
+  margin: -14px 0 24px !important;
+  padding-left: 10px;
+  border-left: 2px solid #cbd5e1;
+}
+
+/* 繝励Λ繝ｳ蜷阪�萓九き繝ｼ繝� */
+.ib-x-plan {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  background: #fff9ef;
+  border: 1px solid rgba(217, 119, 36, 0.38);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 12px 0 24px;
+}
+
+.ib-x-plan-badge {
+  display: inline-flex;
+  align-items: center;
+  background: var(--ota-orange-soft);
+  border: 1px solid var(--ota-orange);
+  color: var(--ota-orange);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 2px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.ib-x-plan-text {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ota-smoky-blue);
+  line-height: 1.6;
+}
+
+/* InnBuddy繧｢繝峨ヰ繧､繧ｹ譫� */
+.ib-x-advice {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-left: 4px solid var(--ota-smoky-blue);
+  border-radius: 0 10px 10px 0;
+  padding: 16px 20px;
+  margin: 20px 0 24px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: #0f172a;
+}
+
+.ib-x-advice-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--ota-smoky-blue);
+  background: #dbeafe;
+  padding: 2px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+/* 豕ｨ諢乗嶌縺阪�隧ｦ邂玲ｳｨ險倥�繝�け繧ｹ */
+.ib-x-note {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin: 18px 0 24px;
+  font-size: 13px;
+  line-height: 1.75;
+  color: #475569;
+}
+
+/* CTA繝舌リ繝ｼ�郁ｳ�侭DL繝ｻ繧ｬ繧､繝峨ヶ繝�け繝ｻ繝上Λ繝ｫ繝ｻ辟｡譁咏嶌隲�ｼ� */
+.ib-x-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 24px;
+  border-radius: 12px;
+  margin: 26px 0 30px;
+}
+
+.ib-x-cta.is-primary {
+  background: linear-gradient(135deg, var(--ota-ink) 0%, var(--ota-smoky-blue) 100%);
+  border: 1.5px solid rgba(252, 175, 23, 0.55);
+  color: #ffffff;
+  box-shadow: 0 12px 28px rgba(17, 29, 43, 0.18);
+}
+
+.ib-x-cta.is-guidebook {
+  background: #f0f6fb;
+  border: 1.5px solid rgba(24, 54, 84, 0.25);
+  color: var(--ota-ink);
+}
+
+.ib-x-cta.is-halal {
+  background: #ecfdf5;
+  border: 1.5px solid #6ee7b7;
+  color: #064e3b;
+}
+
+.ib-x-cta.is-consult {
+  background: #fff9ef;
+  border: 1.5px solid rgba(217, 119, 36, 0.5);
+  color: var(--ota-ink);
+}
+
+.ib-x-cta-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.ib-x-cta-eyebrow {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  margin: 0 0 5px !important;
+  text-transform: uppercase;
+}
+
+.ib-x-cta.is-primary .ib-x-cta-eyebrow { color: var(--ota-orange-gold); }
+.ib-x-cta.is-guidebook .ib-x-cta-eyebrow { color: var(--ota-smoky-blue); }
+.ib-x-cta.is-halal .ib-x-cta-eyebrow { color: #047857; }
+.ib-x-cta.is-consult .ib-x-cta-eyebrow { color: var(--ota-orange); }
+
+.ib-x-cta-title {
+  font-size: 15.5px;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 0 !important;
+}
+
+.ib-x-cta.is-primary .ib-x-cta-title {
+  color: #ffffff;
+}
+
+.ib-x-cta-note {
+  font-size: 12px;
+  margin: 5px 0 0 !important;
+  opacity: 0.85;
+}
+
+.ota-page-root a.ib-x-cta-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-size: 13.5px;
+  font-weight: 800;
+  white-space: nowrap;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.ota-page-root a.ib-x-cta-btn:hover {
+  transform: translateY(-2px);
+}
+
+.ib-x-cta.is-primary a.ib-x-cta-btn {
+  background: var(--ota-orange);
+}
+.ib-x-cta.is-primary a.ib-x-cta-btn:hover {
+  background: var(--ota-orange-gold);
+  color: var(--ota-ink) !important;
+}
+
+.ib-x-cta.is-guidebook a.ib-x-cta-btn {
+  background: var(--ota-smoky-blue);
+}
+.ib-x-cta.is-guidebook a.ib-x-cta-btn:hover {
+  background: var(--ota-orange);
+}
+
+.ib-x-cta.is-halal a.ib-x-cta-btn {
+  background: #047857;
+}
+.ib-x-cta.is-halal a.ib-x-cta-btn:hover {
+  background: #065f46;
+}
+
+.ib-x-cta.is-consult a.ib-x-cta-btn {
+  background: var(--ota-orange);
+}
+.ib-x-cta.is-consult a.ib-x-cta-btn:hover {
+  background: var(--ota-smoky-blue);
+}
+
+/* FAQ 繧｢繧ｳ繝ｼ繝�ぅ繧ｪ繝ｳ */
+.ib-x-faq-list {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 24px;
+}
+
+.ib-x-faq-item {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.ib-x-faq-item[open] {
+  border-color: var(--ota-orange);
+  box-shadow: 0 6px 18px rgba(24, 54, 84, 0.06);
+}
+
+.ib-x-faq-item summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 15px 18px;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ota-smoky-blue);
+  line-height: 1.55;
+}
+
+.ib-x-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.ib-x-faq-q-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.ib-x-faq-q {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--ota-smoky-blue);
+  color: var(--ota-orange-gold);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.ib-x-faq-plus {
+  color: var(--ota-orange);
+  font-size: 20px;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.ib-x-faq-item[open] .ib-x-faq-plus {
+  transform: rotate(45deg);
+}
+
+.ib-x-faq-answer {
+  padding: 12px 18px 16px 52px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: #334155;
+}
+
+/* 險倅ｺ倶ｸ隕ｧ繝壹�繧ｸ 讀懃ｴ｢邨先棡0莉ｶ */
+.ib-x-empty {
+  text-align: center;
+  padding: 48px 20px;
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  color: #475569;
+  font-size: 14.5px;
+}
+
+@media (max-width: 640px) {
+  .ib-x-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 18px;
+  }
+  .ota-page-root a.ib-x-cta-btn {
+    width: 100%;
+  }
+  .ib-x-faq-answer {
+    padding-left: 18px;
+  }
+  .ib-x-highlights {
+    padding: 18px 16px;
   }
 }

@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -51,49 +50,175 @@ export function ContactFormModal({
   if (!isOpen) return null;
 
   return (
-    <div
-      className={`fixed inset-0 z-[70] flex items-center justify-center bg-[#fdfbf7] ${
-        isPage ? "p-0" : "p-3 sm:p-4"
-      }`}
-      onClick={(e) => e.stopPropagation()}
-    >
+    <>
+      <style>{`
+        .contact-page-root {
+          --contact-card-w: 672px; /* Tailwind max-w-2xl と同幅 */
+          --contact-book-gap: clamp(16px, 2.5vw, 44px); /* カードと本の間の白余白 */
+        }
+
+        /* 後ろ側（純白背景）の左右に配置する3Dの白黒の本 */
+        .contact-book-3d {
+          position: fixed;
+          top: 50%;
+          display: block;
+          width: auto;
+          height: auto;
+          max-height: min(80vh, 740px);
+          max-width: calc((100vw - var(--contact-card-w)) / 2 - var(--contact-book-gap) - 16px);
+          opacity: 0.82; /* 濃さの調整：薄く=0.55 / くっきり=1 */
+          pointer-events: none;
+          user-select: none;
+          z-index: 0;
+        }
+
+        /* 左の本（「Inn」） */
+        .contact-book-inn {
+          right: calc(50% + var(--contact-card-w) / 2 + var(--contact-book-gap));
+          transform: translateY(-50%);
+        }
+
+        /* 右の本（「Buddy」）：縦位置を+4px下げて文字と天のラインを揃える */
+        .contact-book-buddy {
+          left: calc(50% + var(--contact-card-w) / 2 + var(--contact-book-gap));
+          transform: translateY(calc(-50% + 4px));
+        }
+
+        /* カード内の相撲マーク透かし（極薄ブラウン） */
+        .contact-watermark {
+          position: absolute;
+          top: 250px;
+          left: 50%;
+          transform: translateX(-50%);
+          width: min(74%, 490px);
+          max-width: none !important;
+          height: auto;
+          opacity: 0.03; /* 濃さの調整：薄く=0.02 / 少し濃く=0.05 */
+          mix-blend-mode: multiply;
+          pointer-events: none;
+          user-select: none;
+          z-index: 0;
+        }
+
+        /* 見出し上のカラーロゴ */
+        .contact-logo {
+          width: 220px;
+          max-width: 70%;
+          height: auto;
+          display: block;
+        }
+
+        /* タブレット・スマホでは左右の本を隠して入力欄を広く保つ */
+        @media (max-width: 1024px) {
+          .contact-book-3d {
+            display: none;
+          }
+        }
+
+        @media (max-width: 640px) {
+          .contact-watermark {
+            top: 230px;
+            width: 90%;
+          }
+          .contact-logo {
+            width: 180px;
+          }
+        }
+      `}</style>
+
       <div
-        className={`relative bg-[#fdfbf7] w-full max-w-2xl max-h-[92dvh] overflow-y-auto rounded-sm shadow-xl ${
+        className={`contact-page-root fixed inset-0 z-[70] flex justify-center ${
           isPage
-            ? "p-5 pt-6 sm:p-8 md:p-10"
-            : "p-5 pt-5 sm:p-8 md:p-10"
+            ? "items-start overflow-y-auto bg-white p-0"
+            : "items-center bg-[#fdfbf7] p-3 sm:p-4"
         }`}
         onClick={(e) => e.stopPropagation()}
       >
-        {/* 上部ナビゲーション */}
-        <div className="relative flex min-h-10 items-center justify-between gap-3 mb-5 sm:mb-6">
-          <button
-            type="button"
-            onClick={onClose}
-            className="inline-flex shrink-0 items-center gap-1 text-sm text-[#1b2e1b]/60 hover:text-[#1b2e1b] transition-colors"
-          >
-            <span aria-hidden="true">←</span>
-            <span>戻る</span>
-          </button>
+        {/* ページ表示時のみ：後ろ側（純白背景）の左右に3Dの白黒の本を配置 */}
+        {isPage && (
+          <>
+            <img
+              src="/images/innbuddy-book-3d-inn.png"
+              alt=""
+              aria-hidden="true"
+              className="contact-book-3d contact-book-inn"
+            />
+            <img
+              src="/images/innbuddy-book-3d-buddy.png"
+              alt=""
+              aria-hidden="true"
+              className="contact-book-3d contact-book-buddy"
+            />
+          </>
+        )}
 
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label="閉じる"
-            className="inline-flex h-9 w-9 shrink-0 items-center justify-center text-3xl leading-none text-[#1b2e1b]/40 hover:text-[#1b2e1b] transition-colors"
+        {/* 入力する側（元のクリーム色 #fdfbf7 を維持） */}
+        <div
+          className={`relative z-10 w-full max-w-2xl bg-[#fdfbf7] ${
+            isPage
+              ? "min-h-full shadow-[0_12px_40px_rgba(17,29,43,0.08)]"
+              : "max-h-[92dvh] overflow-y-auto rounded-sm shadow-xl"
+          }`}
+          onClick={(e) => e.stopPropagation()}
+        >
+          <div
+            className={`relative overflow-hidden ${
+              isPage
+                ? "min-h-full p-5 pt-6 sm:p-8 md:p-10"
+                : "p-5 pt-5 sm:p-8 md:p-10"
+            }`}
           >
-            &times;
-          </button>
+            {/* 相撲マークの透かし（カード内側のみ・背面固定） */}
+            <img
+              src="/images/innbuddy-sumo-watermark.png"
+              alt=""
+              aria-hidden="true"
+              className="contact-watermark"
+            />
+
+            {/* フォーム本体（透かしの前面に配置） */}
+            <div className="relative z-10">
+              {/* 上部ナビゲーション */}
+              <div className="relative mb-3 flex min-h-10 items-center justify-between gap-3 sm:mb-4">
+                <button
+                  type="button"
+                  onClick={onClose}
+                  className="inline-flex shrink-0 items-center gap-1 text-sm text-[#1b2e1b]/60 transition-colors hover:text-[#1b2e1b]"
+                >
+                  <span aria-hidden="true">←</span>
+                  <span>戻る</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={onClose}
+                  aria-label="閉じる"
+                  className="inline-flex h-9 w-9 shrink-0 items-center justify-center text-3xl leading-none text-[#1b2e1b]/40 transition-colors hover:text-[#1b2e1b]"
+                >
+                  &times;
+                </button>
+              </div>
+
+              {/* カラーロゴ（見出しの上） */}
+              <div className="mb-3 flex justify-center sm:mb-4">
+                <img
+                  src="/images/innbuddy-logo.png"
+                  alt="InnBuddy"
+                  className="contact-logo"
+                />
+              </div>
+
+              {/* 見出し */}
+              <h2 className="mx-auto mb-8 mt-1 max-w-full text-center font-serif text-2xl font-light leading-relaxed text-[#1b2e1b] sm:mb-10 sm:text-3xl">
+                お問い合わせフォーム
+              </h2>
+
+              <ContactFormContent onClose={onClose} />
+            </div>
+          </div>
         </div>
-
-        {/* 見出し：スマートフォンだけ約1行分下げる */}
-        <h2 className="mx-auto mb-8 mt-6 max-w-full text-center font-serif font-light text-2xl leading-relaxed text-[#1b2e1b] sm:mb-10 sm:mt-1 sm:text-3xl">
-          お問い合わせフォーム
-        </h2>
-
-        <ContactFormContent onClose={onClose} />
       </div>
-    </div>
+    </>
   );
 }
 
@@ -175,7 +300,7 @@ function ContactFormContent({ onClose }: { onClose: () => void }) {
   if (submitted) {
     return (
       <div className="py-16 text-center">
-        <h3 className="mb-4 font-serif font-light text-2xl text-[#1b2e1b]">
+        <h3 className="mb-4 font-serif text-2xl font-light text-[#1b2e1b]">
           お問い合わせありがとうございます
         </h3>
 

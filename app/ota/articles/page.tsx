@@ -22,7 +22,9 @@ export default function OtaArticlesListPage() {
         !q ||
         a.title.toLowerCase().includes(q) ||
         a.excerpt.toLowerCase().includes(q) ||
-        a.category.toLowerCase().includes(q)
+        a.category.toLowerCase().includes(q) ||
+        (a.lead && a.lead.toLowerCase().includes(q)) ||
+        (a.keywords && a.keywords.some((kw) => kw.toLowerCase().includes(q)))
       return matchCat && matchKw
     })
   }, [selectedCategory, keyword])
@@ -37,7 +39,11 @@ export default function OtaArticlesListPage() {
         <nav>
           <Link href="/ota#services">対応業務</Link>
           <Link href="/ota">OTA運用代行トップへ</Link>
-          <a href="https://innbuddy-japan.com/contact" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://innbuddy-japan.com/contact"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             無料相談
           </a>
         </nav>
@@ -51,10 +57,12 @@ export default function OtaArticlesListPage() {
             <span>/</span>
             <span>OTAコラム・記事一覧</span>
           </nav>
-          <p className="services-kicker">OTA KNOWLEDGE / ALL 12 ARTICLES</p>
-          <h1>OTA運用コラム・実践ガイド一覧（全12記事）</h1>
+          <p className="services-kicker">
+            OTA KNOWLEDGE / ALL {otaArticles.length} ARTICLES
+          </p>
+          <h1>OTA運用コラム・実践ガイド一覧（全{otaArticles.length}記事）</h1>
           <p className="intro" style={{ marginBottom: 0 }}>
-            宿泊施設の予約率向上・収益最大化・業務事故防止につながる実践的なOTA運用ノウハウを体系的にまとめています。
+            宿泊施設の予約率向上・収益最大化・業務事故防止につながる実践的なOTA運用ノウハウから、2027年対策のインバウンド市場分析・海外OTA攻略まで体系的にまとめています。
           </p>
         </div>
       </section>
@@ -68,7 +76,7 @@ export default function OtaArticlesListPage() {
               type="search"
               value={keyword}
               onChange={(e) => setKeyword(e.target.value)}
-              placeholder="キーワードで記事を検索（例：料金、在庫、Google、レビュー）"
+              placeholder="キーワードで記事を検索（例：料金、在庫、Google、インバウンド、大阪、Booking.com）"
               className="ib-search-input"
             />
             <div className="ib-cat-pills">
@@ -85,34 +93,43 @@ export default function OtaArticlesListPage() {
             </div>
           </div>
 
-          <div className="articles-cards-grid">
-            {filtered.map((article) => (
-              <Link
-                href={`/ota/articles/${article.slug}`}
-                key={article.slug}
-                className="article-card"
-              >
-                <div className="article-card-thumb">
-                  <img src={article.image} alt={article.title} />
-                  <span className="article-card-badge">
-                    #{article.number} {article.category}
-                  </span>
-                </div>
-                <div className="article-card-body">
-                  <div className="article-card-meta">
-                    <span>{article.publishedAt}</span>
-                    <span>·</span>
-                    <span>{article.readTime}</span>
+          {filtered.length === 0 ? (
+            <div className="ib-x-empty">
+              条件に一致する記事が見つかりませんでした。別のキーワードまたはカテゴリをお試しください。
+            </div>
+          ) : (
+            <div className="articles-cards-grid">
+              {filtered.map((article) => (
+                <Link
+                  href={`/ota/articles/${article.slug}`}
+                  key={article.slug}
+                  className="article-card"
+                >
+                  <div className="article-card-thumb">
+                    <img src={article.image} alt={article.ogAlt ?? article.title} />
+                    <span className="article-card-badge">
+                      #{article.number} {article.category}
+                    </span>
                   </div>
-                  <h2 className="article-card-title" style={{ fontSize: '17px', marginBottom: '12px' }}>
-                    {article.title}
-                  </h2>
-                  <p className="article-card-excerpt">{article.excerpt}</p>
-                  <span className="article-card-readmore">記事を読む →</span>
-                </div>
-              </Link>
-            ))}
-          </div>
+                  <div className="article-card-body">
+                    <div className="article-card-meta">
+                      <span>{article.publishedAt}</span>
+                      <span>·</span>
+                      <span>{article.readTime}</span>
+                    </div>
+                    <h2
+                      className="article-card-title"
+                      style={{ fontSize: '17px', marginBottom: '12px' }}
+                    >
+                      {article.title}
+                    </h2>
+                    <p className="article-card-excerpt">{article.excerpt}</p>
+                    <span className="article-card-readmore">記事を読む →</span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          )}
 
           <div className="articles-bottom-cta" style={{ marginTop: '48px' }}>
             <Link href="/ota" className="btn-back-list">
@@ -130,16 +147,25 @@ export default function OtaArticlesListPage() {
             <span className="ota-footer-tag">ABOUT INNBUDDY</span>
           </div>
           <p className="ota-footer-desc">
-            InnBuddyは、ホテル・旅館のオンライン販売を支援するサービスです。<br />
+            InnBuddyは、ホテル・旅館のオンライン販売を支援するサービスです。
+            <br />
             OTA運用を中心に、施設ごとの課題や販売状況を理解しながら、必要なサポートを行っています。
           </p>
           <div className="ota-footer-links-row">
             <div className="ota-footer-links-group">
               <Link href="/ota">OTA運用代行トップ</Link>
-              <a href="https://innbuddy-japan.com/" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://innbuddy-japan.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 InnBuddyブランドサイトへ
               </a>
-              <a href="https://innbuddy-japan.com/contact" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://innbuddy-japan.com/contact"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 お問い合わせ
               </a>
             </div>
