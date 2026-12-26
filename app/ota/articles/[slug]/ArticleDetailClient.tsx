@@ -89,6 +89,12 @@ function isSummaryRow(firstCellText: string): boolean {
 
 function RenderCtaBanner({ cta }: { cta: CtaPayload }) {
   const ext = isExternalHref(cta.url)
+  const buttonLabel =
+    cta.variant === 'consultStrong'
+      ? '相談はこちらから'
+      : cta.variant === 'consult'
+        ? '無料相談へ'
+        : '資料を見る'
   return (
     <div className={`ib-x-cta is-${cta.variant}`}>
       <div className="ib-x-cta-body">
@@ -102,7 +108,7 @@ function RenderCtaBanner({ cta }: { cta: CtaPayload }) {
         target={ext ? '_blank' : undefined}
         rel={ext ? 'noopener noreferrer' : undefined}
       >
-        <span>{cta.variant === 'consult' ? '無料相談へ' : '資料を見る'}</span>
+        <span>{buttonLabel}</span>
         <span aria-hidden="true">→</span>
       </a>
     </div>

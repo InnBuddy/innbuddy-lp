@@ -19,7 +19,7 @@ export type CtaPayload = {
   type?: 'cta' // ← この1行を追加
   label: string
   url: string
-  variant: 'primary' | 'guidebook' | 'halal' | 'consult' | 'secondary'
+  variant: 'primary' | 'guidebook' | 'halal' | 'consult' | 'consultStrong' | 'secondary'
   eyebrow: string
   note?: string
 }
@@ -203,7 +203,7 @@ export const otaArticles: OtaArticle[] = [
             "type": "box",
             "variant": "criteria",
             "title": "判断基準：4つの視点でバランスを見る",
-            "text": "施策を検討する際は、必ず「これは7つのレバーのどれに属するか」「他のレバーに悪影響を及ぼさないか」を確認してください。予約数や単価の単一指標ではなく、「露出 → 転換 → 収益 → 品質」の4視点で判断するのが失敗を避ける基準です。"
+            "text": "施策を検討する際は、必ず「これは7つのレバーのどれに属するか」「他のレバーに悪影響を及ぼさないか」を確認してください。予約数や単価の単一指標ではなく、「露出 → 転換 →収益 → 品質」の4視点で判断するのが失敗を避ける基準です。"
           }
         ]
       },
@@ -5922,6 +5922,14 @@ export const otaArticles: OtaArticle[] = [
                 "text": "も集客の手がかりです。新規就航が発表されたら就航前にその言語の案内を整え、減便なら早めに別の市場への販売に切り替えます。"
               }
             ]
+          },
+          {
+            "type": "cta",
+            "eyebrow": "FREE CONSULTATION / 無料相談",
+            "label": "インバウンド対策（海外媒体）のみの支援もご用意しております。",
+            "note": "まずはオンライン無料相談にて今の状況を教えてください",
+            "url": "https://innbuddy-japan.com/contact/",
+            "variant": "consultStrong"
           }
         ]
       },
