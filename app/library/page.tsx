@@ -12,7 +12,7 @@ const projects = [
   { num: '06', title: 'SDGs', image: '/images/library/sdgs.png', museumImage: '/images/library/museum_06.png', description: '宿で実践できる世界のサステナブルな取り組み事例', status: 'active', aspect: '1/1', width: '25vw', href: '/sustainable' },
   { num: '07', title: '組織ウェルビーイング', image: '/images/library/wellbeing.png', museumImage: '/images/library/museum_07.png', description: '採用・組織づくり。スタッフが定着する環境づくりのヒント', status: 'active', aspect: '16/9', width: '36vw', href: '/wellbeing' },
   { num: '08', title: '宿とAI', image: '/images/library/ai.png', museumImage: '/images/library/museum_08.png', description: '日常業務で使えるAIサポートの基本', status: 'active', aspect: '3/4', width: '26vw', href: '/ai' },
-  { num: '09', title: '宿とAI Pro', image: '/images/library/aipro.png', museumImage: '/images/library/museum_09.png', description: 'プロ向けAI活用術。より高度な運用と業務効率化を実現', status: 'coming_soon', aspect: '4/3', width: '32vw' },
+  { num: '09', title: '宿とAI Pro', image: '/images/library/aipro.png', museumImage: '/images/library/museum_09.png', description: 'プロ向けAI活用術。より高度な運用と業務効率化を実現', status: 'active', aspect: '4/3', width: '32vw', href: '/ai-pro' },
   { num: '10', title: 'STORY', image: '/images/library/story.png', museumImage: '/images/library/museum_10.png', description: '世界の旅行者から届くリアルなインタビューメディア', status: 'active', href: '/story' },
   { num: '11', title: 'Analysis', image: '/images/library/analysis.png', museumImage: '/images/library/museum_11.png', description: '専門的な分析データやマーケットレポートなど', status: 'active', href: '/analysis' },
   { num: '12', title: 'KONMAIKE', image: '/images/library/comics.png', museumImage: '/images/library/museum_12.png', description: '47都道府県旅行ガイド。653以上の観光地、362以上のローカルフード、206の喫茶店や祭り・マナーまで網羅', status: 'active', aspect: '3/4', href: '/Konmaike' },
