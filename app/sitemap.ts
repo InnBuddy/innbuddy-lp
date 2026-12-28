@@ -2,6 +2,10 @@ import { MetadataRoute } from 'next';
 import fs from 'fs';
 import path from 'path';
 import { LOCAL_STORIES } from '@/data/localStories';
+import {
+  PREFECTURES,
+  isPrefectureReadyForIndex,
+} from '@/data/konmaike-prefectures';
 
 // ビルド時に静的XMLとして生成（Workers CPU消費 0ms）
 export const dynamic = 'force-static';
@@ -99,12 +103,23 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
-  // 4. 将来 microCMS などから動的取得する記事一覧があればここに合体
+  // 4. KONMAIKE 47都道府県ページ（readyForIndex: true の県のみ自動登録）
+  const konmaikePrefectureRoutes: MetadataRoute.Sitemap = PREFECTURES.filter(
+    isPrefectureReadyForIndex
+  ).map((pref) => ({
+    url: `${BASE_URL}/konmaike/${pref.slug}/`,
+    lastModified: now,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }));
+
+  // 5. 将来 microCMS などから動的取得する記事一覧があればここに合体
   // const microCmsRoutes: MetadataRoute.Sitemap = ...
 
   return [
     ...staticRoutes,
     ...sustainableRoutes,
     ...storyRoutes,
+    ...konmaikePrefectureRoutes,
   ];
 }

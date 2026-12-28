@@ -148,16 +148,15 @@ export default function InboundClient() {
     }
 
     try {
-      const res = await fetch('/api/download', {
+      await fetch('https://script.google.com/macros/s/AKfycbyCAJFO27j_De7jI5oMGYjwSZZtpAAQHwUJOw8A7k8AWH-wpS2W90pIRoQuRXHXdpXs/exec', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({
+          diagnosticType: 'download',
+          ...payload,
+        }),
       })
-
-      if (!res.ok) {
-        throw new Error('送信に失敗しました')
-      }
-
       setIsSubmitted(true)
     } catch (error) {
       console.error('送信エラー', error)

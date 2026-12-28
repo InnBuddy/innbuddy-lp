@@ -1,0 +1,926 @@
+{
+  "kanagawa": {
+    "readyForIndex": true,
+    "overview": "Bordering Tokyo along Sagami Bay and Tokyo Bay, Kanagawa packs diverse day-trip and overnight landscapes into a compact rail network. Historic Kamakura preserves 12th-century Zen temples and coastal trails, Yokohama pairs modern waterfront architecture with Japan's largest Chinatown, and mountainous Hakone invites travelers into a volcanic caldera lined with hot springs and art museums. Balancing one urban harbor day with a temple or mountain excursion makes Kanagawa an easy highlight next to Tokyo.",
+    "bestSeason": "Late Mar–Apr for cherry blossoms in Kamakura and Yokohama; Jun for hydrangeas (ajisai) along temple hills; Oct–Nov for autumn maples and crisper Mount Fuji views from Hakone.",
+    "accessSummary": "Yokohama lies a short rail ride south of central Tokyo and connects easily to Haneda Airport (HND). Reach Kamakura via the JR Yokosuka Line or coastal Enoden tram, and Hakone via the Odakyu line from Shinjuku or Shinkansen to Odawara.",
+    "spotNotes": {
+      "Great Buddha of Kamakura & Hase-dera": "Kotoku-in's monumental bronze Buddha sits outdoors framed by wooded hills; pair it with nearby Hase-dera's hillside gardens, Kannon hall, and sweeping views over Sagami Bay. Arriving earlier in the morning helps avoid peak Enoden tram crowds.",
+      "Hakone Open-Air Museum & Lake Ashi": "Combine indoor galleries and open-air sculpture lawns (including the Picasso Pavilion) with scenic boat crossings on Lake Ashi, where Hakone Shrine's waterside torii and Mount Fuji appear on clear days.",
+      "Yokohama Minato Mirai & Chinatown": "Waterfront promenades connect contemporary bayfront towers, historic Red Brick Warehouses, and bustling Chinatown alleys. Late afternoon into dusk brings harbor reflections and relaxed evening dining."
+    },
+    "foodNotes": {
+      "Yokohama Chinatown Dim Sum": "Steamed pork buns (nikuman), soup dumplings, and regional Chinese specialties served both at classic sit-down restaurants and casual counter windows along the main lanes.",
+      "Shirasu Whitebait Bowl (Enoshima)": "Local rice bowls topped with fresh or lightly boiled tiny whitebait (shirasu), grated ginger, scallions, and soy sauce. Raw nama-shirasu availability depends on daily catches and sea conditions.",
+      "Hakone Black Volcanic Eggs": "Chicken eggs boiled in the sulfur-rich geothermal waters of Owakudani, turning the shells dark black; sold warm when the volcanic viewing area is open."
+    },
+    "travelTips": [
+      "Check official volcanic gas and weather advisories before visiting Owakudani in Hakone, as ropeways and walking zones occasionally close temporarily.",
+      "Regional passes (such as the Hakone Freepass or Enoshima-Kamakura Freepass) can simplify multi-transfer loops from Tokyo.",
+      "Kamakura's hillside temples involve stone stairways and gravel paths, so sturdy walking shoes are recommended."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "ishikawa": {
+    "readyForIndex": true,
+    "overview": "Anchored along the Sea of Japan coast, Ishikawa revolves around Kanazawa—a preserved castle town celebrated for Edo-era landscape gardens, samurai alleys, wooden geisha teahouse districts, gold-leaf craftsmanship, and contemporary art. Beyond the city lie the hot spring towns of Kaga Onsen to the south and the coastal culture of the Noto Peninsula to the north. Because Kanazawa's headline districts sit close together, it rewards slow walking across neighborhoods rather than long transit hops.",
+    "bestSeason": "Late Mar–Apr for cherry blossoms around Kanazawa Castle and Kenrokuen; Oct–Nov for autumn colors; Nov–Feb for winter crab season, snow-dusted gardens, and traditional yukitsuri pine-rope supports.",
+    "accessSummary": "The Hokuriku Shinkansen connects Tokyo directly to Kanazawa Station, with Tsuruga transfers linking Kansai and Kyoto/Osaka. Komatsu Airport (KMQ) serves domestic flights with bus connections into Kanazawa.",
+    "spotNotes": {
+      "Kenrokuen Landscape Garden": "Widely regarded as one of Japan's three great landscape gardens, Kenrokuen unfolds with winding ponds, bridges, stone lanterns, and tea pavilions that shift character every season. Cross right over to neighboring Kanazawa Castle Park afterward.",
+      "Higashi Chaya Geisha District": "Preserved wooden teahouses line cobblestone lanes filled with craft shops, lacquerware studios, and wagashi tea salons. Touring a historic ochaya interior offers insight into Edo entertainment culture, while early morning brings calm streets.",
+      "21st Century Museum of Contemporary Art": "A light-filled circular glass museum showcasing rotating international exhibitions alongside playful permanent installations such as the Swimming Pool; popular viewing areas may require advance reservation."
+    },
+    "foodNotes": {
+      "Kano Crab & Nodoguro Blackthroat Seaperch": "Winter highlights sweet local male snow crab (kano-gani), while richly marbled nodoguro (blackthroat seaperch) is prized year-round served lightly seared as sushi or salt-grilled.",
+      "Gold-Leaf Soft Serve": "Kanazawa produces nearly all of Japan's gold leaf, famously layered in delicate edible sheets over vanilla or matcha soft-serve cones near Higashi Chaya and Kenrokuen.",
+      "Kanazawa Oden": "Savory dashi-simmered comfort dishes featuring regional items such as kurumafu wheel-shaped wheat gluten, fish cakes, and in winter, crab-stuffed shells (kanimen)."
+    },
+    "travelTips": [
+      "Omicho Market, Castle Park, Kenrokuen, the 21st Century Museum, Nagamachi Samurai District, and Higashi Chaya are compact enough to combine on foot or via city loop buses.",
+      "If planning travel onto the Noto Peninsula (including Wajima and northern coastal areas), check current official road, public transit, and facility reopening updates before booking.",
+      "Pack rain protection year-round—Sea of Japan weather frequently brings passing showers and wet winter snow."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "yamanashi": {
+    "readyForIndex": true,
+    "overview": "Framed by the northern slopes of Mount Fuji, Yamanashi blends iconic mirror lakes, volcanic spring villages, mountain gorges, and Japan's storied winemaking valleys in Koshu and Katsunuma. While Kawaguchiko and Fujiyoshida draw photographers seeking sunrise views over Fuji, Kofu and Shosenkyo Gorge reward travelers looking for calmer highland scenery. Starting early before midday clouds roll in is the key to seeing the peak clearly.",
+    "bestSeason": "Apr for cherry blossoms framing Mount Fuji, Oct–Nov for vivid maple foliage at Lake Kawaguchiko and Shosenkyo Gorge, and Dec–Feb for the crispest skies and highest odds of clear Fuji visibility.",
+    "accessSummary": "Highway buses and JR Fuji Excursion trains run from central Tokyo (Shinjuku) toward Kawaguchiko and Fujiyoshida. Kofu connects via the JR Chuo Line Limited Express from Shinjuku.",
+    "spotNotes": {
+      "Chureito Pagoda & Mount Fuji": "A vermilion five-story pagoda perched above Fujiyoshida City with Mount Fuji rising behind it. Expect a climb of roughly 400 steps to the deck, and arrive early morning for softer light and smaller crowds.",
+      "Lake Kawaguchiko & Oshino Hakkai": "Enjoy northern lakeshore viewpoints around Kawaguchiko (such as Oishi Park) alongside Oshino Hakkai's clear spring-fed ponds nestled among thatched-roof buildings.",
+      "Shosenkyo Gorge": "Dramatic granite cliffs, waterfalls, and shaded riverside paths north of Kofu—especially vibrant during autumn foliage, with a ropeway extending up to panoramic mountain vistas."
+    },
+    "foodNotes": {
+      "Hoto Pumpkin Miso Flat Noodles": "Thick, hearty flat wheat noodles simmered with kabocha pumpkin, mushrooms, and seasonal root vegetables in a rich miso broth served piping hot inside an iron pot.",
+      "Koshu Wine & Kyoho Grapes": "Sunlit basin vineyards make Yamanashi Japan's classic wine region, led by crisp dry whites crafted from indigenous Koshu grapes alongside sweet peaches and seasonal table grapes.",
+      "Yoshida Udon": "A Fujiyoshida staple noted for remarkably firm, chewy noodles served in savory miso-soy broth topped with boiled cabbage and seasoned meat (traditionally horse meat or alternatives—confirm ingredients at each shop)."
+    },
+    "travelTips": [
+      "Mount Fuji often gathers clouds by late morning, particularly in warmer seasons; prioritize viewpoints around sunrise or late afternoon.",
+      "Follow posted pedestrian barriers and photography etiquette in Fujiyoshida and Kawaguchiko neighborhoods, staying out of active roadways and private lots.",
+      "If planning to climb Mount Fuji during the summer season, check current trail entry rules, reservations, and weather safety guidance well in advance."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "nagano": {
+    "readyForIndex": true,
+    "overview": "Rising through the spine of the Japanese Alps, Nagano brings together original feudal castles, cedar-lined pilgrimage temples, wild snow monkeys, alpine hiking valleys, and preserved Edo-period post towns along the historic Nakasendo Trail. Matsumoto anchors the west with folkcraft galleries and alpine gateways, Nagano City centers on historic Zenko-ji Temple, and the southern Kiso Valley trades urban neon for quiet wooden merchant streets.",
+    "bestSeason": "Jan–Feb for powder snow and steam-shrouded monkeys in winter; Apr–May for castle sakura and spring mountain openings (Kamikochi opens seasonally); Oct for bright alpine autumn foliage.",
+    "accessSummary": "The Hokuriku Shinkansen reaches Nagano Station from Tokyo, while JR Limited Express Azusa connects Shinjuku to Matsumoto and JR Shinano links Nagoya with the Kiso Valley and Matsumoto.",
+    "spotNotes": {
+      "Matsumoto Castle (Original Keep)": "Known as Crow Castle for its dramatic black exterior, this surviving original wooden keep stands mirrored in broad moats beneath the Northern Alps. Interior ladders are steep and shoes are removed at entry.",
+      "Jigokudani Snow Monkey Park": "Wild Japanese macaques gather to soak in natural outdoor hot springs deep inside a wooded valley near Yudanaka and Shibu Onsen, most memorably in winter snow. Plan for a forest trail walk of roughly 25–30 minutes each way.",
+      "Nakasendo Trail (Narai-juku & Tsumago)": "Walk preserved wooden post towns from the historic mountain route linking Kyoto and Edo. Narai-juku offers an evocative main street reachable directly by train, while the trail between Magome (Gifu) and Tsumago makes a classic half-day hike."
+    },
+    "foodNotes": {
+      "Shinshu Hand-Cut Soba": "Highland harvests and cold mountain water produce aromatic buckwheat noodles most classically enjoyed chilled (zaru soba) with savory dipping broth and fresh local wasabi.",
+      "Oyaki Stuffed Dumplings": "Chewy steamed, baked, or pan-seared buckwheat-and-wheat buns filled with nozawana pickled greens, miso eggplant, kabocha pumpkin, or sweet red bean paste.",
+      "Shinshu Apple & Miso": "Crisp mountain apples star in autumn pies, juices, and ciders, while aged Shinshu miso defines comforting soups, pickles, and home-style regional cooking."
+    },
+    "travelTips": [
+      "Winter trails to Jigokudani can be icy—wear insulated waterproof boots with strong grip or detachable cleats.",
+      "Kamikochi closes in winter and restricts private cars; check seasonal bus/shuttle dates before scheduling alpine visits.",
+      "Use station lockers or local luggage forwarding when hiking the Magome-to-Tsumago stretch of the Nakasendo Trail."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "gifu": {
+    "readyForIndex": true,
+    "overview": "Spanning steep alpine valleys and clear-water foothills north of Nagoya, Gifu is prized for steep thatched gassho-zukuri farmhouses in Shirakawa-go, preserved merchant lanes in Hida Takayama, and canal-threaded castle town Gujo Hachiman. Compared with faster-paced coastal cities, Gifu invites lingering over morning markets, cedar-scented craft shops, sake tastings, and comforting mountain cuisine.",
+    "bestSeason": "Apr and Oct for the celebrated Takayama Festivals plus cherry blossoms or autumn foliage; Dec–Feb for deep-snow thatched rooftops in Shirakawa-go (special winter light-up nights typically require advance booking).",
+    "accessSummary": "JR Hida Limited Express rides a scenic canyon route from Nagoya to Takayama, while reserved highway buses connect Takayama, Shirakawa-go, and Kanazawa. Gujo Hachiman connects by bus from Gifu or Nagoya.",
+    "spotNotes": {
+      "Shirakawa-go Gassho-zukuri (UNESCO)": "Steep thatched farmhouses engineered for heavy mountain snow sit clustered across a quiet valley. Walk up to the Shiroyama viewpoint for sweeping village views, or stay overnight in a local inn to enjoy calm hours after day coaches leave.",
+      "Hida Takayama Sanmachi Old Town": "Dark-timber Edo streets house traditional sake breweries (look for spherical cedar sugidama balls above doors), miso makers, and woodworking galleries. Pair with the morning markets lining the Miyagawa River.",
+      "Gujo Hachiman Castle & Canals": "Spring-fed waterways carrying carp wind beneath historic eaves, topped by a hillside wooden castle reconstruction framing broad valley views."
+    },
+    "foodNotes": {
+      "Hida Wagyu Nigiri & Hoba Miso Grill": "Marbled Hida beef served seared on sushi rice along Sanmachi lanes, or grilled beside savory miso, scallions, and mushrooms atop a fragrant magnolia leaf (hoba) over a small tabletop brazier.",
+      "Takayama Ramen": "Thin curly noodles in a light, soy-forward broth infused with chicken, bonito, and vegetables—a warming staple across mountain evenings.",
+      "Gohei-mochi": "Pounded rice cakes skewered on flat sticks, brushed with sweet-savory walnut, sesame, or miso glaze, and charred lightly over charcoal."
+    },
+    "travelTips": [
+      "Reserve highway bus seats linking Takayama, Shirakawa-go, and Kanazawa early, especially during autumn foliage and winter months when departures sell out.",
+      "Shirakawa-go's winter evening illumination events operate on advance reservation systems; verify official village guidelines well before traveling.",
+      "Explore Takayama's preserved old town early in the morning or after late afternoon for noticeably quieter streets."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "hyogo": {
+    "readyForIndex": true,
+    "overview": "Stretching from the Seto Inland Sea to the Sea of Japan, Hyogo encompasses an impressive spectrum inside a single prefecture: Himeji's soaring original castle, Kobe's hillside residences and cosmopolitan harbor, willow-lined canal bathhouses at Kinosaki Onsen, and coastal retreats across Awaji Island. Well connected to Osaka and Kyoto, it works seamlessly for either focused day trips or rewarding multi-night loops.",
+    "bestSeason": "Early Apr for cherry blossoms around Himeji Castle; Oct–Nov for mild harbor walks and Takeda Castle cloud-sea mornings; Nov–Mar for steaming outdoor baths and snow crab in Kinosaki Onsen.",
+    "accessSummary": "Himeji and Shin-Kobe sit directly on the Sanyo Shinkansen line; fast commuter trains link Osaka and Kobe in around 30 minutes. Limited Express trains connect Kyoto and Osaka directly to Kinosaki Onsen.",
+    "spotNotes": {
+      "Himeji Castle (UNESCO National Treasure)": "Japan's finest surviving original feudal castle rises in white plaster tiers nicknamed the White Heron. Pair it with adjacent Koko-en's walled Japanese gardens and wear easy-to-remove shoes for climbing the timber keep.",
+      "Kinosaki Onsen Seven Bathhouses": "A picturesque willow-canal town famed for strolling between seven public bathhouses (sotoyu) in yukata robes and wooden sandals. Kinosaki is also widely noted as tattoo-friendly compared with many traditional spa towns.",
+      "Kobe Kitano Ijinkan & Harborland": "Wander sloped lanes past preserved 19th-century foreign-settlement residences in Kitano before descending to Meriken Park and Harborland for bayfront promenades and evening city lights."
+    },
+    "foodNotes": {
+      "Certified Kobe Wagyu Beef": "Select Tajima-lineage cattle raised and graded to strict Hyogo standards, served as teppanyaki steak, sukiyaki, or shabu-shabu; look for official certification marks displayed by licensed restaurants.",
+      "Akashiyaki Octopus Omelet": "Delicate, custard-soft egg-and-flour balls filled with octopus from nearby Akashi, traditionally dipped in warm clear dashi broth rather than heavy sauce.",
+      "Nada Sake & Kobe Sweets": "Nada ranks among Japan's premier sake-brewing districts with accessible tasting rooms and historic museums, complemented by Kobe's longstanding European-influenced bakeries and patisseries."
+    },
+    "travelTips": [
+      "Arrive near opening hour at Himeji Castle during spring blossom or holiday peaks to reduce wait times inside the upper keep.",
+      "Overnight stays in Kinosaki Onsen typically include a public bathhouse pass; check weekly rotating closure days for individual bathhouses when planning your soak route.",
+      "Remember that Shin-Kobe Shinkansen Station lies uphill from central Sannomiya, linked by a short subway ride."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "nara": {
+    "readyForIndex": true,
+    "overview": "Site of Japan's first permanent capital (710 AD), Nara gathers towering eighth-century timber temples, mossy lantern avenues, and sacred free-roaming deer within walkable park grounds. Just beyond the central park lie the merchant alleys of Naramachi, Horyu-ji's ancient wooden temple complex, rural Asuka, and Mount Yoshino's famous sakura slopes. Compact enough for a day trip from Kyoto or Osaka, Nara becomes even more atmospheric after sunset.",
+    "bestSeason": "Early to mid-Apr for cherry blossoms across Nara Park and sweeping up Mount Yoshino; Nov for crisp autumn maples across temple gardens and hillside valleys.",
+    "accessSummary": "Both Kintetsu Limited Express and JR lines link Kyoto and Osaka to Nara in under an hour; Kintetsu-Nara Station places you closest to Nara Park and Todai-ji.",
+    "spotNotes": {
+      "Todai-ji Great Buddha & Nara Park": "Stroll past sika deer across expansive lawns toward Todai-ji's monumental Daibutsuden Hall sheltering a towering bronze Buddha. Morning light gives the wooden precinct a calm, unhurried mood.",
+      "Kasuga Taisha Lantern Forest": "Cedar-shaded approaches lined with thousands of mossy stone lanterns lead into vermilion shrine corridors hung with bronze lanterns. Continue onto quieter trails through neighboring Kasugayama Primeval Forest.",
+      "Mount Yoshino 30,000 Cherry Trees": "Four layered altitude zones (Shimo, Naka, Kami, and Oku Senbon) ripple pink up the mountain ridges across spring, making it one of Japan's classic cherry-blossom landscapes."
+    },
+    "foodNotes": {
+      "Kakinoha-zushi Persimmon-Leaf Sushi": "Pressed sushi blocks topped with cured mackerel or salmon and wrapped in fragrant persimmon leaves—an enduring regional staple ideal for trains or park lunches.",
+      "Miwa Somen Noodles": "Silky, hand-stretched thin wheat noodles crafted near Mount Miwa, enjoyed chilled with dipping sauce in summer or warm in comforting nyumen broth during cooler months.",
+      "Nakatanidou Pounded Yomogi Mochi": "Known near Kintetsu-Nara Station for lively high-speed mochitsuki pounding demonstrations producing soft, warm mugwort rice cakes filled with lightly sweet red bean paste."
+    },
+    "travelTips": [
+      "Feed Nara's deer only official shika-senbei crackers sold at park stalls—never human snacks or wrappers—and keep maps and paper tickets zipped away.",
+      "Consider staying overnight in Nara to enjoy peaceful temple paths and glowing stone lanterns after daytime crowds depart.",
+      "Peak blossom season on Mount Yoshino brings traffic limits and busy trains; start early and wear comfortable shoes for sloped village lanes."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "hiroshima": {
+    "readyForIndex": true,
+    "overview": "Hiroshima pairs solemn global peace heritage with warm street energy and unforgettable Seto Inland Sea island scenery. Downtown revolves around Peace Memorial Park, tree-lined rivers, and sizzling layered okonomiyaki counters; a short train-and-ferry hop reaches UNESCO-listed Miyajima's floating torii gate. Further east, hillside temple lanes in Onomichi open onto the Shimanami Kaido bridge-cycling route across sunlit islands.",
+    "bestSeason": "Late Mar–Apr for riverfront cherry blossoms around Peace Park and Miyajima; Oct–Nov for vivid autumn maples in Momijidani Park and mild cycling weather along the Shimanami Kaido.",
+    "accessSummary": "Hiroshima Station sits directly on the Sanyo Shinkansen line connecting Osaka, Kyoto, and Fukuoka, with streetcars linking central sights. Reach Miyajima via JR Sanyo Line to Miyajimaguchi and a short ferry ride (IC cards accepted).",
+    "spotNotes": {
+      "Itsukushima Shrine Floating Torii (UNESCO)": "Check daily tide tables before visiting—high tide frames the vermilion torii and wooden shrine piers over water, while low tide uncovers sand flats letting you walk out closer. Continue up Mount Misen via ropeway or trail for sweeping bay views.",
+      "Hiroshima Peace Memorial Park & Museum": "Walk past the Atomic Bomb Dome across the river into Peace Park and allow at least two unhurried hours inside the museum to engage thoughtfully with exhibits and survivor accounts.",
+      "Onomichi Temple Walk & Shimanami Kaido": "Stroll narrow stair-stepped paths connecting hillside temples and harbor-view cafes in Onomichi, or rent a bike to ride part or all of the island-hopping suspension bridges toward Imabari in Ehime."
+    },
+    "foodNotes": {
+      "Hiroshima-style Layered Okonomiyaki": "Cooked in distinct stacked layers—thin batter crepe, piled cabbage, pork, bean sprouts, yakisoba or udon noodles, egg, and tangy sauce. Okonomimura gathers dozens of bustling griddle counters under one roof.",
+      "Grilled Miyajima Oysters": "Plump Seto Inland Sea oysters grilled over charcoal with soy or citrus along Miyajima's Omotesando approach, especially rich from late autumn through winter.",
+      "Momiji Manju Maple Cakes": "Soft maple-leaf-shaped cakes filled with sweet red bean paste, matcha, custard, or chocolate—delicious fresh or lightly fried (age-momiji)."
+    },
+    "travelTips": [
+      "A small visitor tax applies automatically to Miyajima ferry tickets; check evening return ferry times if staying late to view the illuminated torii.",
+      "Hiroshima's streetcar network connects Hiroshima Station, Hondori, and Peace Park conveniently using standard IC transit cards.",
+      "Reserve Shimanami Kaido bicycles in advance for busy spring and autumn weekends."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "fukuoka": {
+    "readyForIndex": true,
+    "overview": "Kyushu's lively gateway faces continental Asia across the Genkai Sea, pairing sleek urban hubs and century-old Hakata merchant heritage with Japan's signature open-air yatai food-stall nights. With Fukuoka Airport only minutes from downtown Hakata, arriving travelers can quickly dive into silky tonkotsu ramen and branch out on easy day trips to Dazaifu Tenmangu Shrine or Yanagawa's willow-lined canals.",
+    "bestSeason": "Feb–Mar for plum blossoms at Dazaifu and late Mar–Apr for cherry blossoms; Jul for the dawn float races of Hakata Gion Yamakasa; Oct–Nov for pleasant evenings beside riverfront yatai stalls.",
+    "accessSummary": "Fukuoka Airport (FUK) sits just two subway stops from Hakata Station and minutes from Tenjin. Hakata anchors the Sanyo Shinkansen terminus and serves as the main rail gateway for all of Kyushu.",
+    "spotNotes": {
+      "Nakasu & Tenjin Yatai Food Stalls": "As dusk falls, compact wooden stalls open along Nakasu's riverbank and Tenjin avenues serving ramen, skewers, gyoza, and oden around cozy shared counters. Order smoothly and step aside once finished so waiting guests can sit.",
+      "Dazaifu Tenmangu Shrine": "A short Nishitetsu train ride leads to this revered shrine dedicated to scholar Sugawara no Michizane, approached through lanes selling warm umegae mochi rice cakes and close to the Kyushu National Museum.",
+      "Yanagawa Canal Punting": "South of the city, float slowly down historic willow-shaded moats aboard flat-bottomed donkobune boats steered by singing polemen, then linger over steamed eel (unagi seiro-mushi)."
+    },
+    "foodNotes": {
+      "Hakata Tonkotsu Ramen": "Rich, creamy pork-bone broth paired with ultra-thin straight noodles cooked to your chosen firmness (katame, barikata). Order kaedama noodle refills into your remaining soup instead of a second full bowl.",
+      "Motsunabe & Mizutaki Hotpot": "Classic Fukuoka group hotpots—garlicky chive-and-cabbage beef offal stew (motsunabe) and comforting, long-simmered chicken hotpot (mizutaki) served with citrus ponzu.",
+      "Hakata Mentaiko & Gyoza": "Spiced marinated pollock roe (mentaiko) starring in rice bowls, pastas, and crusty baguette loaves, paired naturally with crisp bite-sized hitokuchi gyoza."
+    },
+    "travelTips": [
+      "Carry yen cash for yatai stalls, keep bulky rolling bags away from narrow stall benches, and confirm posted menu prices before ordering.",
+      "Hakata Station makes an effortless luggage-drop hub for launching broader rail journeys across Kyushu.",
+      "Dazaifu Tenmangu periodically conducts major pavilion restorations with temporary architectural coverings; check official shrine notices beforehand if visiting for specific buildings."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "oita": {
+    "readyForIndex": true,
+    "overview": "Tucked along Kyushu's northeastern coast, Oita boasts Japan's highest volume of natural hot spring water and thermal sources. Two contrasting spa towns headline the prefecture: steam-filled Beppu—famous for vividly colored geothermal hells and coastal sand baths—and serene, gallery-lined Yufuin nestled beneath twin-peaked Mount Yufu. Ancient Usa Jingu Shrine and samurai streets in Kitsuki complete an unhurried hot-spring itinerary.",
+    "bestSeason": "Oct–Nov for autumn foliage around Yufuin, Lake Kinrin, and Kokonoe Gorge; Dec–Feb for dramatic steaming horizons across Beppu and crisp morning mist floating over Lake Kinrin.",
+    "accessSummary": "Take the JR Sonic Limited Express from Hakata (Fukuoka) to Beppu in around two hours, or fly into Oita Airport (OIT) with direct bus links. Yufuin connects via the scenic JR Yufuin no Mori train or Kyushu highway buses.",
+    "spotNotes": {
+      "Beppu Jigoku (Seven Hells) & Sand Baths": "Explore surreal cobalt, crimson, and bubbling geothermal springs intended strictly for sightseeing (not bathing) around Kannawa and Shibaseki. Pair with a natural geothermal sand bath by the coast at Beppu Beach Sand Bath.",
+      "Yufuin & Lake Kinrin Morning Mist": "Browse independent cafes, bakeries, and craft galleries along Yufuin's main lane leading toward Lake Kinrin, where mingling warm and cool springs send mist rising off the surface on chilly mornings.",
+      "Usa Jingu Grand Shrine": "Set amid serene forest paths and vermilion bridges, this historic head shrine follows a distinctive regional worship custom: bow twice, clap four times, and bow once—follow posted shrine boards."
+    },
+    "foodNotes": {
+      "Oita Toriten Chicken Tempura": "Tender marinated chicken pieces fried in light, crispy tempura batter, served with tangy kabosu citrus ponzu and a touch of mustard.",
+      "Beppu Jigoku-mushi Steam Cooking": "Vegetables, eggs, seafood, and buns steamed inside wooden baskets powered directly by natural geothermal vents in Kannawa—clean-tasting and uniquely local.",
+      "Bungo Wagyu": "Richly marbled local beef raised across Oita's volcanic highlands, featured across steakhouses, yakiniku grills, and comforting rice bowls."
+    },
+    "travelTips": [
+      "Check tattoo policies ahead for public baths; Beppu offers numerous municipal neighborhood bathhouses and private rental baths (kashikiri-buro) alongside traditional ryokan.",
+      "Seats aboard the popular Yufuin no Mori sightseeing train sell out quickly—reserve early if traveling directly from Hakata.",
+      "Beppu's Seven Hells sit in two separate clusters (Kannawa and Shibaseki), so take local buses between clusters rather than walking."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "aomori": {
+    "readyForIndex": true,
+    "overview": "Sitting at the northern tip of Honshu, Aomori blends ancient beech forests, apple-growing valleys, vibrant summer lantern festivals, and rugged coastal peninsulas. Hirosaki charms with its preserved castle park and historic merchant quarters, Lake Towada and the Oirase Gorge offer easy forested walks, and Aomori City anchors regional markets and museum stops. Heavy winter snow shapes local architecture, food, and seasonal travel rhythms, making each season visually distinct.",
+    "bestSeason": "Late Apr for Hirosaki Castle cherry blossoms; early Aug for the Nebuta festival season; mid-to-late Oct for golden autumn foliage along Oirase Gorge and Hakkoda.",
+    "accessSummary": "The Tohoku Shinkansen links Tokyo directly to Shin-Aomori and Hachinohe. Aomori Airport (AOJ) handles domestic flights with bus connections into Aomori City and Hirosaki.",
+    "spotNotes": {
+      "Hirosaki Castle & Cherry Moat": "Famous for thousands of cherry trees reflected across the outer moats in late April, the park remains scenic in autumn foliage and winter snow. Check official park updates regarding keep restoration and viewing zones before visiting.",
+      "Oirase Gorge & Lake Towada": "A clear mountain stream winds through mossy boulders, cedar forests, and side waterfalls leading up to caldera Lake Towada. Flat walking paths run beside the road, so you can hop on local buses to tailor your hiking distance.",
+      "Shirakami-Sanchi Beech Forest (UNESCO)": "One of East Asia's largest remaining virgin beech forests spanning Aomori and Akita. Accessible boardwalks and guided entry routes let visitors explore the edge safely—check trail conditions and access rules outside warmer months."
+    },
+    "foodNotes": {
+      "Aomori Apple Pie": "Japan's leading apple-producing prefecture celebrates local varieties across bakeries and patisseries, especially in Hirosaki, ranging from crisp flaky turnovers to spiced classic pies.",
+      "Nokke-don Market Sashimi Bowl": "At Aomori's Furukawa Market, buy meal tickets and walk between stalls piling fresh scallops, tuna, salmon roe, and local seafood onto a hot bowl of rice.",
+      "Tsugaru Niboshi Ramen": "A distinctive northern ramen built on a savory, briskly aromatic dried sardine (niboshi) broth paired with springy medium-thick noodles."
+    },
+    "travelTips": [
+      "Winter snowfall in Aomori and the Hakkoda mountains is substantial; check seasonal bus suspensions for Oirase and Towada before planning winter routes.",
+      "Hirosaki and Aomori City connect smoothly by JR train, making an easy base pair without a car.",
+      "Pack layers even in late spring and autumn, as coastal and mountain temperatures drop quickly after sunset."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "iwate": {
+    "readyForIndex": true,
+    "overview": "Japan's second-largest prefecture stretches from mountainous inland valleys around Morioka to the dramatic ria coastline of Sanriku. Hiraizumi preserves UNESCO-listed Buddhist heritage from the powerful Oshu Fujiwara clan, while Morioka earns praise for its lively noodle culture, riverside cafes, and traditional ironware. Further east, rugged limestone caves and pale volcanic coves reward travelers venturing off the main Shinkansen corridor.",
+    "bestSeason": "Late Apr for cherry blossoms in Morioka; early Aug for Morioka Sansa Odori; Oct for autumn reflections along Geibikei Gorge and Hiraizumi temples.",
+    "accessSummary": "The Tohoku Shinkansen serves Morioka, Shin-Hanamaki, and Ichinoseki (gateway to Hiraizumi and Geibikei). Reach coastal Miyako and Jodogahama via JR Yamada Line trains or highway buses from Morioka.",
+    "spotNotes": {
+      "Chuson-ji Golden Hall (UNESCO)": "Set atop a cedar-shaded hill in Hiraizumi, Chuson-ji's gilded Konjikido hall embodies twelfth-century Pure Land Buddhist artistry. Pair it with nearby Motsu-ji's tranquil historic garden.",
+      "Geibikei Gorge Boat Ride": "Drift silently between towering limestone cliffs aboard flat-bottomed wooden boats poled by singing boatmen. The gorge turns striking in autumn foliage and serene under light winter snow.",
+      "Jodogahama Beach": "Pale rhyolite rock formations contrast against calm turquoise coves along the Sanriku Fukko National Park coast. Paved coastal promenades and sightseeing boats make it easy to explore at an unhurried pace."
+    },
+    "foodNotes": {
+      "Morioka Wanko Soba": "An interactive dining tradition where servers continuously toss bite-sized portions of soba into your bowl until you close the lid. Accompaniments like grated radish, tuna, and mushrooms add variety along the way.",
+      "Morioka Reimen": "Springy, translucent cold noodles served in a chilled savory broth topped with kimchi, beef, cucumber, and seasonal fruit—often enjoyed alongside grilled yakiniku.",
+      "Jajamen Noodles": "Thick flat wheat noodles tossed with savory meat-miso paste, cucumber, and garlic. Locals commonly leave a small bite to turn into chiitantan, a warm egg-drop noodle soup."
+    },
+    "travelTips": [
+      "Morioka serves as a convenient rail hub for day trips south to Hiraizumi, west toward Akita, and east toward Miyako.",
+      "Check coastal rail and bus frequency ahead when visiting Jodogahama, as services are sparser than urban Shinkansen routes.",
+      "Nambu Tekki cast-iron teapots and kettles in Morioka make durable keepsakes—leave room and check weight limits if flying carry-on."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "miyagi": {
+    "readyForIndex": true,
+    "overview": "Anchored by Sendai—the Tohoku region's leafy gateway city—Miyagi combines samurai mausoleums, pine-dotted coastal islands across Matsushima Bay, and volcanic highlands along the Zao range. Compact enough to explore comfortably over a couple of days, it pairs crisp urban rail access with classic northeastern seafood, charcoal-grilled beef tongue, and sweet edamame confections.",
+    "bestSeason": "Apr for cherry blossoms around Sendai and Matsushima; Aug for Sendai Tanabata streamers; Oct–Nov for autumn foliage in Naruko Gorge and around Zao (snow monsters appear in deep winter).",
+    "accessSummary": "The Tohoku Shinkansen reaches Sendai from Tokyo quickly, and Sendai Airport (SDJ) links directly to Sendai Station by rail. Matsushima lies under an hour away on the JR Senseki or Tohoku lines.",
+    "spotNotes": {
+      "Matsushima Bay 260 Pine Islands": "Over 260 pine-covered islets dot this sheltered bay, classically viewed by sightseeing boat or elevated coastal parks. Combine a waterfront stroll with Zuigan-ji Temple and Godaido Hall.",
+      "Zuihoden Mausoleum": "Nestled inside tall cedar groves in Sendai, this richly lacquered mausoleum honors feudal lord Date Masamune and showcases bold Momoyama-period woodcarving.",
+      "Zao Okama Crater Lake": "An emerald volcanic crater lake perched near the Miyagi–Yamagata border, best viewed on clear days outside winter. Roads close during snowy months and volcanic advisories can affect access—always verify current conditions before ascending."
+    },
+    "foodNotes": {
+      "Sendai Charcoal Gyutan (Beef Tongue)": "Thickly sliced seasoned beef tongue seared over hot charcoal for a crisp edge and tender bite, traditionally served with barley rice (mugimeshi), oxtail soup, and pickled vegetables.",
+      "Zunda Edamame Mochi": "Soft pounded rice cakes coated in lightly sweetened bright-green mashed edamame paste; widely enjoyed as a snack, milkshake, or travel gift around Sendai Station.",
+      "Kaki Oyster Hotpot": "Plump winter oysters harvested across Matsushima Bay, simmered in savory miso-based broth with tofu, leafy greens, and seasonal vegetables."
+    },
+    "travelTips": [
+      "Use the Loople Sendai sightseeing loop bus to connect Sendai Station, Zuihoden, and castle-park viewpoints easily in a single afternoon.",
+      "Standard IC transit cards work cleanly across Sendai's subways and local JR routes to Matsushima.",
+      "Bring windproof layers for boat rides on Matsushima Bay and any trip up toward Zao."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "akita": {
+    "readyForIndex": true,
+    "overview": "Set along Japan's snowy northwest coast, Akita feels unhurried and deeply rooted in regional folklore, wooden samurai estates, and rustic mountain hot springs. Kakunodate preserves broad streets lined with dark-walled samurai residences, Nyuto Onsenkyo shelters centuries-old baths deep in beech forests, and cobalt-blue Lake Tazawa anchors the inland highlands. Pairing a cultural day in Kakunodate with an overnight ryokan stay captures Akita at its best.",
+    "bestSeason": "Late Apr–early May for weeping cherry blossoms along Kakunodate's samurai lanes; early Aug for the glowing Kanto lantern poles; Oct for mountain autumn colors; Jan–Feb for snow-framed hot springs.",
+    "accessSummary": "The Akita Shinkansen (Komachi) links Tokyo directly to Tazawako, Kakunodate, and Akita Station. Akita Airport (AXT) handles domestic flights with bus transfers to central Akita.",
+    "spotNotes": {
+      "Kakunodate Samurai District": "Wide historic lanes bordered by wooden fences and preserved samurai homes give visitors a tangible glimpse of Edo provincial life. Several residences open their interiors and garden paths for touring.",
+      "Nyuto Onsenkyo Rustic Baths": "A cluster of seven atmospheric hot spring inns tucked into Hachimantai foothills, each fed by distinct mineral sources ranging from clear to milky white. Verify day-use soaking hours or book overnight rooms well ahead.",
+      "Lake Tazawa": "Japan's deepest lake shines deep cobalt beneath Mount Akita-Komagatake, ringed by coastal viewpoints and the gilded Tatsuko statue. Sightseeing buses loop the shoreline from Tazawako Station."
+    },
+    "foodNotes": {
+      "Kiritanpo Nabe Hotpot": "Mashed Akita rice molded onto cedar skewers, toasted lightly, and simmered in savory Hinai-jidori chicken broth with burdock root, maitake mushrooms, scallions, and Japanese parsley (seri).",
+      "Inaniwa Udon": "Remarkably smooth, thin hand-stretched udon noodles prized for their delicate chew—delicious served chilled with dipping broth in summer or warm in winter.",
+      "Hinai-jidori Chicken Oyakodon": "Richly flavored free-range local chicken and softly set eggs spooned over hot rice in a balanced sweet-savory dashi sauce."
+    },
+    "travelTips": [
+      "Reserve seats on the Akita Shinkansen (all-reserved Komachi trains) early during cherry blossom, Kanto festival, and autumn foliage peaks.",
+      "Check day-bath schedules, closure days, and outdoor mixed-bath etiquette in advance when visiting Nyuto Onsenkyo.",
+      "Because rural bus departures are infrequent, photograph return timetables as soon as you step off at Lake Tazawa or Nyuto."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "yamagata": {
+    "readyForIndex": true,
+    "overview": "Framed by mountain ranges and orchard-lined river basins, Yamagata preserves some of northern Japan's most evocative landscapes: gaslit wooden inns in Ginzan Onsen, clifftop timber halls at Yamadera, and ancient cedar pilgrimage trails across the Dewa Sanzan mountains. Renowned for cherries, soba, sake, and deeply marbled Yonezawa beef, the prefecture rewards slow seasonal travel.",
+    "bestSeason": "Jun–Jul for orchard cherries; early Aug for the Hanagasa dance festival; Oct–Nov for fiery autumn hills at Yamadera and Mount Haguro; Dec–Feb for snow-covered Ginzan Onsen (check winter entry rules).",
+    "accessSummary": "The Yamagata Shinkansen (Tsubasa) connects Tokyo directly to Yonezawa, Yamagata, Oishida (gateway to Ginzan Onsen), and Shinjo. Buses continue from Oishida to Ginzan and from Tsuruoka toward Mount Haguro.",
+    "spotNotes": {
+      "Ginzan Onsen Gaslit Ryokan Street": "Multi-story wooden inns line both banks of a narrow river glowing softly with amber gas lamps at dusk. Because peak evenings and winter dates can carry visitor entry limits or shuttle systems, confirm current municipal rules and ryokan bookings early.",
+      "Yamadera Clifftop Temple": "Climb roughly 1,000 stone steps beneath ancient cedars to cliff-perched wooden halls overlooking the valley below. Wear sturdy footwear and carry water in warmer months, pausing at Godaido deck for panoramic views.",
+      "Mount Haguro Cedar Stairway": "Part of the sacred Dewa Sanzan trio, Mount Haguro leads walkers past a quiet five-story pagoda up more than 2,400 mossy stone steps shaded by towering centuries-old cedars."
+    },
+    "foodNotes": {
+      "Yonezawa Wagyu Beef": "Deeply marbled beef from southern Yamagata prized for its tenderness and aroma, classically featured as sukiyaki, steak, grilled skewers, or station bento bowls.",
+      "Imoni Taro & Beef Stew": "Yamagata's beloved autumn comfort dish simmering taro root, thinly sliced beef, konjac, and scallions in sweet-soy broth—famous for giant riverside cauldron gatherings in early autumn.",
+      "Hiyashi Cold Ramen": "Born in Yamagata City to beat summer heat, this chilled clear soy-broth ramen adds ice cubes, crisp cucumber, and tender noodles without losing savory depth."
+    },
+    "travelTips": [
+      "Store heavy bags in coin lockers at Yamagata or Oishida stations before tackling Yamadera's steps or boarding the Ginzan Onsen shuttle bus.",
+      "Check official seasonal visitor guidelines for Ginzan Onsen during winter peak months before planning an evening-only day trip.",
+      "Shinkansen connections on the Yamagata line run hourly—pair transfers carefully when exploring western Tsuruoka and Dewa Sanzan."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "fukushima": {
+    "readyForIndex": true,
+    "overview": "Spanning the samurai heritage of inland Aizu, the volcanic lakes of Urabandai, and broad Pacific valleys, Fukushima ranks among Japan's most historically layered prefectures. Ouchijuku preserves a remarkable street of thatched-roof Edo post houses, Tsuruga Castle anchors Aizuwakamatsu's proud history, and emerald mineral ponds shimmer beside Mount Bandai—all backed by hearty regional noodles and celebrated sake breweries.",
+    "bestSeason": "Mid-to-late Apr for Tsuruga Castle cherry blossoms; May–Jun and Oct–Nov for vivid reflections at Goshikinuma and lush gorge rides along the Tadami Line; Jan–Feb for snow-draped Ouchijuku.",
+    "accessSummary": "Ride the Tohoku Shinkansen to Koriyama, then transfer onto the JR Ban-etsu West Line into Aizuwakamatsu. Ouchijuku connects via the Aizu Railway and local seasonal bus or taxi.",
+    "spotNotes": {
+      "Ouchijuku Edo Thatched Village": "A preserved dirt-road street lined with thatched-roof inns from the Edo highway network, now hosting craft shops and soba houses. Walk to the hillside overlook at the far end for the classic view over every roofline.",
+      "Tsuruga Castle (Aizu)": "Distinguished by its warm red-tiled roof—unique among major Japanese castles—this reconstructed keep houses historical exhibits on the Aizu domain, surrounded by wide stone walls, moats, and a traditional garden teahouse.",
+      "Goshikinuma Five-Colored Ponds": "Formed by the 1888 Mount Bandai eruption, this cluster of volcanic ponds shifts between turquoise, emerald, and copper depending on mineral content and sunlight. A gentle, mostly flat trail links the main viewpoints in around an hour."
+    },
+    "foodNotes": {
+      "Kitakata Soy Ramen": "Famous for broad, curly high-hydration noodles served in a clean, deeply savory soy-and-pork-niboshi broth topped with tender chashu pork—commonly eaten as early as breakfast ('asa-ra') in Kitakata.",
+      "Negi-soba eaten with a Leek": "An Ouchijuku signature serving chilled soba noodles with a whole long green onion stalk used in place of chopsticks, nibbled crisp between bites.",
+      "Sauce Katsudon": "Unlike egg-topped katsudon elsewhere, Aizu pairs crisp fried pork cutlets dipped in tangy-sweet Worcestershire-style sauce directly over shredded cabbage and hot rice."
+    },
+    "travelTips": [
+      "Keep extra buffer when riding the scenic Tadami Line, as trains run infrequently and timetable connections matter for photography stops.",
+      "Aizuwakamatsu's Akabe and Haikara-san loop buses link major samurai sites and Tsuruga Castle smoothly without a car.",
+      "Carry small yen cash for rural buses, farm stands, and smaller soba houses in Ouchijuku."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "ibaraki": {
+    "readyForIndex": true,
+    "overview": "Immediately northeast of Tokyo along the Pacific coast, Ibaraki offers expansive coastal flower parks, one of Japan's three classic landscape gardens, dramatic sunrise shrines, and celebrated ceramic towns like Kasama. Often skipped by first-time visitors speeding northward, it rewards easy day trips or relaxed coastal drives with far lighter crowds than better-known Kanto hubs.",
+    "bestSeason": "Mid-Feb to Mar for Kairakuen plum blossoms; late Apr to early May for blue nemophila hills at Hitachi Seaside Park; mid-to-late Oct for crimson kochia bushes; Nov–Mar for winter monkfish hotpot.",
+    "accessSummary": "Take JR Joban Line Limited Express trains (Hitachi/Tokiwa) directly from Tokyo/Ueno/Shinagawa to Mito and Katsuta (gateway to Hitachi Seaside Park), connecting onward to Oarai via local rail.",
+    "spotNotes": {
+      "Hitachi Seaside Park Nemophila & Kochia": "Sweeping coastal slopes turn powder blue with millions of nemophila flowers in spring and bright scarlet with rounded kochia bushes in autumn. Arrive early on peak weekends to enjoy open walking paths and bicycle rentals.",
+      "Kairakuen Plum Garden": "Created in 1842 for the public to enjoy together, Kairakuen shelters roughly 3,000 plum trees alongside serene cedar groves and historic Kobuntei Pavilion overlooking Lake Senba.",
+      "Oarai Isosaki Kamiiso-no-Torii": "A stone torii gate stands perched on rugged coastal rocks directly facing Pacific surf, making it one of Kanto's most atmospheric sunrise spots. Stay clear of slippery wet boulders during high swells."
+    },
+    "foodNotes": {
+      "Anko Monkfish Hotpot": "A prized winter coastal dish simmering delicate white monkfish and rich liver (ankimo) inside a savory miso broth packed with seasonal vegetables.",
+      "Mito Natto Specialties": "Small-bean fermented soybeans wrapped traditionally in rice straw or served creatively across local breakfasts, rice bowls, soba, and savory snacks.",
+      "Hitachi Wagyu": "Carefully raised regional black wagyu featured across Mito and Tsukuba steakhouses, sukiyaki houses, and yakiniku grills."
+    },
+    "travelTips": [
+      "Check Hitachi Seaside Park's live bloom status online ahead of spring and autumn trips, as peak dates shift slightly each year.",
+      "Combine Kairakuen, Kobuntei, and Oarai coast in one well-paced day by starting early at Mito Station.",
+      "If visiting the ocean torii for sunrise, check tidal heights and coastal wind advisories before heading down onto the shoreline."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "tochigi": {
+    "readyForIndex": true,
+    "overview": "North of Tokyo where flat Kanto plains climb into misty volcanic peaks, Tochigi weaves together lavish UNESCO-listed shrines in Nikko, dramatic waterfalls and mountain lakes, luminous wisteria tunnels in Ashikaga, and folk-pottery kilns in Mashiko. Anchored by Utsunomiya's famous pan-fried gyoza scene, it works effortlessly as a rich day trip or two-day retreat from Tokyo.",
+    "bestSeason": "Late Apr to mid-May for Ashikaga wisteria; Oct to early Nov for peak autumn maples cascading down Nikko's Irohazaka switchbacks; Jan–Feb for quieter snow-dusted cedar temples.",
+    "accessSummary": "Reach Nikko directly via Tobu Railway Limited Express from Asakusa or JR trains via Utsunomiya (accessible on the Tohoku Shinkansen). Ashikaga Flower Park sits right next to its dedicated JR Ryomo Line station.",
+    "spotNotes": {
+      "Nikko Toshogu Shrine (UNESCO)": "Tokugawa Ieyasu's ornate cedar-framed mausoleum dazzles with gold leaf, vivid carvings, and famous motifs including the Three Wise Monkeys and Sleeping Cat. Pair it with Shinkyo Bridge, Rinno-ji, and Futarasan Shrine nearby.",
+      "Kegon Falls & Lake Chuzenji": "Wind up the scenic Irohazaka road from central Nikko to volcanic Lake Chuzenji and the dramatic 97-meter drop of Kegon Falls, reachable by elevator observation decks below.",
+      "Ashikaga Flower Park Wisteria": "Massive centuries-old wisteria trellises cascade in lavender, white, and golden clusters across spring evenings illuminated overhead; dynamic winter light displays draw crowds later in the year."
+    },
+    "foodNotes": {
+      "Utsunomiya Pan-Fried Gyoza": "Crisp-bottomed, vegetable-forward dumplings served seared (yaki), boiled (sui), or fried (age) across dozens of lively specialist shops around Utsunomiya Station.",
+      "Nikko Yuba (Tofu Skin) Kaiseki": "Silky layered tofu skin long tied to local Buddhist temple cuisine, served fresh as sashimi, simmered gently, or fried crisp in bowls and multi-course meals.",
+      "Tochiotome Strawberries": "Bright, juicy Tochigi strawberries widely featured across seasonal winter–spring parfaits, cakes, daifuku mochi, and farm picking stops."
+    },
+    "travelTips": [
+      "Autumn foliage weekends bring heavy traffic along the Irohazaka mountain road—leave early morning and consider staying overnight near Lake Chuzenji or Kinugawa.",
+      "Regional passes such as the Tobu Nikko Pass cover transit cleanly for multi-stop itineraries from Asakusa.",
+      "Because Nikko sits at higher elevation than Tokyo, carry an extra light layer even outside winter."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "gunma": {
+    "readyForIndex": true,
+    "overview": "Landlocked among forested peaks northwest of Tokyo, Gunma is a classic mountain escape defined by mineral-rich hot spring towns, silk-industrial UNESCO heritage, and iconic Takasaki Daruma wishing dolls. Kusatsu Onsen's steaming central Yubatake square and Ikaho's steep stone-stepped spa alley offer distinct bathhouse atmospheres, while Tomioka showcases Japan's pivotal nineteenth-century modernization.",
+    "bestSeason": "Apr–May for mountain blooms; Jul–Sep for alpine boardwalks across Oze National Park; Oct for autumn maples around Ikaho and Shima; Dec–Feb for dramatic steaming winter baths at Kusatsu.",
+    "accessSummary": "The Joetsu and Hokuriku Shinkansen serve Takasaki directly from Tokyo. Reach Kusatsu via JR Limited Express to Naganohara-Kusatsuguchi plus a short connecting bus, or direct express bus from Shinjuku.",
+    "spotNotes": {
+      "Kusatsu Onsen Yubatake Steam Field": "Hot mineral water courses down wooden conduits at the heart of town, sending clouds of sulfurous steam past strolling yukata guests and free wooden footbaths. Don't miss the traditional yumomi water-cooling chant show.",
+      "Ikaho 365 Stone Steps": "An atmospheric stairway climbs the hillside past historic bathhouses, retro shooting galleries, and traditional inns leading up to Ikaho Shrine and crimson maple views around Kajika Bridge in autumn.",
+      "Tomioka Silk Mill (UNESCO)": "Founded in 1872, this preserved brick-and-timber reeling factory illustrates how traditional craftsmanship met early industrial engineering in modern Japan."
+    },
+    "foodNotes": {
+      "Mizusawa Udon": "One of Japan's prized regional udon traditions near Ikaho—glossy, resilient wheat noodles served chilled with savory soy or sesame dipping sauces.",
+      "Yakimanju Sweet Miso Buns": "Fluffy steamed wheat buns skewered in fours, brushed generously with caramelized sweet-savory miso glaze, and grilled until lightly charred.",
+      "Takasaki Pasta": "Thanks to abundant local wheat cultivation, Takasaki hosts a thriving Italian-style pasta scene famous for hearty, generously sauced plates."
+    },
+    "travelTips": [
+      "Note Kusatsu's high natural acidity—remove silver jewelry before soaking, and check each bathhouse's tattoo and water-temperature guidance.",
+      "Tomioka Silk Mill connects conveniently via the Joshin Electric Railway from Takasaki Station (cash or current ticketing rules apply—confirm at the gate).",
+      "Winter roads into Kusatsu see heavy snow; taking public rail-and-bus links avoids winter driving hassles."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "saitama": {
+    "readyForIndex": true,
+    "overview": "Directly north of Tokyo, Saitama makes an effortless half-day or full-day step back into Edo merchant architecture, quiet world-class bonsai gardens, and cedar-wrapped mountain shrines. Kawagoe preserves striking black-plaster warehouse avenues earning it the nickname Little Edo, Omiya nurtures living bonsai mastery, and western Chichibu invites riverside boating and lantern-lit winter festivals.",
+    "bestSeason": "Late Mar–Apr for riverfront cherry blossoms; Oct–Nov for autumn gorges in Nagatoro and maple-framed shrines; early Dec for the dramatic Chichibu Night Festival.",
+    "accessSummary": "Kawagoe connects easily from central Tokyo via Tobu Tojo, Seibu Shinjuku, or JR Kawagoe lines. Omiya anchors northern Shinkansen corridors, while Chichibu and Nagatoro are reached via Seibu Railway from Ikebukuro.",
+    "spotNotes": {
+      "Kawagoe Kurazukuri Clay Warehouses": "Thick-walled dark merchant storehouses built to withstand Edo fires now house sweet shops, soy breweries, cafes, and crafts along Kurazukuri Street beside the iconic Toki no Kane Bell Tower.",
+      "Omiya Bonsai Art Museum": "A serene public museum pairing museum-grade miniature trees and seasonal scrolls with outdoor garden pavilions, located right beside historic nurseries in Omiya Bonsai Village.",
+      "Nagatoro River Gorge": "Steer past dramatic layered rock formations on wooden riverboats along the Arakawa River, explore quiet hillside Hodosan Shrine, and browse riverside cafes."
+    },
+    "foodNotes": {
+      "Kawagoe Sweet Potato Sweets": "Historic local sweet potato (satsumaimo) harvest inspires crispy chips, soft-serve cones, mont blanc desserts, and traditional wagashi along Confectionery Alley (Kashiya Yokocho).",
+      "Unagi Grilled Eel": "Long favored across river-bordered Saitama, Kanto-style eel is lightly steamed before charcoal grilling with sweet-savory tare glaze over fluffy rice.",
+      "Waraji Katsudon": "A generous Chichibu staple featuring two thin, sandal-sized pork cutlets dipped in savory-sweet sauce layered across a bowl of rice."
+    },
+    "travelTips": [
+      "Note that Omiya Bonsai Art Museum typically prohibits photography inside certain designated zones and closes on fixed weekly maintenance days—verify schedules ahead.",
+      "Chichibu Night Festival draws very large crowds in early December; reserve express trains (Laview) and plan evening returns early.",
+      "Renting a small kimono or exploring Kawagoe before mid-morning keeps photos and narrow bakery lanes calm."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "chiba": {
+    "readyForIndex": true,
+    "overview": "Extending down the Boso Peninsula beside Tokyo Bay and the Pacific Ocean, Chiba offers far more than Narita Airport. Minutes from the terminal sits historic Naritasan Shinsho-ji Temple and its lively eel-lined approach, while northern Sawara preserves picturesque Edo merchant canals. Along the coast, Choshi's active fishing ports and Nokogiriyama's cliff-carved Buddha statues showcase rugged maritime beauty.",
+    "bestSeason": "Mar–Apr for sakura at Naritasan Park; May–Jun for iris gardens around Sawara; Oct–Nov for mild coastal ridges along Nokogiriyama and autumn Sawara floats.",
+    "accessSummary": "Narita Airport (NRT) links straight into central Narita and onward to Sawara via JR Narita Line. Reach Nokogiriyama via JR Uchibo Line to Hamakanaya or Tokyo Bay ferry from Kurihama (Kanagawa).",
+    "spotNotes": {
+      "Naritasan Shinsho-ji Temple": "An expansive centuries-old Buddhist complex reached down Omotesando Street packed with fragrant grilled-eel shops and craft storefronts—ideal for a half-day stopover before or after flights.",
+      "Sawara Historic Canal District": "Often called Little Edo of the Water, Sawara keeps willow-draped stone bridges and wooden merchant houses intact along the Ono River, best seen from a gentle wooden canal boat.",
+      "Nokogiriyama Cliff Buddha": "Ride the ropeway or climb steep rock-cut paths across Nihon-ji Temple's hillside precinct to discover towering stone Buddhas and the dramatic Hell's Peek rock ledge above Tokyo Bay."
+    },
+    "foodNotes": {
+      "Namerou Miso-Minced Horse Mackerel": "A classic fisherman's dish chopping fresh horse mackerel (aji) finely with miso, ginger, scallions, and shiso herb until creamy and savory—served chilled or lightly seared (sangayaki).",
+      "Choshi Fresh Tuna & Sardines": "Positioned where warm and cold Pacific currents meet, Choshi anchors hearty sashimi bowls, marinated sardines, and traditional soy-sauce breweries.",
+      "Chiba Peanuts": "Japan's signature peanut-growing region crafts fresh roasted peanuts, candied brittle, peanut butter soft serve, and savory miso-peanut snacks (miso-pi)."
+    },
+    "travelTips": [
+      "Narita Station coin lockers let transit travelers explore Naritasan Shinsho-ji comfortably between flights—allow generous buffer back to the airport terminal.",
+      "Sawara's canal streets and museums cluster compactly along the river, making walking easy from Sawara Station.",
+      "Wear closed-toe walking shoes for Nokogiriyama's uneven stone staircases and cliff paths."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "niigata": {
+    "readyForIndex": true,
+    "overview": "Stretching along the Sea of Japan in Japan's famed snow country, Niigata pairs fertile rice terraces, craft sake breweries, dramatic river tunnels, and offshore Sado Island. The Hokuriku-adjacent coastal plains yield celebrated Koshihikari rice and seafood, while inland Tokamachi and Echigo-Yuzawa host seasonal contemporary art and deep winter powder. Sado Island rewards an overnight ferry detour with historic gold mines, traditional drumming, and rugged coves.",
+    "bestSeason": "Late Apr–May for flooded rice terraces reflecting sky at Hoshitoge; Aug for Nagaoka's grand fireworks; Oct for autumn gorges and fresh rice harvests; Dec–Mar for ski slopes around Echigo-Yuzawa.",
+    "accessSummary": "The Joetsu Shinkansen connects Tokyo directly to Echigo-Yuzawa and Niigata Station. Ferries and high-speed jetfoils link Niigata Port with Sado Island (Ryotsu Port), while buses reach Kiyotsu Gorge from Echigo-Yuzawa.",
+    "spotNotes": {
+      "Sado Island Gold Mines (UNESCO)": "Historic underground tunnels and hillside open-pit workings illustrate centuries of hand-excavated gold and silver mining on Sado Island. Combine mine exhibits with coastal drives and historic timber towns like Shukunegi.",
+      "Kiyotsu Gorge Light Tunnel": "A renovated pedestrian tunnel cuts through towering columnar cliffs overlooking the Kiyotsu River, ending at a mirrored panoramic chamber framing the canyon. Peak seasons often require timed-entry advance tickets.",
+      "Hoshitoge Rice Terraces": "Roughly 200 stepped paddies cascade down a hillside in Tokamachi, turning into sky-reflecting mirrors after spring thaw and autumn rains. Stick strictly to public viewing paths and respect active farmland."
+    },
+    "foodNotes": {
+      "Koshihikari Rice & Bakudan Onigiri": "Sweet, glossy local rice shines on its own—nowhere more memorably than inside giant fist-sized bakudan onigiri wrapped in crisp nori with fillings like salmon, roe, or spicy cod roe around Echigo-Yuzawa.",
+      "Hegi-soba Seaweed Noodles": "Buckwheat noodles bound with funori seaweed for a distinctly firm, slippery bite, served chilled in coiled bites inside shallow wooden hegi trays meant for sharing.",
+      "Tare Katsudon": "Niigata's take on pork cutlet bowls skips egg and cabbage entirely, dipping thin crisp katsu straight into savory-sweet soy tare glaze over hot white rice."
+    },
+    "travelTips": [
+      "Reserve timed entry tickets in advance when visiting Kiyotsu Gorge during golden week, summer, or autumn foliage peaks.",
+      "Check ferry schedules between Niigata Port and Sado Island ahead of travel, as winter Sea of Japan swells can alter sailings.",
+      "Browse Ponshukan inside Niigata or Echigo-Yuzawa stations for token-based tastings across dozens of regional sake breweries."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "toyama": {
+    "readyForIndex": true,
+    "overview": "Rising abruptly from nutrient-rich Toyama Bay to the 3,000-meter Northern Alps, Toyama compresses dramatic sea-to-summit geography into a compact prefecture. Spring draws travelers to the towering snow corridor of the Tateyama Kurobe Alpine Route, while historic Gokayama preserves quieter thatched-roof gassho-zukuri villages without heavy tour-bus crowds. Down by the bay, prized white shrimp, firefly squid, and pressed trout sushi anchor one of Japan's standout seafood scenes.",
+    "bestSeason": "Mid-Apr–Jun for the towering Yuki-no-Otani snow wall along the Alpine Route; Sep for Owara Kaze-no-Bon dances in Yatsuo; Oct–Nov for alpine autumn foliage and crisp mountain bay views.",
+    "accessSummary": "The Hokuriku Shinkansen connects Tokyo and Kanazawa directly to Toyama Station. Local rail and buses branch out toward Tateyama, Takaoka, and the UNESCO villages of Gokayama.",
+    "spotNotes": {
+      "Tateyama Kurobe Alpine Route Snow Wall": "A chain of trains, cable cars, buses, and ropeways crosses the Northern Alps between Toyama and Nagano, peaking at high snow corridors during spring opening. Weather changes rapidly—dress in warm layers even in late spring.",
+      "Gokayama Gassho-zukuri (UNESCO)": "Twin preserved mountain hamlets—Ainokura and Suganuma—keep steep thatched farmhouses tucked along terraced slopes, offering a calmer alternative to neighboring Shirakawa-go.",
+      "Kurobe Gorge Scenic Railway": "Narrow-gauge open and enclosed carriages wind past emerald rivers, deep ravines, and cliffside bridges. Check current operational sections and seasonal opening dates on the official railway site before traveling, as line segments periodically undergo maintenance or restoration."
+    },
+    "foodNotes": {
+      "Toyama Bay White Shrimp & Firefly Squid": "Called the 'Jewel of Toyama Bay', delicate shiro-ebi white shrimp appear raw, lightly fried, or over sushi rice, while luminous hotaru-ika firefly squid peak in spring.",
+      "Toyama Black Ramen": "Characterized by a boldly dark, peppery soy-based broth created originally to replenish salt for workers, balanced best alongside a side bowl of plain white rice.",
+      "Masuzushi Trout Sushi": "Round pressed sushi crafted with vinegared rice and cured cherry trout wrapped neatly inside aromatic bamboo leaves—a classic station bento and local gift."
+    },
+    "travelTips": [
+      "Use official luggage-forwarding services across the Tateyama Kurobe Alpine Route so you can move smoothly over the mountains without hauling suitcases.",
+      "Verify operating sections of the Kurobe Gorge Scenic Railway and winter road closures before locking in tight rail connections.",
+      "Stay near Toyama Station for easy evening walks to Fugan Canal Kansui Park and reliable morning departures into the Alps."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "fukui": {
+    "readyForIndex": true,
+    "overview": "Tucked between Ishikawa and Kyoto along the Sea of Japan, Fukui rewards travelers looking beyond standard Golden Route stops. Eiheiji remains an active thirteenth-century Soto Zen monastery nestled deep in towering cedars, Katsuyama anchors one of the world's standout dinosaur museums, and the basalt cliffs of Tojinbo meet rolling northern surf. Now directly connected on the Hokuriku Shinkansen extension, Fukui is easier to reach than ever.",
+    "bestSeason": "Apr for riverside cherry blossoms along the Asuwa River; Oct–Nov for autumn maples framing Zen halls at Eiheiji; Nov–Mar for prized winter Echizen snow crab.",
+    "accessSummary": "The Hokuriku Shinkansen connects Tokyo directly to Fukui Station, with smooth onward transfers at Tsuruga toward Kyoto and Osaka. Direct buses link Fukui Station to Eiheiji and Tojinbo, while the Echizen Railway reaches Katsuyama.",
+    "spotNotes": {
+      "Eiheiji Soto Zen Monastery": "Founded in 1244 by Zen master Dogen, this vast hillside complex links wooden training halls, steep corridors, and moss gardens where monks still practice daily. Dress modestly and speak softly inside active monastic spaces.",
+      "Fukui Prefectural Dinosaur Museum": "Set inside a striking silver-domed building in Katsuyama, this expansive museum showcases full dinosaur skeletons, fossil discovery zones, and research labs reflecting Fukui's rich excavation sites.",
+      "Tojinbo Basalt Sea Cliffs": "Rare columnar volcanic rock plunges steeply into the Sea of Japan along a dramatic coastal promenade. Sunset brings golden light across the waves; stay well back from unfenced cliff edges in wet or windy weather."
+    },
+    "foodNotes": {
+      "Echizen Oroshi Grated-Radish Soba": "Chilled, hearty buckwheat noodles topped generously with crisp spicy grated daikon radish, bonito flakes, scallions, and light savory dashi.",
+      "Echizen Crab": "Winter male snow crab landed along the Fukui coast, celebrated for sweet delicate flesh steamed, grilled, or simmered in nabe hotpot during regulated season months.",
+      "Sauce Katsudon": "Crispy thin pork cutlets dipped directly in warm savory-sweet Worcestershire-style sauce over plain hot rice—a beloved Fukui comfort bowl."
+    },
+    "travelTips": [
+      "Note that Eiheiji's covered wooden corridors involve extensive stairways and bare-foot/socked walking—bring warm socks in cooler months.",
+      "Check advance reservation policies for popular seasonal exhibition periods at the Fukui Prefectural Dinosaur Museum.",
+      "Echizen knife-making and lacquerware studios in Takefu offer rewarding craft stops on the way between Fukui and Tsuruga."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "shizuoka": {
+    "readyForIndex": true,
+    "overview": "Stretching between Tokyo and Nagoya along Suruga Bay, Shizuoka pairs southern slopes of Mount Fuji with rolling green-tea terraces, hot-spring coastlines across the Izu Peninsula, and vibrant port markets. Travelers zipping by on the Tokaido Shinkansen often glimpse Fuji from the window, yet stepping off in Shizuoka City, Shimizu, Atami, or Hamamatsu reveals crisp coastal walks, tea tastings, and relaxed ryokan stays.",
+    "bestSeason": "Feb for early Kawazu cherry blossoms on the Izu Peninsula; Apr–May for fresh shincha green-tea harvest and clear spring hills; Dec–Feb for crispest morning views of Mount Fuji.",
+    "accessSummary": "Tokaido Shinkansen trains (Kodama and Hikari stops) link Tokyo and Nagoya directly to Atami, Mishima, Shin-Fuji, Shizuoka, and Hamamatsu. Local rail and buses connect into the Izu Peninsula.",
+    "spotNotes": {
+      "Miho no Matsubara Pine Grove (UNESCO)": "Over 30,000 coastal pines sweep along a dark-pebble beach looking across Suruga Bay toward Mount Fuji. Calm early mornings give the sharpest visibility before coastal haze builds.",
+      "Obuchi Sasaba Green Tea Fields": "Layered rows of cultivated tea bushes rise cleanly against Mount Fuji without distracting power lines—a community-tended viewpoint best visited gently while keeping out of private crop rows.",
+      "Jogasaki Coast Suspension Bridge": "Lava cliffs carved by Pacific surf frame a dramatic coastal trail and Kadowaki Suspension Bridge on eastern Izu, easily paired with nearby volcanic Mount Omuro."
+    },
+    "foodNotes": {
+      "Shizuoka Matcha & Sencha": "Japan's leading tea-growing prefecture pours deeply steamed fukamushi sencha, rich roasted hojicha, and intensely graded matcha gelato across local tea salons.",
+      "Hamamatsu Gyoza": "Light, cabbage-rich pan-fried dumplings typically arranged in a crisp golden ring with a mound of blanched bean sprouts in the center.",
+      "Suruga Bay Sakura Shrimp & Unagi": "Tiny translucent pink sakura-ebi shrimp appear raw or crisped into kakiage fritters around Shimizu and Yui, while Lake Hamana is famous for charcoal-grilled unagi eel."
+    },
+    "travelTips": [
+      "Morning hours offer noticeably higher odds of clear Mount Fuji views from Miho no Matsubara and Obuchi Sasaba than afternoons.",
+      "Check which Tokaido Shinkansen service stops at your target station—Nozomi trains bypass Shizuoka stops, so use Hikari or Kodama.",
+      "Stay strictly on marked trails along coastal lava cliffs at Jogasaki, especially during windy Pacific swells."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "aichi": {
+    "readyForIndex": true,
+    "overview": "Sitting squarely between Tokyo and Osaka, Aichi anchors central Japan's manufacturing heartland alongside samurai castles, traditional pottery villages, and bold regional cuisine built on dark Hatcho miso. Nagoya rewards food-minded visitors with morning kissaten coffee culture and hitsumabushi grilled eel, while short rail hops reach original wooden Inuyama Castle and the brick kiln lanes of Tokoname.",
+    "bestSeason": "Late Mar–Apr for cherry blossoms lining Inuyama Castle and Nagoya waterways; Nov for fiery autumn maples across Korankei Gorge and Tokugawaen Garden.",
+    "accessSummary": "Nagoya Station serves all Tokaido Shinkansen services directly, linking smoothly with Tokyo, Kyoto, and Osaka. Chubu Centrair International Airport (NGO) connects straight to central Nagoya via Meitetsu Airport Line.",
+    "spotNotes": {
+      "Inuyama Castle (Original 1537 Keep)": "Perched atop a wooded bluff above the Kiso River, Inuyama preserves one of Japan's oldest original wooden castle keeps with steep timber stairs and panoramic balcony views over the valley.",
+      "Nagoya Castle Hommaru Palace": "While Nagoya Castle's main concrete keep has remained closed pending long-term seismic and reconstruction planning, the meticulously restored wooden Hommaru Palace showcases glittering screen paintings and grand sliding doors. Verify current keep access before visiting.",
+      "Tokoname Pottery Footpath": "Close to Chubu Centrair Airport, narrow hillside alleys thread past brick climbing kilns, earthen pipe walls, and working ceramic studios famed for classic kyusu teapots."
+    },
+    "foodNotes": {
+      "Hitsumabushi Grilled Eel": "Crisp charcoal-grilled eel sliced over hot rice inside a wooden tub, enjoyed in three classic stages: plain, mixed with condiments (green onion, wasabi, nori), and finished poured with warm dashi broth.",
+      "Miso Katsu & Tebasaki Wings": "Hearty comfort icons led by crisp pork cutlets drenched in rich dark Hatcho miso sauce and double-fried sweet-peppery Nagoya chicken wings.",
+      "Nagoya Kissaten Morning Toast": "Order a morning coffee or tea at a classic local kissaten and many shops automatically serve thick buttered toast—often paired with boiled egg or sweet ogura red bean paste—at the price of the drink."
+    },
+    "travelTips": [
+      "Tokoname lies just a few train stops from Chubu Centrair Airport, making it an ideal half-day stop before departure or upon arrival.",
+      "Use Nagoya's subway day pass or standard IC cards to bridge Nagoya Station, Sakae, Osu Kannon shopping arcades, and Castle grounds smoothly.",
+      "Check official Nagoya Castle updates regarding the main keep closure while budgeting time for the Hommaru Palace interior."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "mie": {
+    "readyForIndex": true,
+    "overview": "Extending down the eastern Kii Peninsula south of Nagoya, Mie holds Japan's most revered Shinto shrine complex at Ise Jingu alongside coastal pearl-diving heritage, ninja folklore in Iga, and terraced mountain rice paddies in Kumano. Framed by cedar forests and indented coastal bays, it offers a deeply serene cultural counterpoint to urban Kansai and Chubu cities.",
+    "bestSeason": "Mar–Apr for sakura along the Isuzu River and coastal drives; Oct–Nov for pleasant walking around Ise Jingu, Okage Yokocho, and Iga; clear winter mornings for sunrise at Meoto Iwa.",
+    "accessSummary": "Kintetsu Limited Express trains connect Nagoya, Osaka, and Kyoto smoothly to Ise-shi and Ujiyamada stations, while JR trains reach Iga-Ueno and the southern Kumano coast.",
+    "spotNotes": {
+      "Ise Jingu (Naiku & Geku) & Okage Yokocho": "Unpainted cypress shrines rebuilt cyclically every 20 years stand deep inside ancient cedar groves across two main precincts (Geku and Naiku). Follow quiet shrine etiquette—no photography inside the innermost sanctuary walls—then stroll lantern-lined Okage Yokocho outside Naiku.",
+      "Meoto Iwa Wedded Rocks": "Two coastal sea stacks linked by a thick sacred shimenawa rope sit off Futami Okitama Shrine, framing Pacific horizons and—in early summer—sunrise peeks with Mount Fuji far in the distance on rare clear mornings.",
+      "Iga-ryu Ninja Museum": "Set inside historic Iga Ueno Castle Park, this reconstructed farmhouse demonstrates hidden revolving doors, trapdoors, and historic espionage tools alongside scheduled live demonstrations."
+    },
+    "foodNotes": {
+      "Matsusaka Wagyu Beef": "Widely celebrated for its fine marbling and melt-in-the-mouth sweetness, showcased in sukiyaki, shabu-shabu, teppanyaki, and casual grilled beef bowls around Matsusaka and Ise.",
+      "Ise Udon": "Distinctively thick, soft pillowy wheat noodles dressed in a dark, mildly sweet tamari soy sauce topped simply with chopped green onions.",
+      "Akafuku Mochi & Ise Lobster": "Wave-shaped rice cakes coated in smooth sweet red bean paste served fresh beside the Isuzu River, alongside prized local Ise-ebi spiny lobster during open coastal seasons."
+    },
+    "travelTips": [
+      "Follow traditional pilgrimage order by visiting the Outer Shrine (Geku) first before taking a bus to the Inner Shrine (Naiku).",
+      "Kintetsu rail passes simplify combining Osaka or Nagoya with Ise, Toba, and Matsusaka.",
+      "Allow extra travel buffer when exploring southern Kumano and Maruyama Senmaida rice terraces, as local bus services are sparse."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "shiga": {
+    "readyForIndex": true,
+    "overview": "Immediately east of Kyoto, Shiga wraps around Lake Biwa—Japan's largest and oldest freshwater lake. Despite sitting minutes from Kyoto Station, the prefecture feels refreshingly calm, linking original feudal keep Hikone Castle, willow-draped Edo canals in Omihachiman, lakeside floating torii gates, and hilltop art museums. It works seamlessly either as an uncrowded day trip from Kyoto or a lakeside overnight escape.",
+    "bestSeason": "Early Apr for cherry blossoms sweeping along Hikone Castle moats and Kaizu Osaki's shoreline; Oct–Nov for maple foliage at Enryaku-ji on Mount Hiei and lakeside shrines.",
+    "accessSummary": "JR Biwako and Kosei lines link Kyoto Station quickly to Otsu, Omihachiman, Hikone, and Omi-Takashima (near Shirahige Shrine). Standard IC cards cover main rail corridors cleanly.",
+    "spotNotes": {
+      "Hikone Castle (National Treasure)": "One of only a dozen surviving original castle keeps in Japan, overlooking Lake Biwa from a stone-walled hilltop surrounded by serene Genkyu-en Garden and steep wooden stairs inside.",
+      "Shirahige Shrine Floating Torii": "A vermilion torii rises straight out of Lake Biwa near the western shore, glowing warmly at sunrise. Use the designated pedestrian observation platform rather than crossing the busy lakeside highway.",
+      "Omihachiman Edo Canals": "Quiet stone-lined waterways built by historic Omi merchants pass white-walled warehouses and wooden bridges, explorable by flat-bottomed canal boat or relaxed walking loop."
+    },
+    "foodNotes": {
+      "Omi Wagyu Beef": "One of Japan's oldest recognized regional wagyu lineages, prized for rich aroma and tender marbling across sukiyaki, steaks, and casual rice bowls.",
+      "Funazushi Fermented Sushi": "A centuries-old Shiga delicacy preserving salted Lake Biwa crucian carp in fermented rice—sharply tangy and aromatic, best sampled in small slices alongside local sake.",
+      "Club Harie Baumkuchen": "Soft, freshly baked layered cakes served warm inside architect Terunobu Fujimori's grass-roofed La Collina complex in Omihachiman."
+    },
+    "travelTips": [
+      "Never cross the traffic lane in front of Shirahige Shrine for photos—view and photograph the floating torii safely from the dedicated deck on the shrine side.",
+      "Renting a bicycle at Omihachiman or Hikone connects canal paths, castle parks, and lakeside cafes smoothly.",
+      "Pair Mount Hiei's Enryaku-ji complex with Lake Biwa viewpoints via cable cars from either Kyoto or Otsu."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "wakayama": {
+    "readyForIndex": true,
+    "overview": "Occupying the lush southern bulk of the Kii Peninsula, Wakayama is steeped in ancient mountain spirituality. Mountaintop Koyasan anchors over a millennium of Shingon Buddhism with atmospheric temple lodgings and cedar-shaded Okunoin Cemetery, while the UNESCO-listed Kumano Kodo pilgrimage trails wind through mossy forests toward Nachi's towering waterfall and pagoda. Along the coast, Shirahama and Nachi-Katsuura deliver hot springs and fresh Pacific tuna.",
+    "bestSeason": "Apr–May and Oct–Nov for mild pilgrimage hiking along the Kumano Kodo and crisp air on Koyasan; Jul for the dramatic Nachi Fire Festival; summer for Shirahama beach weather.",
+    "accessSummary": "Reach Koyasan via Nankai Electric Railway from Osaka (Namba) plus the scenic cable car up the mountain. JR Limited Express Kuroshio connects Shin-Osaka/Kyoto along the coast toward Shirahama, Kii-Tanabe (Kumano Kodo gateway), and Kii-Katsuura.",
+    "spotNotes": {
+      "Mount Koya (Koyasan) & Okunoin Cemetery": "Over 200,000 mossy stone monuments line towering cedar paths leading to Kobo Daishi's mausoleum inside Okunoin. Staying overnight at a shukubo temple lodging offers vegan shojin ryori meals and morning chanting.",
+      "Kumano Kodo Pilgrimage & Nachi Falls": "Ancient stone-paved mountain trails connect the three Kumano Grand Shrines, culminating in the classic postcard view of Seiganto-ji's vermilion pagoda beside 133-meter Nachi Waterfall.",
+      "Shirahama White Sand Beach": "Curving white quartz sand meets clear Pacific water alongside coastal rock formations and historic seaside hot springs such as Saki-no-Yu."
+    },
+    "foodNotes": {
+      "Wakayama Tonkotsu-Shoyu Ramen": "Savory pork-bone and soy broth paired with straight noodles—many local shops keep pickled mackerel sushi (haya-zushi) and boiled eggs on the table to enjoy while waiting.",
+      "Katsuura Fresh Bluefin Tuna": "As one of Japan's leading ports for fresh-caught tuna, Kii-Katsuura serves generous maguro sashimi bowls and grilled cuts near the harbor.",
+      "Koyasan Shojin Ryori Vegan Cuisine": "Traditional plant-based Buddhist temple cuisine spotlighting silky sesame tofu (goma-dofu), mountain vegetables, miso soup, and seasonal pickled dishes."
+    },
+    "travelTips": [
+      "Book Koyasan shukubo temple lodgings and Kumano Kodo guesthouses months ahead during spring and autumn peaks.",
+      "Check official Kumano Kodo trail advisories before hiking, as heavy rain and typhoons periodically close mountain sections.",
+      "Pack warm clothes for Koyasan even outside winter—its high basin elevation feels noticeably cooler than coastal Osaka."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "tottori": {
+    "readyForIndex": true,
+    "overview": "Facing the Sea of Japan along the San'in coast, Tottori is Japan's least populous prefecture—and one of its most refreshing for open horizons and calm travel. Towering coastal sand dunes stretch beside the sea, dramatic sacred halls cling to vertical rock cliffs at Mount Mitoku, and volcanic Mount Daisen rises cleanly above forested slopes. Rich winter snow crab and crisp autumn pears highlight a wonderfully unhurried corner of western Japan.",
+    "bestSeason": "Apr–May and Sep–Oct for mild dune walks and hiking Mount Daisen; Nov–Mar for prized Matsuba snow crab season and dramatic winter clouds over the Sea of Japan.",
+    "accessSummary": "Fly directly from Tokyo Haneda into Tottori Sand Dunes Conan Airport (TTJ) or Yonago Kitaro Airport (YGJ), or ride the JR Super Hakuto Limited Express from Kyoto and Osaka directly to Tottori and Kurayoshi.",
+    "spotNotes": {
+      "Tottori Sand Dunes & Sand Museum": "Japan's largest coastal dune system sweeps along wind-rippled ridges overlooking the sea—visit near sunrise or sunset for gentler heat and long shadows. Nearby, the Sand Museum rotates monumental international sand sculptures indoors.",
+      "Sanbutsu-ji Nageiredo Cliff Temple": "Reaching the viewing trail to this remarkable wooden hall wedged into a cliff face requires a steep climb over roots and chains. Strict footwear checks, weather closures, and rules restricting solo climbers apply—always verify official temple entry guidelines before setting out.",
+      "Mount Daisen": "Known as the Fuji of the San'in region, this broad volcanic peak anchors beech forests, quiet temples, dairy farms, and sweeping coastal views from its northern slopes."
+    },
+    "foodNotes": {
+      "Matsuba Snow Crab": "Sweet, firm winter male snow crab landed along Tottori ports, prized steamed, grilled over charcoal, or simmered gently in crab hotpot.",
+      "Tottori Wagyu & Pear Curry": "A playful local comfort classic combining tender regional beef with subtly sweet grated Tottori pear and warm spice gravy.",
+      "Nijisseiki Nashi Pears": "Crisp, juicy twentieth-century pears celebrated across late summer and autumn orchards, desserts, and chilled juices."
+    },
+    "travelTips": [
+      "Sand grows hot under summer sun and brisk in coastal wind—wear comfortable shoes you can shake sand out of easily, plus sunglasses or a light layer.",
+      "When aiming for Sanbutsu-ji Nageiredo, bring proper non-slip athletic shoes (straw sandals may be sold/required if footwear fails inspection) and avoid wet-weather days.",
+      "Local buses run less frequently outside central Tottori and Yonago, so map return times carefully."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "shimane": {
+    "readyForIndex": true,
+    "overview": "Steeped in Japan's oldest creation mythology, Shimane stretches across misty valleys, historic silver-mining villages, samurai castle towns, and tranquil Sea of Japan shores. Izumo Taisha stands among Japan's most sacred shrines, Matsue preserves an original wooden feudal keep and serene lake sunsets, and Yasugi houses the celebrated gardens of the Adachi Museum of Art.",
+    "bestSeason": "May–Jun and Oct–Nov for manicured garden views and golden sunsets over Lake Shinji; Nov (lunar 10th month) for Kamiari-zuki mythological shrine rituals in Izumo.",
+    "accessSummary": "Izumo Enmusubi Airport (IZO) handles domestic flights with bus connections to Matsue and Izumo. Overnight sleeper train Sunrise Izumo links Tokyo directly to Matsue and Izumoshi, while JR trains connect south from Okayama via Yakumo Limited Express.",
+    "spotNotes": {
+      "Izumo Taisha Grand Shrine": "Known for its monumental braided straw shimenawa rope and ancient shrine mythology, Izumo Taisha follows a unique prayer ritual: bow twice, clap four times, and bow once—follow posted shrine boards.",
+      "Adachi Museum of Art Gardens": "World-famous dry-landscape and moss gardens carefully composed to look like living paintings framed cleanly through wide museum windows across every season.",
+      "Iwami Ginzan Silver Mine (UNESCO)": "Stroll quiet preserved mining-town lanes in Omori alongside wooded trails leading to historic silver shafts once supplying a significant share of global trade."
+    },
+    "foodNotes": {
+      "Izumo Warigo Three-Tier Soba": "Fragrant dark buckwheat noodles milled with hulls intact, stacked inside three round lacquered tiers where diners pour savory dashi, grated radish, and seaweed down from tier to tier.",
+      "Shijimi Lake Clams": "Brackish Lake Shinji harvests plump little shijimi clams renowned for deeply savory, restorative miso soup.",
+      "Matsue Wagashi Tea Sweets": "Nurtured by feudal tea master Matsudaira Fumai, Matsue maintains a refined culture of delicate seasonal confections paired with whipped matcha."
+    },
+    "travelTips": [
+      "Remember Izumo Taisha's four claps instead of the usual two claps seen at most Shinto shrines.",
+      "The Adachi Museum runs a scheduled free shuttle from Yasugi Station—check shuttle timing carefully against your JR train arrival.",
+      "Rent a bicycle in Omori town to explore Iwami Ginzan's shaded mine trails comfortably without rushing."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "okayama": {
+    "readyForIndex": true,
+    "overview": "Blessed with mild, sunny Seto Inland Sea weather—earning it the nickname 'Land of Sunshine'—Okayama blends refined Edo architecture, classic landscape gardens, white peach orchards, and heritage craft towns. Okayama City sits right on the Sanyo Shinkansen corridor with Korakuen Garden and its dark-walled castle keep, while short train rides lead to Kurashiki's willow-draped Bikan canals, unglazed Bizen pottery kilns, and Kojima's selvedge denim lanes.",
+    "bestSeason": "Early Apr for riverfront cherry blossoms flanking Korakuen Garden; Jul–Sep for sweet white peaches and Muscat grapes; Oct–Nov for autumn foliage and crisp canal walks.",
+    "accessSummary": "Okayama Station is a major Sanyo Shinkansen hub connecting Osaka, Hiroshima, and Fukuoka, and acts as the rail junction for Shikoku (via Seto Ohashi Bridge) and Shimane/Tottori. Kurashiki lies under 20 minutes away by local JR train.",
+    "spotNotes": {
+      "Kurashiki Bikan Canal Quarter": "White-plastered merchant storehouses and black-tiled eaves reflect in calm willow-lined canals now holding art galleries (including the Ohara Museum of Art), cafes, and craft shops.",
+      "Okayama Korakuen Garden & Black Crow Castle": "One of Japan's three great landscape gardens stretches across broad lawns, lotus ponds, and tea pavilions looking straight across the river to reconstructed black Okayama Castle.",
+      "Bizen Pottery Village": "Explore brick chimneys, quiet lanes, and working galleries preserving Japan's unglazed wood-fired stoneware tradition around Imbe Station."
+    },
+    "foodNotes": {
+      "Okayama White Peaches & Muscat Grapes": "Fragrant seasonal fruit harvested under sunny skies star across fresh orchard sales, fruit parfaits in Kurashiki, jams, and chilled desserts.",
+      "Barazushi Scattered Sushi": "Colorful festive sushi layering vinegared rice generously with Seto Inland Sea seafood, pickled lotus root, shiitake, and shredded egg omelet.",
+      "Hiruzen Yakisoba": "Savory northern highland stir-fried noodles cooked with chicken, crisp cabbage, and tangy miso-based sauce."
+    },
+    "travelTips": [
+      "Kurashiki's canal lights shine softly after sunset—visiting late afternoon into dusk captures both bright walls and quiet reflections.",
+      "Keep Okayama Station in mind as a smart base for splitting time between Naoshima art-island ferries (via Uno Port), Takamatsu, and Hiroshima.",
+      "Kojima Jeans Street connects easily by JR Seto-Ohashi Line for travelers interested in heritage Japanese denim."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "yamaguchi": {
+    "readyForIndex": true,
+    "overview": "Sitting at the westernmost tip of Honshu across a narrow strait from Kyushu, Yamaguchi unites dramatic coastal shrine tunnels, engineering marvels in timber, vast limestone caverns, and samurai castle-town charm. Highlights stretch from Iwakuni's graceful five-arched wooden Kintaikyo Bridge near Hiroshima to Hagi's ceramic alleys, Shimonoseki's historic fishing markets, and Motonosumi's cliffside red torii overlooking the Sea of Japan.",
+    "bestSeason": "Early Apr for cherry blossoms framing Kintaikyo Bridge; May–Oct for emerald ocean contrasts along Motonosumi Shrine and Tsunoshima Bridge; Nov–Feb for peak Shimonoseki pufferfish season.",
+    "accessSummary": "Sanyo Shinkansen serves Shin-Iwakuni, Shin-Yamaguchi, and Shin-Shimonoseki directly from Hiroshima, Osaka, and Fukuoka. Reaching Hagi and Motonosumi Shrine is easiest via regional buses or a rental car.",
+    "spotNotes": {
+      "Motonosumi Shrine 123 Cliff Torii": "A winding tunnel of 123 vermilion torii cascades down emerald coastal slopes toward surging Sea of Japan waves. Windy cliff conditions are common—wear sturdy shoes and stay behind barriers.",
+      "Kintaikyo Five-Arched Wooden Bridge": "Constructed in dramatic curved wooden arches spanning the Nishiki River, Kintaikyo links historic samurai gardens on Kikko Park and a ropeway climbing to Iwakuni Castle above.",
+      "Akiyoshido Limestone Cavern": "One of Japan's largest karst caves opens onto vast subterranean chambers, terraced limestone rimstone pools, and cool year-round walkways directly below Akiyoshidai plateau."
+    },
+    "foodNotes": {
+      "Shimonoseki Fugu (Licensed Pufferfish)": "Delicate translucent sashimi (tessa) and comforting hotpot prepared strictly by licensed specialist chefs at Karato Market and harbor restaurants.",
+      "Kawara Soba on Hot Roof Tiles": "Green-tea soba noodles crisped atop a sizzling curved roof tile topped with sweet beef, shredded egg, nori, lemon, and grated spicy daikon—dipped in warm savory broth.",
+      "Hagi Natsumikan Citrus": "Bright, tart summer oranges growing behind historic earthen samurai walls in Hagi, featured across marmalades, sweets, and local juices."
+    },
+    "travelTips": [
+      "Motonosumi Shrine and Tsunoshima Bridge lie in rural northwestern Yamaguchi—renting a car (or booking a structured tour) saves substantial transit time compared with sparse local buses.",
+      "Enjoy fugu exclusively at licensed restaurants and markets; never purchase or consume unprepared wild pufferfish.",
+      "Iwakuni's Kintaikyo Bridge pairs smoothly as a half-day rail excursion directly from Hiroshima."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "tokushima": {
+    "readyForIndex": true,
+    "overview": "Located on the eastern edge of Shikoku across the Naruto Strait from Awaji Island, Tokushima blends dramatic coastal whirlpools with steep, forested mountain valleys. In the remote west, the Iya Valley and Oboke-Koboke gorges preserve suspension vine bridges, riverside cliffs, and misty hillside villages that feel far removed from city pace. Tokushima City anchors the east with Awa Odori dance heritage and easy bus links across the strait from Kansai.",
+    "bestSeason": "Apr–May for lush valley greenery and lively spring tidal currents; mid-Aug for the celebrated Awa Odori dance festival in Tokushima City (reserve lodging well ahead); late Oct–Nov for vivid autumn foliage across Iya Valley.",
+    "accessSummary": "Highway buses cross the Akashi Kaikyo and Onaruto bridges from Kobe and Osaka directly into Naruto and Tokushima City. JR trains connect from Takamatsu and Okayama to Tokushima and Oboke, while Iya Valley is easiest via limited local buses or a rental car.",
+    "spotNotes": {
+      "Naruto Tidal Whirlpools": "Strong currents between the Seto Inland Sea and Pacific Ocean create spinning whirlpools best seen near peak high or low tide—check daily tide tables before booking sightseeing boats or walking the glass-floored Uzunomichi walkway beneath the Onaruto Bridge.",
+      "Iya Valley Vine Bridge (Kazurabashi)": "Built from thick woven hardy kiwi vines reinforced for safety, this narrow valley bridge sways gently above the clear Iya River. Wear sturdy closed-toe shoes for the spaced wooden slats, and note that crossings operate one-way.",
+      "Oboke & Koboke Gorges": "Steep sculpted rock walls line the emerald Yoshino River between towering mountain ridges. Flat sightseeing riverboats departing near Oboke offer an effortless perspective up into the canyon."
+    },
+    "foodNotes": {
+      "Tokushima Pork-Belly Ramen": "Rich, savory brown soy-pork broth topped generously with sweet-savory simmered pork belly and crisp bean sprouts. Shops traditionally offer a raw egg topping—confirm or skip according to your preference.",
+      "Sudachi Citrus Dishes": "Bright, aromatic green sudachi citrus harvested across the prefecture adds crisp acidity squeezed over soba, ramen, grilled fish, and dipping sauces.",
+      "Awa Odori Chicken": "Flavorful local branded chicken noted for firm texture and savory depth, featured grilled over charcoal, skewered, or simmered at Tokushima izakaya."
+    },
+    "travelTips": [
+      "Always check Naruto tide timetables ahead of travel, as whirlpools weaken significantly around slack tide.",
+      "Because public bus departures deep inside the Iya Valley are infrequent, renting a car or confirming return timetables early saves long waits.",
+      "Allow extra walking time on Tokushima's hillside trails and keep small yen cash for rural tolls, shrines, and riverboats."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "kagawa": {
+    "readyForIndex": true,
+    "overview": "Japan's smallest prefecture by area packs remarkable variety along the calm Seto Inland Sea. Capital Takamatsu centers on Ritsurin Garden's winding Edo ponds and busy ferry piers launching toward the contemporary art islands of Naoshima and Teshima as well as olive-covered Shodoshima. Inland, the steep pilgrim stairs of Kotohira-gu reward walkers with wide basin views, while local noodle counters dish out firm, bouncy Sanuki udon from morning onward.",
+    "bestSeason": "Late Mar–Apr for cherry blossoms across Ritsurin Garden and coastal hillsides; May–Jun and Oct–Nov for mild island ferry rides, outdoor art strolls, and autumn foliage.",
+    "accessSummary": "The JR Marine Liner crosses the Seto Ohashi Bridge from Okayama directly to Takamatsu in under an hour. Takamatsu Airport (TAK) connects domestic and regional international routes, while Takamatsu Port operates frequent ferries to Naoshima, Teshima, and Shodoshima.",
+    "spotNotes": {
+      "Ritsurin Landscape Garden": "One of Japan's largest historic strolling gardens unfolds beneath Mount Shiun with carp-filled ponds, curved stone bridges, sculpted pines, and lakeside teahouse Kikugetsu-tei.",
+      "Naoshima & Teshima Art Islands": "Quiet island villages sit beside world-class contemporary art museums and outdoor installations overlooking the Seto Inland Sea. Many major museums require advance timed-entry reservations and close on Mondays (shifting for holidays), so check official Benesse Art Site calendars before booking ferries.",
+      "Kotohira-gu (Konpira-san) 1,368 Steps": "A stone stairway lined with lantern posts and craft shops climbs Mount Zozu—785 steps reach the main shrine, and 1,368 continue up to the quiet Inner Shrine. Wooden walking canes are widely available near the base."
+    },
+    "foodNotes": {
+      "Sanuki Udon (Kamaage & Bukkake)": "Resilient, glossy wheat noodles served hot straight from the pot in warm bath water (kamaage) or dressed directly with concentrated dashi broth (bukkake), often at brisk self-service counters paired with crisp tempura.",
+      "Honetsuki-dori Spiced Chicken Leg": "Marugame's signature roasted bone-in chicken leg seasoned boldly with garlic, pepper, and spices. Pick firmer, rich-tasting oyadori (mature bird) or tender, juicy hinadori (young bird).",
+      "Shodoshima Olive Dishes": "Japan's pioneering olive-growing island highlights fragrant local olive oils, seasoned somen noodles, olive-fed beef, and Mediterranean-inspired cafe plates."
+    },
+    "travelTips": [
+      "Book timed-entry tickets for key Naoshima and Teshima museums early—especially during spring, autumn, or Setouchi Triennale years.",
+      "Base yourself near Takamatsu Station and Takamatsu Port to walk smoothly between morning udon shops, ferry terminals, and Ritsurin Garden.",
+      "Check ferry return times carefully in the evening, since island sailings thin out after dusk."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "ehime": {
+    "readyForIndex": true,
+    "overview": "Facing the island-studded Seto Inland Sea along northwestern Shikoku, Ehime pairs Japan's oldest celebrated hot-spring lore with an original hilltop castle and sunlit citrus orchards. Central Matsuyama blends streetcars, literary heritage, and Dogo Onsen's storied wooden bathhouse, while northern Imabari anchors the southern gateway to the island-hopping Shimanami Kaido cycling route.",
+    "bestSeason": "Late Mar–Apr for cherry blossoms sweeping up Matsuyama Castle grounds; Oct–Nov for crisp Shimanami Kaido cycling weather and peak harvest season for sweet Ehime citrus.",
+    "accessSummary": "Matsuyama Airport (MYJ) sits close to downtown Matsuyama with frequent airport buses. JR Limited Express trains connect Okayama and Takamatsu along the coast, and ferries link Matsuyama Port across the Seto Inland Sea to Hiroshima and Kure.",
+    "spotNotes": {
+      "Dogo Onsen Honkan Bathhouse": "An iconic three-story wooden public bathhouse framed by lantern-lit arcades and strollable yukata lanes. Check the official Dogo Onsen website ahead of time for current bathing tiers, hours, and any advance reservation options.",
+      "Matsuyama Castle (Original Keep)": "Perched high atop Mount Katsuyama above central Matsuyama, this surviving original Edo keep offers steep wooden stairs and sweeping views over the Seto Inland Sea, reachable by ropeway, chairlift, or footpath.",
+      "Shimanami Kaido Island Bridges": "A dedicated cycling corridor links Imabari in Ehime across soaring suspension bridges and coastal villages toward Onomichi in Hiroshima. Convenient rental terminals let travelers ride a single scenic island segment or complete the full crossing."
+    },
+    "foodNotes": {
+      "Uwajima Sea Bream Tai-meshi": "Southern Ehime's version tops hot rice with fresh raw sliced sea bream, sweet soy-dashi sauce, and egg—distinct from Matsuyama-style steamed sea bream rice cooked in a clay pot.",
+      "Ehime Mikan & Beni-Madonna Citrus": "Sunny coastal terraces produce celebrated mandarins, jelly-soft late-autumn Beni-Madonna citrus, and fresh specialty juice tastings comparing distinct varieties.",
+      "Jakoten Fish Cakes": "Savory flat deep-fried patties minced whole from small coastal fish, enjoyed lightly grilled on their own or served beside warm udon and local sake."
+    },
+    "travelTips": [
+      "Reserve Shimanami Kaido bikes (especially e-bikes) in advance during spring and autumn weekends, and pack light—one-way drop-off policies differ by bike type.",
+      "Retro tram lines link Matsuyama Station, Okaido shopping arcades, Matsuyama Castle ropeway, and Dogo Onsen directly.",
+      "Bring a small bath towel and yen coins if visiting neighborhood public baths around Dogo Onsen."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "kochi": {
+    "readyForIndex": true,
+    "overview": "Bordering the open Pacific along southern Shikoku, Kochi feels distinctly bold, sunny, and unhurried. Kochi City pairs one of Japan's rarest complete original feudal castles with the buzzing communal tables of Hirome Market, while winding inland valleys shelter crystal-clear Shimanto and Niyodo rivers known for submerged concrete bridges and vivid blue gorges.",
+    "bestSeason": "Late Mar–Apr for cherry blossoms and mild coastal walks; May–Jun and Oct–Nov for kayaking and clear turquoise river vistas along the Shimanto and Niyodo valleys; Aug for energetic Yosakoi dance parades.",
+    "accessSummary": "Kochi Ryoma Airport (KCZ) links by airport bus straight into central Kochi. The JR Dosan Line winds south through dramatic mountain gorges from Okayama, while reaching rural Shimanto and Niyodo viewpoints is easiest with a rental car or local tour.",
+    "spotNotes": {
+      "Kochi Castle (Original Keep & Palace)": "One of the few castles in Japan preserving both its original Edo wooden keep and its adjoining Honmaru Palace living quarters—walk up to wide wood-floored rooms overlooking Kochi City.",
+      "Hirome Market": "A lively covered food hall packed with dozens of specialist counters serving straw-seared bonito, gyoza, fried snacks, and local sake around shared tables. Find a seat politely, share space during busy hours, and clear dishes to return racks afterward.",
+      "Shimanto River & Niyodo Blue": "Explore the Shimanto's low rail-free chinkabashi submersible bridges by bicycle or canoe, and head inland to Niyodo-area gorges and waterfalls prized for vivid mineral-blue clarity."
+    },
+    "foodNotes": {
+      "Katsuo no Tataki (Straw-Seared Bonito)": "Thick bonito fillets flash-seared over roaring rice-straw flames for a fragrant smoky crust while staying silky inside—classically served with coarse sea salt, sliced garlic, ginger, and scallions (or ponzu).",
+      "Nabeyaki Ramen": "A comforting Susaki-born bowl bringing thin noodles, chicken broth, egg, green onions, and pickled radish simmering inside a clay donabe pot.",
+      "Yuzu Citrus Specialties": "Fragrant highland yuzu harvested across eastern Kochi brightens local ponzu sauces, chilled drinks, craft desserts, and savory seasonings."
+    },
+    "travelTips": [
+      "Carry small yen cash for Hirome Market food stalls and regional roadside stations, as many small counters are cash-only.",
+      "Kochi Castle opens earlier and stays quieter than major Honshu castles—pair an unhurried morning tour with Sunday Street Market if staying over the weekend.",
+      "Verify weather and river levels before booking canoeing or swimming activities on the Shimanto or Niyodo rivers."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "saga": {
+    "readyForIndex": true,
+    "overview": "Tucked between Fukuoka and Nagasaki in northwestern Kyushu, Saga stands at the heart of Japan's porcelain tradition alongside ancient Yayoi archaeology and serene hot-spring valleys. Quiet hillside kiln villages in Arita and Okawachiyama invite studio browsing without heavy urban crowds, while Ureshino's silky alkaline springs and Kashima's soaring vermilion shrine round out a relaxed regional loop.",
+    "bestSeason": "Early May for the bustling Arita Ceramics Fair; Oct–Nov for autumn balloon skies around Saga City and maple-lit hills behind Okawachiyama and Yutoku Inari Shrine.",
+    "accessSummary": "JR limited express trains run smoothly from Hakata (Fukuoka) to Saga, Takeo-Onsen, and Arita. The Nishi-Kyushu Shinkansen connects Takeo-Onsen directly to Ureshino-Onsen and Nagasaki.",
+    "spotNotes": {
+      "Arita & Okawachiyama Porcelain Villages": "Explore over 400 years of Japanese porcelain history across Arita's red-brick Tonbai alleys and galleries, plus dramatic mountain-ringed Okawachiyama (near Imari), once guarded as the official Nabeshima kiln village.",
+      "Yutoku Inari Shrine": "Raised on towering wooden scaffolding against a wooded hillside in Kashima, this vibrant vermilion shrine anchors sweeping garden ponds and a steep stone path ascending to its upper sanctuary overlooking the Ariake plain.",
+      "Yoshinogari Yayoi Historical Park": "An expansive archaeological park reconstructing a moated Yayoi-period settlement complete with wooden watchtowers, granaries, and pit dwellings illuminating life in Japan over 2,000 years ago."
+    },
+    "foodNotes": {
+      "Saga Wagyu Beef": "Finely marbled regional black wagyu celebrated for gentle sweetness and tender texture across steakhouses, sukiyaki dinners, and casual beef bowls.",
+      "Yobuko Live-Caught Squid": "Fresh translucent squid served crisp by the northern harbor port of Yobuko, with remaining tentacles and fins typically tempura-fried crisp to finish.",
+      "Ureshino Onsen Tofu": "Local tofu gently simmered inside alkaline Ureshino hot-spring water until it softens into a silky, creamy soy broth topped with light seasoning."
+    },
+    "travelTips": [
+      "Keep extra room and protective wrapping in checked bags if shopping for delicate Arita or Imari porcelain pieces.",
+      "Bus departures linking Arita, Imari, Okawachiyama, and Yutoku Inari are infrequent—check timetables carefully or consider renting a car for a smooth day loop.",
+      "Pair an afternoon soak in Ureshino Onsen with a morning stroll through neighboring green-tea terraces."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "nagasaki": {
+    "readyForIndex": true,
+    "overview": "Carved around steep terraced hills and sheltered bays on Kyushu's western coast, Nagasaki carries a uniquely layered history as Japan's centuries-old maritime window to Europe and Asia. Historic church spires, restored Dutch trading warehouses on Dejima, and lantern-lit Chinatown lanes sit close to moving peace memorials and sweeping harbor vistas from Mount Inasa.",
+    "bestSeason": "Late Mar–Apr for cherry blossoms across hillside parks; Feb for the glowing Nagasaki Lantern Festival; Oct–Nov for mild harbor walks and the historic Nagasaki Kunchi festival.",
+    "accessSummary": "Ride JR Relay Kamome from Hakata transferring to the Nishi-Kyushu Shinkansen at Takeo-Onsen to reach Nagasaki Station smoothly. Easy flat-fare streetcars link central sights, Dejima, Chinatown, and Peace Park; Nagasaki Airport (NGS) connects by bus.",
+    "spotNotes": {
+      "Glover Garden & Oura Cathedral (UNESCO)": "Perched above the bay, Oura Cathedral stands as Japan's oldest surviving wooden Gothic-style church alongside Glover Garden's preserved 19th-century foreign-settlement villas and landscaped harbor terraces.",
+      "Mount Inasa $10M Night View": "Sweeping panoramas unfold across Nagasaki's amphitheater-shaped harbor and city lights from the summit deck, reachable by ropeway or slope car/bus. Arrive ahead of sunset to watch dusk fade into night, and pack a windbreaker.",
+      "Nagasaki Peace Park & Dejima": "Allow unhurried time across Peace Park and the Nagasaki Atomic Bomb Museum before heading downtown to wander Dejima's faithfully reconstructed Edo-period Dutch trading post."
+    },
+    "foodNotes": {
+      "Nagasaki Champon & Sara Udon": "Maritime-influenced comfort classics—champon serves thick noodles in rich pork-and-seafood broth heaped with vegetables, while sara udon pours savory thickened gravy over crunchy fried thin noodles (or soft pan-fried noodles).",
+      "Castella Sponge Cake": "Moist golden honey sponge cake adapted from early Portuguese trade recipes, classically lined with coarse zarame sugar crystals along the base.",
+      "Sasebo Burger": "Made-to-order hearty regional burgers born in northern port city Sasebo, stacked generously with seasoned patties, egg, bacon, crisp greens, and tangy house sauce."
+    },
+    "travelTips": [
+      "Nagasaki's streetcar network covers almost every core sightseeing neighborhood affordably—tap standard IC transit cards or pick up a day pass.",
+      "Because historic neighborhoods climb steep hillsides, wear comfortable walking shoes and utilize free sloped escalators/elevators such as the Glover Sky Road where available.",
+      "Plan time for indoor museum alternatives during misty coastal evenings, and confirm Mount Inasa ropeway wind advisories before heading up."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "kumamoto": {
+    "readyForIndex": true,
+    "overview": "Anchored in central Kyushu by towering Mount Aso's immense volcanic caldera, Kumamoto unites resilient samurai castle engineering, sprawling grassy highlands, and atmospheric mountain hot springs. Kumamoto City shines with dark stone castle walls, peaceful gardens, and garlicky tonkotsu ramen, while heading east into the caldera leads straight toward smoking craters and cedar-framed bathhouse lanes in Kurokawa Onsen.",
+    "bestSeason": "Late Mar–Apr for cherry blossoms around Kumamoto Castle and Suizenji Garden; May–Jun for bright green Aso meadows; Oct–Nov for golden pampas grass and autumn foliage across Kurokawa Onsen.",
+    "accessSummary": "The Kyushu Shinkansen links Hakata and Kagoshima directly to Kumamoto Station, with streetcars running straight downtown. Reach Mount Aso via the JR Hohi Line or express bus, and Kurokawa Onsen via reserved highway buses or a rental car.",
+    "spotNotes": {
+      "Kumamoto Castle": "Renowned for dramatic curved stone walls (musha-gaeshi) engineered to thwart climbers. The restored main keep interior and elevated observation walkway welcome visitors while broader earthquake-recovery wall restoration continues—follow posted official entry routes.",
+      "Mount Aso Nakadake Crater & Kusasenri": "Vast grasslands spread across Kusasenri plateau below smoking Nakadake peak. Volcanic gas levels and eruption alerts frequently restrict access directly around the crater rim, so always check official live volcano advisories before setting out.",
+      "Kurokawa Onsen Wooden Bath Hopping": "A serene riverside spa village framed by wooden ryokan inns and mossy outdoor rotenburo pools. Purchase a circular wooden nyuto-tegata bath pass to visit up to three participating baths—confirm current pass terms and opening hours locally."
+    },
+    "foodNotes": {
+      "Kumamoto Garlic-Chip Tonkotsu Ramen": "Creamy pork-bone soup deepened with dark roasted garlic oil (mayu) and crunchy fried garlic chips over springy medium noodles.",
+      "Basashi & Akaushi Caldera Beef": "Thinly sliced raw horse meat (basashi) traditionally paired with sweet soy sauce and ginger, alongside lean flavorful akaushi red cattle beef raised on Aso caldera grasslands and served seared over rice.",
+      "Ikinari Dango": "Warm rustic steamed dumplings wrapping a thick round slab of sweet potato and smooth sweet red bean paste inside soft chewy dough."
+    },
+    "travelTips": [
+      "Reserve seats early on Kyushu highway buses serving Kurokawa Onsen, especially during autumn foliage and winter soaking weekends.",
+      "Check official Mount Aso volcanic alert updates on the morning of your trip before riding up toward the crater.",
+      "Pair Kumamoto Castle with nearby Suizenji Jojuen's landscaped miniature garden along the same easy tram corridor."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "miyazaki": {
+    "readyForIndex": true,
+    "overview": "Stretching along Kyushu's sun-drenched southeastern Pacific coast, Miyazaki fuses dramatic mythological landscapes with relaxed palm-lined beaches. Inland, steep volcanic basalt cliffs frame Takachiho Gorge and emerald Manai Falls; along the Nichinan coast, ancient shrines nestle inside seaside caves and across ridged tidal shelves on tiny Aoshima Island.",
+    "bestSeason": "Mar–May for pleasant coastal drives, fresh greenery in Takachiho Gorge, and spring mango season; Oct–Nov for mild skies and autumn foliage along inland mountain gorges.",
+    "accessSummary": "Miyazaki Airport (KMI) sits just minutes from central Miyazaki Station by direct JR train. JR Nichinan Line trains and buses serve Aoshima and Udo Jingu; inland Takachiho connects via limited highway buses from Kumamoto, Nobeoka, or Miyazaki (or rental car).",
+    "spotNotes": {
+      "Takachiho Gorge & Manai Falls": "Towering columnar cliffs drop into calm emerald river waters beneath 17-meter Manai Falls. Upper paved cliff walks remain accessible year-round, while rowboats operate subject to river levels and advance online reservation—verify official boat status ahead.",
+      "Udo Jingu Cliff-Cave Shrine": "Vermilion shrine buildings shelter inside a dramatic sea-carved cavern along the Nichinan coast, approached via coastal stone steps overlooking rolling Pacific surf.",
+      "Aoshima Island Devil's Washboard": "Linked to the sandy beach by a short footbridge, this compact shrine island sits ringed by remarkably even rows of grooved sandstone shelves sharply revealed at low tide."
+    },
+    "foodNotes": {
+      "Miyazaki Chicken Nanban with Tartar": "Crispy fried chicken glazed briefly in sweet-tangy vinegar sauce (nanban-zu) and topped generously with rich creamy tartar sauce—a classic diner favorite across the prefecture.",
+      "Charcoal-Grilled Jidori": "Bite-sized heritage chicken seared quickly over blazing binchotan charcoal flames for smoky depth and firm bite, often enjoyed with bright yuzu-kosho citrus chili paste.",
+      "Miyazaki Sun-Ripened Mango": "Intensely fragrant, sweet local mangoes peaking across spring and early summer, showcased fresh in gift markets, parfaits, and patisseries."
+    },
+    "travelTips": [
+      "Book Takachiho Gorge rowboats online early—walk-up availability disappears quickly during peak spring and autumn days.",
+      "Because coastal trains and inland buses run infrequently across Miyazaki, check return schedules carefully or rent a car to link Aoshima, Udo Jingu, and Obi castle town smoothly.",
+      "Bring sun protection and hydration along open Pacific coastal walks, even outside midsummer."
+    ],
+    "lastVerified": "Dec 2026"
+  },
+  "kagoshima": {
+    "readyForIndex": true,
+    "overview": "Holding Kyushu's rugged southern tip, Kagoshima unfolds beneath the frequent plumes of active Sakurajima volcano across sparkling Kinko Bay. Rich Satsuma samurai heritage anchors gardens and museums in Kagoshima City, southern Ibusuki invites travelers to sink into warm volcanic coastal sand baths, and offshore Yakushima preserves ancient mossy cedar forests shaped by abundant island rain.",
+    "bestSeason": "Mar–May and Oct–Nov for comfortable hiking on Yakushima and crisp views across Kinko Bay; Dec–Feb for mild coastal temperatures and soothing geothermal sand baths in Ibusuki.",
+    "accessSummary": "The Kyushu Shinkansen terminates at Kagoshima-Chuo Station with direct links north to Kumamoto and Hakata, while Kagoshima Airport (KOJ) handles domestic routes. Yakushima connects via short flights or high-speed jetfoils and ferries from Kagoshima Port.",
+    "spotNotes": {
+      "Sakurajima Active Volcano & Sengan-en": "Frequent short ferries cross Kinko Bay from Kagoshima Port to Sakurajima's lava trails and seaside footbaths; confirm any volcanic exclusion zones locally before exploring. Back on the mainland, Sengan-en's historic Shimazu clan garden frames the volcano straight across the water.",
+      "Yakushima Ancient Cedar Forest (UNESCO)": "Lush mountain trails wind through moss-draped ancient yakusugi cedars in a world-famous rain forest ecosystem. Pack full waterproof layers, sturdy hiking boots, and check seasonal mountain bus and trail advisories before tackling long hikes.",
+      "Ibusuki Natural Volcanic Sand Baths": "Dressed in light cotton yukata, guests lie neck-deep beneath warm geothermally heated coastal black sand overlooking the bay before rinsing off in indoor mineral baths."
+    },
+    "foodNotes": {
+      "Kagoshima Kurobuta Black Pork": "Renowned heritage Berkshire pork prized for clean sweetness and tender marbling across shabu-shabu hotpots, crisp tonkatsu cutlets, and slow-braised stews.",
+      "Kagoshima Ramen": "Lighter and gentler than Hakata style, pairing cloudy pork-chicken-vegetable broth with soft medium noodles, pork, cabbage, and sprouts—traditionally greeted with crisp pickled daikon radish.",
+      "Shirokuma Shaved Ice & Imo Shochu": "Tall bowls of fluffy condensed-milk shaved ice studded with bright fruit and sweet beans (shirokuma), paired naturally with Kagoshima's signature sweet-potato imo shochu."
+    },
+    "travelTips": [
+      "Carry light eye protection or a quick cover for camera lenses around Sakurajima when winds blow volcanic ash toward the city.",
+      "On Yakushima, verify round-trip ferry or flight weather buffers—rough sea swells occasionally delay jetfoil sailings—and prepare proper rain gear regardless of forecast.",
+      "Ride the scenic Ibusuki no Tamatebako train down the coast when schedules align (reserve seats in advance)."
+    ],
+    "lastVerified": "Dec 2026"
+  }
+}

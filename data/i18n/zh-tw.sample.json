@@ -1,0 +1,88 @@
+{
+  "locale": {
+    "slug": "zh-tw",
+    "hreflang": "zh-TW",
+    "htmlLang": "zh-TW",
+    "ogLocale": "zh_TW",
+    "dir": "ltr",
+    "label": "繁體中文"
+  },
+  "ui": {
+    "home": "首頁",
+    "konmaikeBrand": "KONMAIKE",
+    "allPrefectures": "← 全部47都道府縣",
+    "shirangakeBrand": "SHIRANGAKE",
+    "allRegions": "← 全部9大區域",
+    "englishSwitch": "English",
+    "enFallbackBadge": "EN",
+    "spotsHeading": "必訪景點",
+    "foodsHeading": "在地美食",
+    "tipsHeading": "旅行提醒",
+    "dialectHeading": "聽懂當地話",
+    "phrasesHeading": "代表方言與例句",
+    "relatedHeading": "相關頁面",
+    "footerCopy": "© 2026 InnBuddy · i18n Pilot"
+  },
+  "pages": {
+    "/konmaike/": {
+      "type": "hub",
+      "title": "日本47都道府縣旅遊指南（繁體中文測試頁） | KONMAIKE",
+      "description": "探索日本各地景點、美食與文化。此為純HTML多語系測試頁，驗證hreflang、canonical、內部連結與sitemap設定。",
+      "h1": "探索日本47都道府縣",
+      "lead": "從美食、溫泉到地方文化，快速掌握各縣市的旅行重點與交通方式。",
+      "featuredLinks": [
+        { "path": "/konmaike/osaka/", "label": "大阪旅遊指南", "desc": "道頓堀、大阪城、章魚燒與關西自由行重點" },
+        { "path": "/konmaike/kyoto/", "label": "京都旅遊指南", "desc": "尚未翻譯時的英語頁回退測試" },
+        { "path": "/konmaike/food/", "label": "日本在地美食總覽", "desc": "尚未翻譯時的英語頁回退測試" },
+        { "path": "/shirangake/kansai/", "label": "關西方言指南", "desc": "大阪腔與京都腔常用語" }
+      ]
+    },
+    "/konmaike/osaka/": {
+      "type": "prefecture",
+      "title": "大阪旅遊指南：景點、美食與關西交通 | KONMAIKE",
+      "description": "第一次玩大阪必看：大阪城、道頓堀、黑門市場交通攻略，以及章魚燒、大阪燒與串炸美食重點。",
+      "h1": "大阪旅遊指南（大阪府）",
+      "lead": "大阪是關西最具活力的美食與商業中心，從歷史名城到熱鬧夜市都能搭地鐵輕鬆串連，也很適合當作京都、神戶與奈良的出發據點。",
+      "spots": [
+        { "name": "大阪城公園", "note": "天守閣與護城河四季風景迷人，春天賞櫻與秋季紅葉都很受歡迎。" },
+        { "name": "道頓堀與心齋橋", "note": "大型霓虹招牌、運河步道與老字號小吃密集的夜晚散步區。" },
+        { "name": "黑門市場", "note": "聚集現烤海鮮、水果與熟食攤位，建議上午前往較為順暢。" }
+      ],
+      "foods": [
+        { "name": "章魚燒", "note": "外層微酥、內餡滑嫩，是街頭最具代表性的大阪小吃。" },
+        { "name": "大阪燒（御好燒）", "note": "高麗菜與麵糊在鐵板上現煎，可依喜好加點豬肉或海鮮。" },
+        { "name": "串炸", "note": "薄脆炸串搭配清爽醬料，留意店家關於沾醬的用餐禮儀。" }
+      ],
+      "tips": [
+        "多數市區景點可用交通IC卡搭乘地下鐵與JR環狀線直達。",
+        "尖峰時段用餐建議避開19:00前後，或預先確認是否接受現場候位。"
+      ],
+      "crosslink": {
+        "path": "/shirangake/kansai/",
+        "text": "出發前先學幾句關西腔，讓與在地人的互動更有溫度。",
+        "button": "前往關西方言指南 →"
+      },
+      "relatedLinks": [
+        { "path": "/konmaike/", "label": "回到 KONMAIKE 總覽" },
+        { "path": "/konmaike/kyoto/", "label": "京都旅遊指南（英語回退測試）" }
+      ]
+    },
+    "/shirangake/kansai/": {
+      "type": "region",
+      "title": "關西方言指南：大阪腔與日常用語 | SHIRANGAKE",
+      "description": "了解關西常見方言與語氣差異，收錄大阪代表詞彙「なんでやねん」「おおきに」並串連大阪旅遊指南。",
+      "h1": "關西方言指南（大阪・京都・神戶）",
+      "lead": "關西腔是日本辨識度最高的方言群，節奏明快且帶有人情味，與教科書中的東京標準語在詞彙和語尾上都有明顯差異。",
+      "phrases": [
+        { "term": "なんでやねん（NANDE YA NEN）", "meaning": "「搞什麼啊／為什麼啦！」— 關西最經典的幽默吐槽。" },
+        { "term": "おおきに（OKINI）", "meaning": "「謝謝」— 在老店、市場或小館仍常聽到的溫暖致謝。" },
+        { "term": "めっちゃ（MECCHA）", "meaning": "「超級／非常」— 用法與標準語的「とても」相近。" }
+      ],
+      "relatedLinks": [
+        { "path": "/konmaike/osaka/", "label": "大阪旅遊指南" },
+        { "path": "/konmaike/kyoto/", "label": "京都旅遊指南（英語回退測試）" },
+        { "path": "/shirangake/", "label": "回到 SHIRANGAKE 總覽（英語回退測試）" }
+      ]
+    }
+  }
+}
